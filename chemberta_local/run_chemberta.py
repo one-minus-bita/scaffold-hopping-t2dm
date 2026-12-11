@@ -1,4 +1,3 @@
-"""Run on your own computer (needs internet for the one-time model download from huggingface.co).
     pip install torch transformers pandas numpy
     python3 run_chemberta.py
 Reads chemberta_input.csv (columns id, smiles_iso, smiles_flat; ~5,000 molecules; ALL SMILES re-canonicalised with one RDKit pipeline so that no
