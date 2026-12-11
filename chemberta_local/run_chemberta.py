@@ -1,3 +1,4 @@
+"""Run on your own computer (needs internet for the one-time model download from huggingface.co).
     pip install torch transformers pandas numpy
     python3 run_chemberta.py
 Reads chemberta_input.csv (columns id, smiles_iso, smiles_flat; ~5,000 molecules; ALL SMILES re-canonicalised with one RDKit pipeline so that no
@@ -18,3 +19,4 @@ def embed(smi, bs=32):
 E = embed(df.smiles_iso.tolist()); F = embed(df.smiles_flat.tolist())
 np.savez_compressed("chemberta_embeddings.npz", ids=df.id.values, emb=E, emb_flat=F)
 print("saved", E.shape, F.shape, "| any NaN:", bool(np.isnan(E).any() or np.isnan(F).any()))
+
