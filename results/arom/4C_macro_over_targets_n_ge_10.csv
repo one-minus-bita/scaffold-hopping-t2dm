@@ -1,0 +1,14 @@
+method,AUC,recall10
+ECFP4 centroid,0.566,0.151
+Gobbi 2D,0.546,0.174
+MACCS,0.519,0.1
+[baseline] low Fsp3,0.51,0.134
+USRCAT,0.507,0.122
+[baseline] aromatic rings,0.497,0.128
+ErG centroid,0.481,0.11
+RRF ErG+USRCAT,0.477,0.117
+ECFP4 (count),0.455,0.023
+RRF ECFP4+USRCAT,0.452,0.117
+ErG,0.452,0.078
+Random scores,0.421,0.064
+ECFP4,0.401,0.116

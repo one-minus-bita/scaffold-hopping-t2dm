@@ -1,0 +1,67 @@
+compound_id,name,HIA_value,HIA_class,Caco2_value,Caco2_class,BBB_value,BBB_class,t_half_h,clearance,LD50,tox_class,carcinogenicity,carc_conf,mutagenicity,mut_conf,nutr_tox,nutr_conf,violations
+C04,Moracin D,0.77869,+,0.5203,+,0.7869,+,1.907,2.01,778,4,Active,0.5,Active,0.48,Inactive,0.67,HIA<0.8;carc Active;mut Active
+C03,Moracin P,0.9928,+,0.5986,-,0.5113,+,1.805,2.15,3000,5,Inactive,0.64,Inactive,0.58,Active,0.55,Caco2 -
+C05,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",0.972,+,0.644,-,0.5408,+,1.392,1.318,3000,5,Active,0.64,Active,0.54,Inactive,0.67,Caco2 -;carc Active;mut Active
+C54,Pyrene,1.0,+,0.8537,+,0.9728,+,2.667,1.598,316,4,Active,0.88,Active,0.89,Inactive,0.95,LD50<500;carc Active;mut Active
+C60,Guggulsterone,1.0,+,0.7724,+,0.982,+,2.016,1.086,2300,5,Active,0.56,Inactive,0.99,Inactive,0.61,carc Active
+C57,Emodin,0.9878,+,0.7801,+,0.5663,+,1.011,1.437,5000,5,Inactive,0.79,Active,0.93,Inactive,0.73,mut Active
+C39,Quercetin,0.965,+,0.8957,-,0.5711,-,0.2,2.045,159,3,Active,0.68,Active,0.51,Active,0.63,Caco2 -;LD50<500;carc Active;mut Active
+C31,Isoliquiritigenin,0.9894,+,0.8867,+,0.6975,+,1.382,1.682,1190,4,Inactive,0.62,Inactive,0.97,Inactive,0.74,
+C42,Angolensin,0.9586,+,0.9117,+,0.5689,+,1.163,2.09,2000,4,Inactive,0.75,Inactive,0.51,Inactive,0.84,
+C26,2-Naphthalen-1-Ylacetic Acid,0.9932,+,0.8528,+,0.9524,+,1.532,0.913,670,4,Inactive,0.76,Inactive,0.8,Inactive,0.8,
+C95,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,0.9924,+,0.8418,+,0.8858,+,1.935,1.89,4880,5,Inactive,0.94,Inactive,0.98,Inactive,0.9,
+C65,Ethacrynic Acid,0.9591,+,0.5597,+,0.6921,-,-0.1,1.787,600,4,Inactive,0.83,Inactive,0.79,Inactive,0.72,
+C58,Capsaicin,0.9927,+,0.5417,+,0.6219,+,1.409,1.985,47,2,Active,0.71,Active,0.51,Inactive,0.62,LD50<500;carc Active;mut Active
+C69,Colforsin,0.6195,+,0.6796,+,0.6888,+,1.435,1.626,2550,5,Inactive,0.66,Inactive,0.67,Active,0.67,HIA<0.8
+C11,Plantagineoside A,0.8074,-,0.8347,-,0.5302,-,1.989,0.631,3750,5,Inactive,0.79,Inactive,0.83,Inactive,0.61,Caco2 -
+C88,Isosilybin A,0.9698,+,0.5808,+,0.7675,+,1.506,0.998,2000,4,Inactive,0.72,Inactive,0.69,Active,0.53,
+C90,Chrysin,0.9887,+,0.8541,+,0.6364,+,1.667,1.98,3919,5,Inactive,0.62,Inactive,0.57,Inactive,0.55,
+C08,Plantagineoside B,0.8447,-,0.8223,-,0.5074,+,1.967,0.661,3750,5,Inactive,0.81,Inactive,0.8,Inactive,0.6,Caco2 -
+C13,Piperitol,0.9913,+,0.7865,+,0.7246,+,1.617,1.903,1500,3,Active,0.61,Inactive,0.68,Inactive,0.53,carc Active
+C24,Bavachinin A,0.9909,+,0.8638,+,0.5172,-,1.718,2.017,2000,4,Inactive,0.61,Inactive,0.69,Active,0.57,
+C73,Rotenone,0.9939,+,0.7347,+,0.5961,+,1.603,1.788,3,1,Inactive,0.79,Inactive,0.83,Active,0.67,LD50<500
+C15,Silibinin,0.9698,+,0.5808,+,0.7675,+,1.502,0.976,2000,4,Inactive,0.72,Inactive,0.69,Active,0.53,
+C10,Bavachinin,0.9926,+,0.857,+,0.5319,+,1.892,2.114,2570,5,Inactive,0.6,Inactive,0.68,Active,0.55,
+C44,Saurufuran B,0.9766,+,0.6895,+,0.9392,+,1.745,1.693,590,4,Inactive,0.6,Inactive,0.88,Inactive,0.64,
+C68,Rhein,0.9689,+,0.6092,+,0.7615,+,0.835,1.432,5000,5,Inactive,0.5,Active,0.76,Inactive,0.63,mut Active
+C56,Cycloheximide,0.9324,+,0.6469,-,0.8409,+,1.301,1.719,2,1,Inactive,0.61,Inactive,0.93,Active,0.75,Caco2 -;LD50<500
+C61,Quinidine,0.9836,+,0.8867,+,0.9382,+,1.832,1.691,263,3,Inactive,0.56,Inactive,0.89,Inactive,0.59,LD50<500
+C45,4-(2-Phenylpropan-2-Yl)Phenol,0.9958,+,0.8813,+,0.923,+,1.919,2.242,4950,5,Inactive,0.77,Inactive,0.98,Inactive,0.98,
+C82,Pseudobaptogenin,0.9934,+,0.5507,-,0.8244,+,1.459,1.984,2500,5,Active,0.67,Inactive,0.65,Active,0.62,Caco2 -;carc Active
+C09,Yangonin,0.9799,+,0.8873,+,0.9112,+,1.565,1.845,1500,4,Inactive,0.52,Inactive,0.7,Inactive,0.64,
+C74,Warfarin,0.9109,+,0.8867,+,0.9124,+,2.388,2.106,2,1,Inactive,0.52,Inactive,0.58,Active,0.73,LD50<500
+C14,Cladrin,0.9921,+,0.9108,+,0.7151,+,1.562,1.958,2500,5,Inactive,0.55,Inactive,0.8,Active,0.58,
+C66,Syringetin,0.9719,+,0.8896,+,0.6742,-,1.308,1.652,5000,5,Inactive,0.69,Inactive,0.91,Active,0.56,
+C28,Odoratin,0.9866,+,0.9028,+,0.5831,-,1.477,2.02,2500,5,Inactive,0.62,Inactive,0.86,Active,0.57,
+C80,Phenothiazine,0.991,+,0.6633,+,0.9822,+,2.225,1.841,5000,5,Inactive,0.87,Inactive,0.75,Inactive,0.78,
+C96,"Curcumin (1E,4Z,6E)-5-hydroxy-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,4,6-trien-3-one",0.9846,+,0.8645,+,0.5533,-,1.621,1.56,4000,5,Inactive,0.69,Inactive,0.69,Inactive,0.77,
+C97,Rohitukine,0.9893,+,0.6584,+,0.5085,+,1.287,2.092,566,4,Inactive,0.61,Inactive,0.65,Inactive,0.5,
+Z01,Glyburide,0.8711,+,0.6308,-,0.5453,-,1.242,-0.069,3250,5,Inactive,0.68,Inactive,0.74,Inactive,0.58,Caco2 -
+C99,Berberrubine,0.73,-,0.8867,+,0.8309,+,1.674,2.122,200,3,Active,0.56,Active,0.6,Inactive,0.59,HIA<0.8;LD50<500;carc Active;mut Active
+C98,Berberine Chloride,0.7797,+,0.8263,+,0.9276,+,,,200,3,Active,0.51,Active,0.54,Inactive,0.58,HIA<0.8;LD50<500;carc Active;mut Active
+C100,Apigenin,0.9887,+,0.8541,+,0.6364,+,1.331,1.885,2500,5,Inactive,0.62,Inactive,0.57,Inactive,0.55,
+Z02,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide,1.0,+,0.5266,-,0.9873,+,1.44,2.085,1000,4,Inactive,0.62,Inactive,0.68,Inactive,0.52,Caco2 -
+Z04,Propionamide,1.0,+,0.5312,+,0.9866,+,1.452,2.081,96,3,Inactive,0.71,Inactive,0.79,Inactive,0.55,LD50<500
+C103,Melatonin,1.0,+,0.5536,-,0.9928,+,1.122,2.023,963,4,Inactive,0.68,Inactive,0.9,Inactive,0.57,Caco2 -
+C105,Chelerythrine,0.6912,+,0.7798,+,0.9627,+,2.21,2.053,778,4,Active,0.5,Active,0.77,Inactive,0.67,HIA<0.8;carc Active;mut Active
+C109,Alvocidib,0.9932,+,0.6029,+,0.557,-,1.75,1.719,566,4,Inactive,0.61,Inactive,0.68,Inactive,0.55,
+C107,A-443654,1.0,+,0.6344,-,0.9801,+,1.843,2.156,1000,4,Active,0.54,Inactive,0.61,Inactive,0.67,Caco2 -;carc Active
+C412,Xambioona,1.0,+,0.7884,+,0.8773,+,1.988,1.799,2000,4,Active,0.5,Inactive,0.61,Active,0.5,carc Active
+C185,18Alpha-Glycyrrhetinic Acid,0.9843,+,0.6316,+,0.7829,+,1.771,1.399,560,4,Active,0.55,Inactive,0.9,Active,0.63,carc Active
+C360,18Beta-Glycyrrhetic Acid,0.9843,+,0.6316,+,0.7829,+,1.771,1.399,560,4,Active,0.55,Inactive,0.9,Active,0.63,carc Active
+C320,Taiwaniaflavone,0.9739,+,0.5085,-,0.6602,+,2.43,1.161,250,3,Inactive,0.69,Inactive,0.71,Active,0.72,Caco2 -;LD50<500
+C212,Oleanderolide,0.9772,+,0.5866,+,0.7634,+,1.678,1.503,2600,6,Inactive,0.68,Inactive,0.72,Active,0.58,
+C457,Altertoxin I,0.9589,+,0.5632,+,0.715,+,1.354,1.738,221,3,Inactive,0.63,Active,0.71,Inactive,0.6,LD50<500;mut Active
+C456,Gefitinib,0.9961,+,0.5934,+,0.9759,+,2.774,1.961,2935,5,Inactive,0.52,Inactive,0.5,Inactive,0.68,
+C452,Ellagic Acid,0.7199,+,0.8307,-,0.5641,+,1.109,1.431,2991,4,Active,0.59,Inactive,0.84,Active,0.71,HIA<0.8;Caco2 -;carc Active
+C111,Sp-600125,1.0,+,0.5,+,0.9937,+,1.886,1.477,1950,4,Active,0.54,Active,0.62,Inactive,0.73,carc Active;mut Active
+C112,Sb-202190,0.997,+,0.5484,-,0.9732,+,1.684,1.912,2000,4,Inactive,0.52,Active,0.55,Active,0.53,Caco2 -;mut Active
+C404,Ursolic Acid,1.0,+,0.8353,+,0.7761,+,1.754,1.33,2000,4,Active,0.57,Inactive,0.85,Active,0.6,carc Active
+C168,Oleanolic_Acid,1.0,+,0.8353,+,0.7761,+,1.735,1.292,2000,4,Active,0.57,Inactive,0.85,Active,0.6,carc Active
+C461,Euscaphic Acid,0.977,+,0.6631,+,0.6631,+,1.743,1.437,2000,4,Active,0.63,Inactive,0.87,Active,0.64,carc Active
+C462,Betulinic Acid,0.9952,+,0.8835,+,0.7713,+,1.798,1.337,2610,5,Active,0.53,Inactive,0.71,Active,0.86,carc Active
+C463,Corosolic Acid,0.977,+,0.7175,+,0.6631,+,1.746,1.464,2000,4,Active,0.63,Inactive,0.87,Active,0.64,carc Active
+C296,Xanthoangelol,0.9917,+,0.7395,+,0.6911,-,1.846,1.841,1000,4,Inactive,0.64,Inactive,0.76,Inactive,0.64,
+C292,Asiatic Acid,0.9442,+,0.6846,-,0.7483,+,1.932,1.453,2000,4,Inactive,0.7,Inactive,0.81,Active,0.65,Caco2 -
+C338,Madecassic Acid,0.9442,+,0.6846,-,0.7483,+,1.7,1.467,2000,4,Inactive,0.7,Inactive,0.81,Active,0.65,Caco2 -
+C193,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,0.9864,+,0.744,+,0.6606,-,1.749,2.13,1000,4,Inactive,0.67,Inactive,0.74,Inactive,0.7,

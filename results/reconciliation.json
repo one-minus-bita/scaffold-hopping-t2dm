@@ -1,0 +1,261 @@
+{
+ "S1_C_rows": 487,
+ "S1_unique_C": 463,
+ "S6_C_rows": 485,
+ "S6_unique_C": 462,
+ "in_S1_not_S6": [
+  "('AKT2', 'C112')",
+  "('AKT2', 'C116')"
+ ],
+ "in_S6_not_S1": [],
+ "name_mismatch_S1_S6": [],
+ "table2_pairs": 72,
+ "table2_unique_compounds": 66,
+ "table2_unique_NPASS_C": 63,
+ "table2_ZINC_entries": [
+  [
+   "ABCC8",
+   "Z01",
+   "Glyburide"
+  ],
+  [
+   "MTNR1B",
+   "Z02",
+   "N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide"
+  ],
+  [
+   "MTNR1B",
+   "Z04",
+   "Propionamide"
+  ]
+ ],
+ "table2_not_found_in_S6": [],
+ "table2_score_ne_S6": [],
+ "table3_score_ne_S6": [
+  [
+   "01",
+   "GPD2",
+   "Moracin P",
+   -9.4,
+   -9.7
+  ],
+  [
+   "02",
+   "GPD2",
+   "Moracin D",
+   -9.7,
+   -9.8
+  ],
+  [
+   "03",
+   "PPARG",
+   "Plantagineoside A",
+   -8.7,
+   -9.3
+  ],
+  [
+   "05",
+   "IAPP",
+   "Curcumin",
+   -35.7,
+   -35.6
+  ],
+  [
+   "06",
+   "GCK",
+   "Rohitukine",
+   -7.9,
+   -7.8
+  ],
+  [
+   "07",
+   "ABCC8",
+   "Berberrubine",
+   -9.6,
+   -8.5
+  ],
+  [
+   "08",
+   "ABCC8",
+   "Berberine Chloride",
+   -9.6,
+   -8.2
+  ],
+  [
+   "10",
+   "MAPK8",
+   "Emodin",
+   -6.9,
+   -7.0
+  ],
+  [
+   "13",
+   "AKT2",
+   "A-443654",
+   -9.6,
+   -9.3
+  ],
+  [
+   "16",
+   "AMPK",
+   "Chelerythrine",
+   -7.9,
+   -10.2
+  ],
+  [
+   "17",
+   "SLC2A4",
+   "Ursolic Acid",
+   -10.0,
+   -10.4
+  ],
+  [
+   "18",
+   "SLC2A4",
+   "Oleanolic Acid",
+   -10.1,
+   -10.3
+  ]
+ ],
+ "md_rmsd_sorted_by_complex": true,
+ "ro5_exceptions": [
+  {
+   "S5_id": "C04",
+   "name": "Plantagineoside A",
+   "id_in_S1_S6": "C11",
+   "S1_name_for_S5_id": "Moracin D",
+   "docked": [
+    [
+     "PPARG",
+     -9.3,
+     "B"
+    ]
+   ],
+   "in_table2": true
+  },
+  {
+   "S5_id": "C20",
+   "name": "Digoxin",
+   "id_in_S1_S6": "C27",
+   "S1_name_for_S5_id": "Resveratrol",
+   "docked": [
+    [
+     "PPARG",
+     -8.1,
+     "D"
+    ]
+   ],
+   "in_table2": false
+  },
+  {
+   "S5_id": "C80",
+   "name": "Digitoxin",
+   "id_in_S1_S6": "C87",
+   "S1_name_for_S5_id": "Phenothiazine",
+   "docked": [
+    [
+     "PPARG",
+     -8.3,
+     "E"
+    ]
+   ],
+   "in_table2": false
+  },
+  {
+   "S5_id": "C320",
+   "name": "Taiwaniaflavone",
+   "id_in_S1_S6": "C320",
+   "S1_name_for_S5_id": "Taiwaniaflavone",
+   "docked": [
+    [
+     "PTPN1",
+     -8.8,
+     "A"
+    ]
+   ],
+   "in_table2": true
+  },
+  {
+   "S5_id": "C353",
+   "name": "Selaginellin",
+   "id_in_S1_S6": "C353",
+   "S1_name_for_S5_id": "Selaginellin",
+   "docked": [
+    [
+     "PTPN1",
+     -7.3,
+     "A"
+    ]
+   ],
+   "in_table2": false
+  },
+  {
+   "S5_id": "C354",
+   "name": "Selaginellin M",
+   "id_in_S1_S6": "C354",
+   "S1_name_for_S5_id": "Selaginellin M",
+   "docked": [
+    [
+     "PTPN1",
+     -7.2,
+     "A"
+    ]
+   ],
+   "in_table2": false
+  },
+  {
+   "S5_id": "C459",
+   "name": "Acarbose",
+   "id_in_S1_S6": "C459",
+   "S1_name_for_S5_id": "Acarbose",
+   "docked": [
+    [
+     "GAA",
+     -7.8,
+     "C"
+    ]
+   ],
+   "in_table2": false
+  }
+ ],
+ "S4_total_ligands": 529,
+ "docking_rows": 528,
+ "docking_failed": [
+  [
+   "IRS1",
+   "C07",
+   "Staurosporine",
+   "Eliminated due to docking error"
+  ],
+  [
+   "IAPP",
+   "IAPP:D01",
+   "Copper (DB09130)",
+   "Inappropriate molecular form"
+  ],
+  [
+   "PTPN1",
+   "C136",
+   "Usimine C",
+   "Eliminated due to docking error"
+  ],
+  [
+   "PTPN1",
+   "C243",
+   "cis-Khellactone",
+   ""
+  ],
+  [
+   "INSR",
+   "C07",
+   "Staurosporine",
+   "Eliminated due to docking error"
+  ],
+  [
+   "AMPK",
+   "C07",
+   "Staurosporine",
+   "Eliminated due to docking error"
+  ]
+ ]
+}

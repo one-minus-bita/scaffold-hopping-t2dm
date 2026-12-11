@@ -1,0 +1,23 @@
+CALIBRATION  (paper | PyRx typed | Vina1.2.5 here)
+  Rosiglitazone   -6.9 |  -8.2 |  -7.36   [RS021]
+  Pioglitazone    -8.5 |  -8.6 |  -8.04   [RS033]
+  Troglitazone    -7.9 | -10.6 |  -8.76   [RS103]
+  thresholds: Vina -7.36 | PyRx -8.2 | REF_rosi (PyRx pose re-docked) -7.79
+
+PRIMARY
+
+  affinity <= -7.36 (Vina, RS021), any site      sim 30/50 ( 60%)  ctrl 28/50 ( 56%)  diff +0.04 [-0.16,+0.24]  p=0.840
+
+SECONDARY (descriptive)
+  S1 hit & in-site                               sim 27/50 ( 54%)  ctrl 26/50 ( 52%)  diff +0.02 [-0.18,+0.22]  p=1.000
+  S2 affinity <= -6.9 (paper value)              sim 36/50 ( 72%)  ctrl 36/50 ( 72%)  diff +0.00 [-0.18,+0.18]  p=1.000
+  S3 affinity <= -7.79 (REF_rosi)                sim 24/50 ( 48%)  ctrl 22/50 ( 44%)  diff +0.04 [-0.16,+0.24]  p=0.841
+  S4 PyRx typed <= -8.2                          sim 24/50 ( 48%)  ctrl 13/50 ( 26%)  diff +0.22 [+0.04,+0.40]  p=0.038
+  S5 hit in both pipelines                       sim 22/50 ( 44%)  ctrl 12/50 ( 24%)  diff +0.20 [+0.02,+0.38]  p=0.057
+
+CONTINUOUS (S6), more negative = better
+  Vina 1.2.5  sim mean -7.63 (SD 1.04)  ctrl mean -7.51 (SD 1.02)  diff -0.12  P(sim better)=0.53  MWU p=0.612
+  PyRx typed  sim mean -7.94 (SD 1.10)  ctrl mean -7.59 (SD 1.03)  diff -0.35  P(sim better)=0.59  MWU p=0.113
+
+in-site: similarity 37/50, control 41/50
+affinity vs MW correlation (size effect): r=-0.68

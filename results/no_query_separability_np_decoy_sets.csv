@@ -1,0 +1,3 @@
+decoy set,"ECFP4 bits (CV AUC, no query)","RDKit descriptors (CV AUC, no query)"
+property-matched (base),0.845,0.769
++ aromatic rings / Fsp3 matched,0.809,0.713

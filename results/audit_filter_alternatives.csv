@@ -1,0 +1,7 @@
+set,n,binary cascade (7) %,"binary, Lipinski<=1 %",QED rank (same budget) %,decoupled desirability (same budget) %,"alerts-only, no property filter % (tox data exist for the 66 shortlisted only)"
+Approved antidiabetics,21,52.4,52.4,47.6,57.1,100.0
+Shortlist (all 66),66,42.4,42.4,43.9,42.4,90.9
+Ro5 exceptions (7),7,0.0,0.0,0.0,0.0,100.0
+Docking-positive (shortlisted or not),259,37.5,39.0,41.3,37.5,97.7
+"Docked, not docking-positive",204,36.3,37.7,32.4,34.8,100.0
+Pyrene (tox control),1,0.0,0.0,0.0,0.0,0.0

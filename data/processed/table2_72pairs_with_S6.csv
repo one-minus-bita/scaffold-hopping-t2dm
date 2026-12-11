@@ -1,0 +1,73 @@
+gene,compound_id,name,pubchem_cid,docking_score,source,name_s6,affinity,pocket,dock_status
+GPD2,C04,Moracin D,641378,-9.8,NPASS,Moracin D,-9.8,A,ok
+GPD2,C03,Moracin P,14539884,-9.7,NPASS,Moracin P,-9.7,A,ok
+IRS1,C05,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1-Methyl-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",478879,-7.1,NPASS,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",-7.1,B,ok
+PPARG,C54,Pyrene,31423,-8.6,NPASS,Pyrene,-8.6,A,ok
+PPARG,C60,Guggulsterone,6450278,-8.4,NPASS,Guggulsterone,-8.4,A,ok
+PPARG,C57,Emodin,3220,-8.1,NPASS,Emodin,-8.1,A,ok
+PPARG,C39,Quercetin,5280343,-7.6,NPASS,Quercetin,-7.6,A,ok
+PPARG,C31,Isoliquiritigenin,638278,-7.5,NPASS,Isoliquiritigenin,-7.5,A,ok
+PPARG,C42,Angolensin,3584988,-7.5,NPASS,Angolensin,-7.5,A,ok
+PPARG,C26,2-Naphthalen-1-Ylacetic Acid,6862,-7.2,NPASS,2-Naphthalen-1-Ylacetic Acid,-7.2,A,ok
+PPARG,C95,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,8398,-7.4,NPASS,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,-7.4,A,ok
+PPARG,C65,Ethacrynic Acid,3278,-6.8,NPASS,Ethacrynic Acid,-6.8,A,ok
+PPARG,C58,Capsaicin,1548943,-6.9,NPASS,Capsaicin,-6.9,A,ok
+PPARG,C69,Colforsin,47936,-6.5,NPASS,Colforsin,-6.5,A,ok
+PPARG,C11,Plantagineoside A,71453290,-9.3,NPASS,Plantagineoside A,-9.3,B,ok
+PPARG,C88,Isosilybin A,11059920,-9.1,NPASS,Isosilybin A,-9.1,B,ok
+PPARG,C90,Chrysin,5281607,-8.7,NPASS,Chrysin,-8.7,B,ok
+PPARG,C08,Plantagineoside B,71449654,-8.7,NPASS,Plantagineoside B,-8.7,B,ok
+PPARG,C13,Piperitol,70695728,-8.7,NPASS,Piperitol,-8.7,B,ok
+PPARG,C24,Bavachinin A,10337211,-8.6,NPASS,Bavachinin A,-8.6,B,ok
+PPARG,C73,Rotenone,6758,-8.4,NPASS,Rotenone,-8.4,B,ok
+PPARG,C15,Silibinin,5213,-8.6,NPASS,Silibinin,-8.6,B,ok
+PPARG,C10,Bavachinin,44584224,-8.5,NPASS,Bavachinin,-8.5,B,ok
+PPARG,C44,Saurufuran B,11723307,-8.1,NPASS,Saurufuran B,-8.1,B,ok
+PPARG,C68,Rhein,10168,-8.1,NPASS,Rhein,-8.1,B,ok
+PPARG,C56,Cycloheximide,6197,-7.8,NPASS,Cycloheximide,-7.8,B,ok
+PPARG,C61,Quinidine,441074,-7.8,NPASS,Quinidine,-7.8,B,ok
+PPARG,C45,4-(2-Phenylpropan-2-Yl)Phenol,11742,-7.7,NPASS,4-(2-Phenylpropan-2-Yl)Phenol,-7.7,A,ok
+PPARG,C82,Pseudobaptigenin,5281805,-7.7,NPASS,Pseudobaptogenin,-7.7,B,ok
+PPARG,C09,Yangonin,5281575,-7.5,NPASS,Yangonin,-7.5,B,ok
+PPARG,C74,Warfarin,54678486,-7.4,NPASS,Warfarin,-7.4,B,ok
+PPARG,C14,Cladrin,5748605,-7.4,NPASS,Cladrin,-7.4,B,ok
+PPARG,C66,Syringetin,5281953,-7.3,NPASS,Syringetin,-7.3,B,ok
+PPARG,C28,Odoratin,13965473,-7.3,NPASS,Odoratin,-7.3,B,ok
+PPARG,C80,Phenothiazine,7108,-7.2,NPASS,Phenothiazine,-7.2,B,ok
+IAPP,C96,Curcumin,5281767,-35.6,NPASS,Curcumin,-35.6,A,ok
+GCK,C97,Rohitukine,13422573,-7.8,NPASS,Rohitukine,-7.8,A,ok
+ABCC8,Z01,Glyburide,51375036,-10.7,ZINC12,Glyburide,-10.7,A,ok
+ABCC8,C99,Berberrubine,72704,-8.5,NPASS,Berberrubine,-8.5,A,ok
+ABCC8,C98,Berberine Chloride,12456,-8.2,NPASS,Berberine Chloride,-8.2,A,ok
+MAPK8,C100,Apigenin,5280443,-7.1,NPASS,Apigenin,-7.1,A,ok
+MAPK8,C57,Emodin,3220,-7.0,NPASS,Emodin,-7.0,A,ok
+MTNR1B,Z02,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide,2877,-7.7,ZINC12,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide,-7.7,A,ok
+MTNR1B,Z04,Propionamide,216303,-7.6,ZINC12,Propionamide,-7.6,A,ok
+MTNR1B,C103,Melatonin,896,-7.3,NPASS,Melatonin,-7.3,A,ok
+AKT2,C105,Chelerythrine,2703,-10.4,NPASS,Chelerythrine,-10.4,A,ok
+AKT2,C109,Alvocidib,5287969,-10.2,NPASS,Alvocidib,-10.2,A,ok
+AKT2,C107,A-443654,10172943,-9.3,NPASS,A-443654,-9.3,A,ok
+PTPN1,C412,Xambioona,73352581,-9.0,NPASS,Xambioona,-9.0,A,ok
+PTPN1,C185,18Alpha-Glycyrrhetinic Acid,73398,-8.8,NPASS,18Alpha-Glycyrrhetinic Acid,-8.8,A,ok
+PTPN1,C360,18Beta-Glycyrrhetic Acid,9897771,-8.8,NPASS,18Beta-Glycyrrhetic Acid,-8.8,A,ok
+PTPN1,C320,Taiwaniaflavone,44456685,-8.8,NPASS,Taiwaniaflavone,-8.8,A,ok
+PTPN1,C212,Oleanderolide,11113483,-8.7,NPASS,Oleanderolide,-8.7,A,ok
+INSR,C457,Altertoxin I,104860,-9.3,NPASS,Altertoxin I,-9.3,A,ok
+INSR,C109,Alvocidib,5287969,-9.2,NPASS,Alvocidib,-9.2,A,ok
+INSR,C107,A-443654,10172943,-9.1,NPASS,A-443654,-9.1,A,ok
+INSR,C105,Chelerythrine,2703,-8.6,NPASS,Chelerythrine,-8.6,A,ok
+INSR,C456,Gefitinib,123631,-8.6,NPASS,Gefitinib,-8.6,A,ok
+INSR,C452,Ellagic Acid,5281855,-8.5,NPASS,Ellagic Acid,-8.5,A,ok
+AMPK,C105,Chelerythrine,2703,-10.2,NPASS,Chelerythrine,-10.2,B,ok
+AMPK,C111,Sp-600125,51402697,-8.8,NPASS,Sp-600125,-8.8,B,ok
+AMPK,C97,Rohitukine,13422573,-8.4,NPASS,Rohitukine,-8.4,B,ok
+AMPK,C112,Sb-202190,5169,-8.0,NPASS,Sb-202190,-8.0,B,ok
+SLC2A4,C404,Ursolic Acid,64945,-10.4,NPASS,Ursolic Acid,-10.4,A,ok
+SLC2A4,C168,Oleanolic Acid,10494,-10.3,NPASS,Oleanolic_Acid,-10.3,A,ok
+SLC2A4,C461,Euscaphic Acid,471426,-9.9,NPASS,Euscaphic Acid,-9.9,A,ok
+SLC2A4,C462,Betulinic Acid,64971,-9.9,NPASS,Betulinic Acid,-9.9,A,ok
+SLC2A4,C463,Corosolic Acid,6918774,-9.7,NPASS,Corosolic Acid,-9.7,A,ok
+SLC2A4,C296,Xanthoangelol,643007,-9.2,NPASS,Xanthoangelol,-9.2,A,ok
+SLC2A4,C292,Asiatic Acid,119034,-9.0,NPASS,Asiatic Acid,-9.0,A,ok
+SLC2A4,C338,Madecassic Acid,73412,-8.9,NPASS,Madecassic Acid,-8.9,A,ok
+SLC2A4,C193,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,6438503,-8.7,NPASS,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,-8.7,A,ok

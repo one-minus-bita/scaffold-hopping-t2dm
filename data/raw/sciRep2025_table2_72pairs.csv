@@ -1,0 +1,73 @@
+gene,compound_id,name,pubchem_cid,docking_score
+GPD2,C04,Moracin D,641378,-9.8
+GPD2,C03,Moracin P,14539884,-9.7
+IRS1,C05,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1-Methyl-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",478879,-7.1
+PPARG,C54,Pyrene,31423,-8.6
+PPARG,C60,Guggulsterone,6450278,-8.4
+PPARG,C57,Emodin,3220,-8.1
+PPARG,C39,Quercetin,5280343,-7.6
+PPARG,C31,Isoliquiritigenin,638278,-7.5
+PPARG,C42,Angolensin,3584988,-7.5
+PPARG,C26,2-Naphthalen-1-Ylacetic Acid,6862,-7.2
+PPARG,C95,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,8398,-7.4
+PPARG,C65,Ethacrynic Acid,3278,-6.8
+PPARG,C58,Capsaicin,1548943,-6.9
+PPARG,C69,Colforsin,47936,-6.5
+PPARG,C11,Plantagineoside A,71453290,-9.3
+PPARG,C88,Isosilybin A,11059920,-9.1
+PPARG,C90,Chrysin,5281607,-8.7
+PPARG,C08,Plantagineoside B,71449654,-8.7
+PPARG,C13,Piperitol,70695728,-8.7
+PPARG,C24,Bavachinin A,10337211,-8.6
+PPARG,C73,Rotenone,6758,-8.4
+PPARG,C15,Silibinin,5213,-8.6
+PPARG,C10,Bavachinin,44584224,-8.5
+PPARG,C44,Saurufuran B,11723307,-8.1
+PPARG,C68,Rhein,10168,-8.1
+PPARG,C56,Cycloheximide,6197,-7.8
+PPARG,C61,Quinidine,441074,-7.8
+PPARG,C45,4-(2-Phenylpropan-2-Yl)Phenol,11742,-7.7
+PPARG,C82,Pseudobaptigenin,5281805,-7.7
+PPARG,C09,Yangonin,5281575,-7.5
+PPARG,C74,Warfarin,54678486,-7.4
+PPARG,C14,Cladrin,5748605,-7.4
+PPARG,C66,Syringetin,5281953,-7.3
+PPARG,C28,Odoratin,13965473,-7.3
+PPARG,C80,Phenothiazine,7108,-7.2
+IAPP,C96,Curcumin,5281767,-35.6
+GCK,C97,Rohitukine,13422573,-7.8
+ABCC8,Z01,Glyburide,51375036,-10.7
+ABCC8,C99,Berberrubine,72704,-8.5
+ABCC8,C98,Berberine Chloride,12456,-8.2
+MAPK8,C100,Apigenin,5280443,-7.1
+MAPK8,C57,Emodin,3220,-7.0
+MTNR1B,Z02,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide,2877,-7.7
+MTNR1B,Z04,Propionamide,216303,-7.6
+MTNR1B,C103,Melatonin,896,-7.3
+AKT2,C105,Chelerythrine,2703,-10.4
+AKT2,C109,Alvocidib,5287969,-10.2
+AKT2,C107,A-443654,10172943,-9.3
+PTPN1,C412,Xambioona,73352581,-9.0
+PTPN1,C185,18Alpha-Glycyrrhetinic Acid,73398,-8.8
+PTPN1,C360,18Beta-Glycyrrhetic Acid,9897771,-8.8
+PTPN1,C320,Taiwaniaflavone,44456685,-8.8
+PTPN1,C212,Oleanderolide,11113483,-8.7
+INSR,C457,Altertoxin I,104860,-9.3
+INSR,C109,Alvocidib,5287969,-9.2
+INSR,C107,A-443654,10172943,-9.1
+INSR,C105,Chelerythrine,2703,-8.6
+INSR,C456,Gefitinib,123631,-8.6
+INSR,C452,Ellagic Acid,5281855,-8.5
+AMPK,C105,Chelerythrine,2703,-10.2
+AMPK,C111,Sp-600125,51402697,-8.8
+AMPK,C97,Rohitukine,13422573,-8.4
+AMPK,C112,Sb-202190,5169,-8.0
+SLC2A4,C404,Ursolic Acid,64945,-10.4
+SLC2A4,C168,Oleanolic Acid,10494,-10.3
+SLC2A4,C461,Euscaphic Acid,471426,-9.9
+SLC2A4,C462,Betulinic Acid,64971,-9.9
+SLC2A4,C463,Corosolic Acid,6918774,-9.7
+SLC2A4,C296,Xanthoangelol,643007,-9.2
+SLC2A4,C292,Asiatic Acid,119034,-9.0
+SLC2A4,C338,Madecassic Acid,73412,-8.9
+SLC2A4,C193,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,6438503,-8.7

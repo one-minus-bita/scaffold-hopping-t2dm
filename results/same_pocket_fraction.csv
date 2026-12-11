@@ -1,0 +1,14 @@
+target,sum,count,frac,reference_pockets
+ABCC8,2,2,1.0,A
+AKT2,11,11,1.0,A
+AMPK,5,6,0.83,"B,C"
+GAA,0,3,0.0,A
+GCK,1,1,1.0,A
+GPD2,3,4,0.75,"A,C"
+INSR,16,18,0.89,A
+IRS1,1,2,0.5,B
+MAPK8,2,2,1.0,A
+MTNR1B,8,8,1.0,"A,B,C"
+PPARG,81,88,0.92,"A,B"
+PTPN1,195,333,0.59,A
+SLC2A4,9,9,1.0,"A,B"

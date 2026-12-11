@@ -1,0 +1,22 @@
+name,drug_class,smiles,expected_formula,expected_mw
+Metformin,Biguanide,CN(C)C(=N)N=C(N)N,C4H11N5,129.16
+Sitagliptin,DPP-4 inhibitor,N[C@@H](CC(=O)N1CCn2c(C1)nnc2C(F)(F)F)Cc1cc(F)c(F)cc1F,C16H15F6N5O,407.31
+Vildagliptin,DPP-4 inhibitor,N#C[C@@H]1CCCN1C(=O)CNC12CC3CC(C1)CC(O)(C3)C2,C17H25N3O2,303.40
+Saxagliptin,DPP-4 inhibitor,N#C[C@@H]1[C@H]2C[C@H]2CN1C(=O)[C@@H](N)C12CC3CC(C1)CC(O)(C3)C2,C18H25N3O2,315.41
+Linagliptin,DPP-4 inhibitor,CC#CCn1c(nc2c1c(=O)n(c(=O)n2C)Cc1nc(C)c2ccccc2n1)N1CCC[C@@H](N)C1,C25H28N8O2,472.54
+Alogliptin,DPP-4 inhibitor,Cn1c(=O)cc(N2CCC[C@@H](N)C2)n(Cc2ccccc2C#N)c1=O,C18H21N5O2,339.39
+Empagliflozin,SGLT2 inhibitor,OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O,C23H27ClO7,450.91
+Dapagliflozin,SGLT2 inhibitor,CCOc1ccc(Cc2cc(ccc2Cl)[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc1,C21H25ClO6,408.87
+Canagliflozin,SGLT2 inhibitor,Cc1ccc(cc1Cc1ccc(s1)-c1ccc(F)cc1)[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,C24H25FO5S,444.52
+Ertugliflozin,SGLT2 inhibitor,CCOc1ccc(Cc2cc(ccc2Cl)[C@@]23OC[C@](CO)(O2)[C@@H](O)[C@H](O)[C@H]3O)cc1,C22H25ClO7,436.88
+Pioglitazone,Thiazolidinedione,CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1,C19H20N2O3S,356.44
+Rosiglitazone,Thiazolidinedione,CN(CCOc1ccc(CC2SC(=O)NC2=O)cc1)c1ccccn1,C18H19N3O3S,357.43
+Glimepiride,Sulfonylurea,CCC1=C(C)CN(C(=O)NCCc2ccc(cc2)S(=O)(=O)NC(=O)NC2CCC(C)CC2)C1=O,C24H34N4O5S,490.62
+Glipizide,Sulfonylurea,Cc1cnc(cn1)C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1,C21H27N5O4S,445.54
+Glibenclamide,Sulfonylurea,COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1,C23H28ClN3O5S,494.00
+Gliclazide,Sulfonylurea,Cc1ccc(cc1)S(=O)(=O)NC(=O)NN1CC2CCCC2C1,C15H21N3O3S,323.41
+Tolbutamide,Sulfonylurea,CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1,C12H18N2O3S,270.35
+Chlorpropamide,Sulfonylurea,CCCNC(=O)NS(=O)(=O)c1ccc(Cl)cc1,C10H13ClN2O3S,276.74
+Repaglinide,Meglitinide,CCOc1cc(CC(=O)N[C@@H](CC(C)C)c2ccccc2N2CCCCC2)ccc1C(=O)O,C27H36N2O4,452.59
+Nateglinide,Meglitinide,CC(C)[C@H]1CC[C@@H](CC1)C(=O)N[C@H](Cc1ccccc1)C(=O)O,C19H27NO3,317.42
+Miglitol,Alpha-glucosidase inhibitor,OCCN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO,C8H17NO5,207.22

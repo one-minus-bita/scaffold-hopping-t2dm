@@ -1,0 +1,3 @@
+name,drug_class,smiles,source
+Phenformin,Biguanide,NC(=N)NC(=N)NCCC1=CC=CC=C1,user-supplied (PubChem CID 8249)
+Buformin,Biguanide,CCCC\N=C(/N)N=C(N)N,user-supplied (PubChem CID 2468)

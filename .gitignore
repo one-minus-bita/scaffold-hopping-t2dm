@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+# large public sources: download them as described in README.md
+data/raw/zinc250k.csv
+data/raw/coconut/
+data/raw/coconut_or_np_pool_full.csv
+# licensed: re-export from DrugBank if you need to rerun src/10_curate_drugbank.py
+data/raw/drugbank_diabetes_raw.csv

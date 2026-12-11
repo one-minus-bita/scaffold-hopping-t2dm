@@ -1,0 +1,13 @@
+# versions used for the analyses in the manuscript (Python 3.13)
+rdkit==2026.9.2
+scikit-learn==1.9.1
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+openpyxl==3.1.5
+# ChemBERTa-2 embeddings (chemberta_local/run_chemberta.py) were computed on the authors' own machine with
+# torch and transformers and the model DeepChem/ChemBERTa-77M-MTR; add the versions from that machine here:
+# torch==
+# transformers==
+# AutoDock Vina 1.2.5 (command-line binary) is needed only to redo the docking in src/21_dock_rescreen.sh

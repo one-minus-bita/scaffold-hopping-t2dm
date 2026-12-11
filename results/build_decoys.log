@@ -1,0 +1,14 @@
+24 unique actives
+drug_class
+Alpha-glucosidase inhibitor                                2: Miglitol, Acarbose
+Biguanide                                                           1: Metformin
+DPP-4 inhibitor                5: Sitagliptin, Vildagliptin, Saxagliptin, Lin...
+Meglitinide                                          2: Repaglinide, Nateglinide
+SGLT2 inhibitor                4: Empagliflozin, Dapagliflozin, Canagliflozin...
+Sulfonylurea                   7: Glimepiride, Glipizide, Glibenclamide, Glic...
+Thiazolidinedione                   3: Pioglitazone, Rosiglitazone, Troglitazone
+ZINC pool: 249455
+{1: 923, 2: 227} decoys per tier
+1150 decoys; actives with fewer than 50 decoys (name, n, candidates per tier): [('Acarbose', 0, [0, 0, 0])]
+decoy-active property offsets: mean dMW -2.6, mean dlogP 0.04
+decoy 3D done in 1346s: 1150/1150 embedded
