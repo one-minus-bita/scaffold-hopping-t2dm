@@ -46,7 +46,9 @@ The five figures in the manuscript are drawn from the CSV files in `results/` (n
 All five use the shared style in `src/figstyle.py` (Inter font if installed, otherwise DejaVu Sans). `src/05_filter_and_esol_audit.py` also writes a first-draft Fig. 2 to the same file name; run `src/24_make_fig2_hires.py` afterwards to get the manuscript version. The older mid-project workflow drawing (`T2DM_benchmark_workflow.png`) was removed.
 
 ## Before publishing this repository
-- Licence: add an OSI-approved licence file for the code (and a Creative Commons licence for the data). The authors choose these; none is set here.
-- DrugBank: the full DrugBank workbook export (`data/raw/drugbank_diabetes_raw.csv`) is not included in the archive because DrugBank's licence governs redistribution. The derived table of the nine added drugs (`data/raw/extra_antidiabetics.csv`) and the curation log are included; check that DrugBank's terms allow this. To rerun `src/10_curate_drugbank.py` from the raw file, export it again from DrugBank.
-- ZINC250k and COCONUT are not included (size); the README commands show where to download them.
-- The archive DOI (Zenodo) and the repository URL go into the "Availability of data and materials" section of the manuscript.
+- ## Licence, data sources and citation
+- **Code** (`src/`, `chemberta_local/`): MIT licence, see `LICENSE`.
+- **Data and results produced in this study** (`results/`, `data/processed/`, `rescreen/`, `figures/`): Creative Commons Attribution 4.0 (CC BY 4.0), see `LICENSE-data.md`.
+- **Third-party material keeps its own terms.** The docking tables in `data/raw` come from Rahmani et al., Sci Rep 2025;15:43205 (https://doi.org/10.1038/s41598-025-27173-9); the ESOL solubility data are from Delaney, J Chem Inf Comput Sci 2004;44:1000-5; `data/raw/extra_antidiabetics.csv` (nine added drugs) is derived from DrugBank and is subject to DrugBank's licence terms.
+- **Not included in this repository:** ZINC250k, the COCONUT pool and the full DrugBank workbook (size and licensing). Download them from their sources as described in the commands above. `src/10_curate_drugbank.py` needs a fresh DrugBank export.
+- **How to cite:** the manuscript (Rahmani B, Moein H, Shiri-Shahsavar MR. Benchmarking molecular representations for scaffold hopping from approved antidiabetic drugs to natural products. J Cheminform, submitted) and the archived version of this repository: [Zenodo DOI to be added after the first release].
