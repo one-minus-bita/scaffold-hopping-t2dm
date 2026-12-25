@@ -1,0 +1,522 @@
+MODEL 1
+REMARK VINA RESULT:    -9.597      0.000      0.000
+REMARK INTER + INTRA:         -11.778
+REMARK INTER:                 -11.841
+REMARK INTRA:                   0.063
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1       4.273  -0.859  21.495  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1       4.249  -2.075  21.624  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       5.280  -0.251  20.810  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       6.423  -0.907  20.271  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       6.697  -2.240  20.343  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1       6.112  -2.969  20.751  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       7.883  -2.390  19.771  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       8.314  -1.173  19.389  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1       9.480  -0.957  18.886  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1       9.797  -0.001  18.721  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1      10.288  -2.004  18.573  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1      11.467  -1.819  18.328  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1       9.685  -3.384  18.465  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1       8.676  -3.627  19.607  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       7.430  -0.215  19.690  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1       7.498   0.789  19.523  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       5.252   0.775  20.722  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1       3.216   0.020  22.159  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       1.761  -0.484  22.024  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1       1.176  -0.929  23.368  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       3.327   1.467  21.704  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       3.494   1.800  20.345  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       3.573   3.144  19.955  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       3.493   4.160  20.911  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1       3.332   3.839  22.259  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       3.247   2.501  22.656  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1       9.419  -4.051  20.864  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1      10.739  -4.529  20.749  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1      11.480  -4.851  21.889  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1      10.913  -4.708  23.156  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1       9.603  -4.239  23.286  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1       8.859  -3.902  22.148  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -9.538      1.710      3.710
+REMARK INTER + INTRA:         -11.706
+REMARK INTER:                 -12.068
+REMARK INTRA:                   0.362
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1       2.846  -1.622  22.111  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1       3.048  -2.827  22.166  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       3.739  -0.795  21.501  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       4.999  -1.190  20.968  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       5.516  -2.451  20.971  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1       5.067  -3.301  21.313  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       6.723  -2.341  20.436  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       6.928  -1.043  20.143  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1       8.045  -0.581  19.698  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1       8.182   0.425  19.602  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1       9.043  -1.438  19.354  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1      10.173  -1.021  19.166  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1       8.712  -2.896  19.142  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1       7.738  -3.396  20.229  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       5.872  -0.287  20.467  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1       5.755   0.721  20.362  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       3.522   0.212  21.474  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1       1.627  -1.000  22.785  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       1.803   0.466  23.242  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1       1.272   1.462  22.206  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       1.122  -1.862  23.932  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       1.559  -3.191  24.101  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       1.091  -3.953  25.180  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       0.184  -3.403  26.090  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1      -0.257  -2.090  25.927  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       0.209  -1.321  24.857  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1       8.515  -3.756  21.485  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1       9.726  -4.463  21.362  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1      10.506  -4.741  22.487  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1      10.086  -4.322  23.751  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1       8.884  -3.622  23.890  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1       8.103  -3.330  22.764  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -9.534      1.700      3.033
+REMARK INTER + INTRA:         -11.701
+REMARK INTER:                 -11.496
+REMARK INTRA:                  -0.204
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1       4.969  -1.540  20.272  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1       4.693  -2.292  21.196  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       6.181  -1.612  19.655  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       7.258  -2.456  20.050  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       7.257  -3.329  21.096  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1       6.480  -3.541  21.721  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       8.477  -3.846  21.129  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       9.193  -3.276  20.140  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1      10.450  -3.489  19.959  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1      10.967  -2.943  19.269  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1      11.088  -4.441  20.689  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1      12.306  -4.489  20.706  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1      10.265  -5.477  21.416  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1       9.037  -4.823  22.085  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       8.466  -2.394  19.444  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1       8.752  -1.817  18.653  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       6.364  -0.962  18.877  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1       3.995  -0.452  19.829  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       4.517   0.485  18.716  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1       3.783   1.830  18.701  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       3.483   0.354  21.013  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       2.176   0.181  21.511  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       1.740   0.924  22.616  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       2.596   1.846  23.226  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1       3.889   2.027  22.736  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       4.334   1.286  21.638  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1       9.445  -4.214  23.417  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1       8.457  -3.635  24.236  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1       8.783  -3.138  25.501  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1      10.098  -3.204  25.962  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1      11.092  -3.771  25.158  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1      10.769  -4.283  23.894  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -9.098      8.547     11.340
+REMARK INTER + INTRA:         -11.163
+REMARK INTER:                 -10.552
+REMARK INTRA:                  -0.611
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1       8.462  -4.011  27.318  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1       7.658  -3.099  27.448  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       9.090  -4.544  28.402  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       8.973  -4.068  29.739  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       8.217  -3.015  30.157  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1       7.593  -2.440  29.590  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       8.462  -2.894  31.454  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       9.360  -3.839  31.794  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1       9.884  -3.932  32.966  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1      10.643  -4.593  33.136  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1       9.424  -3.150  33.978  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1      10.058  -3.051  35.015  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1       8.086  -2.468  33.824  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1       7.932  -1.890  32.401  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       9.711  -4.592  30.745  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1      10.371  -5.369  30.712  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       9.754  -5.316  28.242  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1       8.840  -4.531  25.934  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       9.638  -3.542  25.054  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1      11.127  -3.516  25.418  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       7.626  -5.057  25.184  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       6.582  -5.727  25.851  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       5.466  -6.182  25.135  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       5.386  -5.980  23.754  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1       6.418  -5.322  23.085  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       7.531  -4.860  23.793  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1       8.629  -0.542  32.319  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1       9.907  -0.467  31.731  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1      10.543   0.767  31.566  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1       9.917   1.940  31.991  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1       8.650   1.881  32.579  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1       8.002   0.649  32.737  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -9.016     10.979     13.821
+REMARK INTER + INTRA:         -11.061
+REMARK INTER:                 -10.590
+REMARK INTRA:                  -0.472
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1       8.098  -3.842  31.451  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1       7.572  -2.963  30.782  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       8.278  -3.683  32.791  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       7.985  -2.499  33.527  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       7.474  -1.341  33.022  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1       7.187  -1.161  32.060  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       7.429  -0.498  34.044  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       7.921  -1.132  35.125  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1       8.106  -0.560  36.263  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1       8.588  -1.055  37.013  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1       7.655   0.707  36.465  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1       8.028   1.344  37.435  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1       6.636   1.280  35.510  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1       6.990   0.913  34.053  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       8.287  -2.388  34.841  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1       8.694  -3.088  35.461  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       8.719  -4.454  33.313  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1       8.633  -5.112  30.795  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       9.992  -5.610  31.336  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1       9.857  -6.918  32.124  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       8.674  -4.983  29.280  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       7.549  -5.280  28.486  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       7.612  -5.131  27.093  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       8.792  -4.695  26.485  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1       9.913  -4.404  27.263  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       9.856  -4.544  28.653  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1       8.033   1.883  33.521  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1       8.559   1.683  32.230  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1       9.459   2.599  31.678  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1       9.851   3.721  32.408  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1       9.341   3.932  33.693  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1       8.429   3.024  34.247  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -8.755     15.266     17.615
+REMARK INTER + INTRA:         -10.740
+REMARK INTER:                 -10.377
+REMARK INTRA:                  -0.363
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1      -5.297  12.043  17.051  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1      -4.909  10.896  17.229  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1      -4.673  13.090  17.658  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1      -3.613  12.983  18.602  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1      -3.043  11.828  19.049  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1      -3.258  10.878  18.747  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1      -2.152  12.199  19.957  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1      -2.206  13.541  20.064  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1      -1.533  14.213  20.932  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1      -1.699  15.213  21.046  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1      -0.600  13.588  21.697  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1      -0.133  14.145  22.675  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1      -0.102  12.226  21.274  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1      -1.272  11.348  20.785  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1      -3.115  14.070  19.235  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1      -3.369  15.050  19.112  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1      -5.032  14.038  17.472  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1      -6.534  12.329  16.205  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1      -7.739  12.913  16.976  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1      -8.094  14.329  16.509  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1      -6.953  11.109  15.398  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1      -7.982  10.255  15.837  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1      -8.359   9.150  15.061  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1      -7.712   8.887  13.851  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1      -6.689   9.726  13.410  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1      -6.311  10.832  14.176  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1      -1.973  10.720  21.979  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1      -2.584   9.460  21.829  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1      -3.168   8.817  22.924  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1      -3.156   9.425  24.181  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1      -2.556  10.677  24.345  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1      -1.959  11.321  23.253  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -8.547      5.351      8.853
+REMARK INTER + INTRA:         -10.483
+REMARK INTER:                  -9.941
+REMARK INTRA:                  -0.542
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1      10.395  -2.647  27.333  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1      11.144  -2.409  26.395  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       9.307  -3.448  27.167  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       8.868  -3.998  25.929  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       9.461  -3.825  24.715  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1      10.322  -3.316  24.516  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       8.684  -4.456  23.847  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       7.642  -4.973  24.525  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1       6.649  -5.568  23.960  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1       5.833  -5.837  24.511  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1       6.690  -5.836  22.629  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1       5.677  -6.172  22.039  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1       8.018  -5.781  21.913  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1       8.837  -4.559  22.380  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       7.717  -4.703  25.834  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1       7.068  -4.963  26.576  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       8.710  -3.625  27.989  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1      10.616  -1.998  28.696  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1      12.043  -1.460  28.946  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1      12.094   0.072  28.930  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1      10.184  -2.918  29.829  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       9.292  -2.483  30.829  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       8.897  -3.361  31.848  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       9.389  -4.668  31.881  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1      10.276  -5.105  30.896  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1      10.670  -4.238  29.874  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1       8.379  -3.320  21.627  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1       8.734  -3.174  20.272  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1       8.265  -2.088  19.527  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1       7.442  -1.132  20.124  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1       7.084  -1.262  21.469  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1       7.541  -2.354  22.219  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -8.453      8.866     11.292
+REMARK INTER + INTRA:         -10.367
+REMARK INTER:                  -9.871
+REMARK INTRA:                  -0.496
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1      11.072  -2.592  27.995  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1      11.277  -2.567  29.200  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1      11.625  -1.655  27.176  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1      12.385  -0.531  27.605  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1      12.692  -0.208  28.893  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1      12.463  -0.740  29.733  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1      13.350   0.940  28.825  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1      13.414   1.303  27.530  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1      13.905   2.424  27.128  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1      13.823   2.697  26.148  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1      14.535   3.242  28.012  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1      14.788   4.395  27.708  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1      14.978   2.679  29.341  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1      13.888   1.759  29.931  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1      12.814   0.410  26.733  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1      12.707   0.433  25.719  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1      11.429  -1.723  26.166  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1      10.136  -3.629  27.380  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       9.421  -3.184  26.085  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1       9.909  -3.961  24.858  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       9.132  -4.147  28.398  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       9.456  -5.190  29.287  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       8.515  -5.632  30.227  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       7.248  -5.045  30.284  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1       6.917  -4.014  29.404  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       7.852  -3.565  28.467  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1      12.838   2.601  30.638  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1      11.583   2.029  30.926  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1      10.623   2.746  31.645  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1      10.898   4.043  32.080  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1      12.137   4.626  31.799  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1      13.109   3.908  31.089  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -8.263     10.234     12.071
+REMARK INTER + INTRA:         -10.133
+REMARK INTER:                  -9.545
+REMARK INTRA:                  -0.588
+REMARK UNBOUND:                 0.063
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3 
+REMARK    2  A    between atoms: C_3  and  C_4 
+REMARK    3  A    between atoms: C_3  and  C_26 
+REMARK       I    between atoms: C_4  and  N_6 
+REMARK       I    between atoms: N_6  and  C_7 
+REMARK    4  A    between atoms: C_17  and  C_18 
+ROOT
+HETATM    1  C   UNK N   1       8.324  -1.174  33.421  0.00  0.00     0.244 C 
+HETATM    2  O   UNK N   1       9.544  -1.251  33.417  0.00  0.00    -0.272 OA
+HETATM    3  N   UNK N   1       7.587  -1.740  32.426  0.00  0.00    -0.157 N 
+HETATM    4  C   UNK N   1       8.118  -2.370  31.264  0.00  0.00     0.714 A 
+HETATM    5  N   UNK N   1       9.438  -2.520  30.959  0.00  0.00    -0.114 N 
+ATOM      6  HN  UNK N   1      10.237  -2.244  31.529  1.00  0.00     0.206 HD
+HETATM    7  N   UNK N   1       9.464  -3.098  29.767  0.00  0.00    -0.099 N 
+HETATM    8  C   UNK N   1       8.190  -3.268  29.363  0.00  0.00     0.717 A 
+HETATM    9  N   UNK N   1       7.867  -3.718  28.201  0.00  0.00    -0.158 N 
+ATOM     10  HN  UNK N   1       6.890  -3.718  27.906  1.00  0.00     0.187 HD
+HETATM   11  C   UNK N   1       8.829  -4.194  27.367  0.00  0.00     0.238 C 
+HETATM   12  O   UNK N   1       8.579  -4.394  26.191  0.00  0.00    -0.273 OA
+HETATM   13  C   UNK N   1      10.185  -4.537  27.937  0.00  0.00     0.136 C 
+HETATM   14  C   UNK N   1      10.638  -3.460  28.945  0.00  0.00     0.169 C 
+HETATM   15  N   UNK N   1       7.316  -2.819  30.272  0.00  0.00    -0.019 N 
+ATOM     16  HN  UNK N   1       6.297  -2.816  30.227  1.00  0.00     0.203 HD
+HETATM   17  H   UNK N   1       6.562  -1.655  32.477  0.00  0.00     0.187 HD
+ENDROOT
+BRANCH   1  18
+HETATM   18  C   UNK N   1       7.592  -0.382  34.502  0.00  0.00     0.111 C 
+BRANCH  18  19
+HETATM   19  C   UNK N   1       7.342   1.106  34.171  0.00  0.00     0.014 C 
+HETATM   20  C   UNK N   1       6.114   1.662  34.901  0.00  0.00     0.006 C 
+ENDBRANCH  18  19
+BRANCH  18  21
+HETATM   21  C   UNK N   1       8.272  -0.525  35.855  0.00  0.00    -0.045 A 
+HETATM   22  C   UNK N   1       9.113   0.483  36.366  0.00  0.00     0.008 A 
+HETATM   23  C   UNK N   1       9.709   0.331  37.625  0.00  0.00     0.001 A 
+HETATM   24  C   UNK N   1       9.477  -0.823  38.379  0.00  0.00     0.000 A 
+HETATM   25  C   UNK N   1       8.649  -1.828  37.879  0.00  0.00     0.001 A 
+HETATM   26  C   UNK N   1       8.047  -1.681  36.626  0.00  0.00     0.008 A 
+ENDBRANCH  18  21
+ENDBRANCH   1  18
+BRANCH  14  27
+HETATM   27  C   UNK N   1      11.249  -2.285  28.198  0.00  0.00    -0.032 A 
+HETATM   28  C   UNK N   1      11.308  -1.028  28.831  0.00  0.00     0.009 A 
+HETATM   29  C   UNK N   1      11.935   0.054  28.206  0.00  0.00     0.001 A 
+HETATM   30  C   UNK N   1      12.503  -0.101  26.941  0.00  0.00     0.000 A 
+HETATM   31  C   UNK N   1      12.448  -1.341  26.298  0.00  0.00     0.001 A 
+HETATM   32  C   UNK N   1      11.833  -2.434  26.924  0.00  0.00     0.009 A 
+ENDBRANCH  14  27
+TORSDOF 4
+ENDMDL

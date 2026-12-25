@@ -1,0 +1,7 @@
+notation,task,AUC,n
+emb,"COCONUT vs ChEMBL/NPASS, natural products only",0.643,6446
+emb_flat,"COCONUT vs ChEMBL/NPASS, natural products only",0.656,6446
+emb_raw,"COCONUT vs ChEMBL/NPASS, natural products only",0.955,6446
+emb_rand1,"COCONUT vs ChEMBL/NPASS, natural products only",0.6,6446
+emb_rand2,"COCONUT vs ChEMBL/NPASS, natural products only",0.604,6446
+emb_rand3,"COCONUT vs ChEMBL/NPASS, natural products only",0.596,6446

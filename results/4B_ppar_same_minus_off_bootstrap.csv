@@ -1,0 +1,31 @@
+queries,method,diff_mean,ci_lo,ci_hi,ci_excludes_0
+troglitazone (pocket A),ECFP4,0.026,-0.147,0.201,False
+troglitazone (pocket A),ECFP4 (count),0.018,-0.149,0.175,False
+troglitazone (pocket A),MACCS,-0.111,-0.288,0.082,False
+troglitazone (pocket A),Gobbi 2D,-0.053,-0.237,0.108,False
+troglitazone (pocket A),ErG,-0.082,-0.253,0.074,False
+troglitazone (pocket A),USRCAT,-0.113,-0.288,0.053,False
+troglitazone (pocket A),ChemBERTa-2,-0.046,-0.22,0.119,False
+troglitazone (pocket A),ChemBERTa-2 (centred),-0.013,-0.188,0.161,False
+troglitazone (pocket A),ECFP4 centroid,-0.102,-0.276,0.066,False
+troglitazone (pocket A),ErG centroid,-0.082,-0.253,0.074,False
+troglitazone (pocket A),ChemBERTa-2 centroid,-0.046,-0.22,0.119,False
+troglitazone (pocket A),ChemBERTa-2 (centred) centroid,-0.013,-0.188,0.161,False
+troglitazone (pocket A),RRF ErG+USRCAT,-0.109,-0.275,0.053,False
+troglitazone (pocket A),RRF ECFP4+USRCAT,-0.045,-0.236,0.141,False
+troglitazone (pocket A),Random scores,0.023,-0.191,0.214,False
+rosiglitazone+pioglitazone (pocket B),ECFP4,0.011,-0.179,0.197,False
+rosiglitazone+pioglitazone (pocket B),ECFP4 (count),-0.025,-0.175,0.153,False
+rosiglitazone+pioglitazone (pocket B),MACCS,0.049,-0.124,0.209,False
+rosiglitazone+pioglitazone (pocket B),Gobbi 2D,0.06,-0.128,0.252,False
+rosiglitazone+pioglitazone (pocket B),ErG,0.139,-0.028,0.307,False
+rosiglitazone+pioglitazone (pocket B),USRCAT,0.195,0.009,0.376,True
+rosiglitazone+pioglitazone (pocket B),ChemBERTa-2,-0.013,-0.204,0.18,False
+rosiglitazone+pioglitazone (pocket B),ChemBERTa-2 (centred),-0.007,-0.2,0.174,False
+rosiglitazone+pioglitazone (pocket B),ECFP4 centroid,-0.071,-0.241,0.118,False
+rosiglitazone+pioglitazone (pocket B),ErG centroid,0.138,-0.028,0.306,False
+rosiglitazone+pioglitazone (pocket B),ChemBERTa-2 centroid,-0.022,-0.215,0.171,False
+rosiglitazone+pioglitazone (pocket B),ChemBERTa-2 (centred) centroid,-0.008,-0.205,0.18,False
+rosiglitazone+pioglitazone (pocket B),RRF ErG+USRCAT,0.222,0.041,0.399,True
+rosiglitazone+pioglitazone (pocket B),RRF ECFP4+USRCAT,0.163,-0.01,0.335,False
+rosiglitazone+pioglitazone (pocket B),Random scores,0.087,-0.103,0.278,False

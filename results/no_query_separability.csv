@@ -1,0 +1,5 @@
+representation,"NP positives vs COCONUT decoys (CV AUC, no query)","35 drugs vs ZINC decoys (CV AUC, no query)"
+ChemBERTa-2 (isomeric),0.767,0.905
+ChemBERTa-2 (flat),0.772,0.905
+ECFP4 bits,0.845,0.937
+RDKit descriptors (208),0.77,0.933

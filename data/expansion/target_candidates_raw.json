@@ -1,0 +1,120 @@
+{
+ "PTPN1": [
+  [
+   "CHEMBL335",
+   "Tyrosine-protein phosphatase non-receptor type 1"
+  ]
+ ],
+ "PPARG": [
+  [
+   "CHEMBL235",
+   "Peroxisome proliferator-activated receptor gamma"
+  ]
+ ],
+ "DPP4": [
+  [
+   "CHEMBL284",
+   "Dipeptidyl peptidase 4"
+  ]
+ ],
+ "SGLT2": [
+  [
+   "CHEMBL3884",
+   "Sodium/glucose cotransporter 2"
+  ]
+ ],
+ "FFAR1(GPR40)": [
+  [
+   "CHEMBL4422",
+   "Free fatty acid receptor 1"
+  ]
+ ],
+ "AKR1B1": [
+  [
+   "CHEMBL1900",
+   "Aldo-keto reductase family 1 member B1"
+  ]
+ ],
+ "GSK3B": [
+  [
+   "CHEMBL262",
+   "Glycogen synthase kinase-3 beta"
+  ]
+ ],
+ "HSD11B1": [
+  [
+   "CHEMBL4235",
+   "11-beta-hydroxysteroid dehydrogenase 1"
+  ]
+ ],
+ "INSR": [
+  [
+   "CHEMBL1981",
+   "Insulin receptor"
+  ]
+ ],
+ "AMY2A": [
+  [
+   "CHEMBL2045",
+   "Pancreatic alpha-amylase"
+  ]
+ ],
+ "MGAM": [
+  [
+   "CHEMBL2074",
+   "Maltase-glucoamylase"
+  ]
+ ],
+ "GCK": [
+  [
+   "CHEMBL3820",
+   "Hexokinase-4"
+  ],
+  [
+   "CHEMBL5330",
+   "Mitogen-activated protein kinase kinase kinase kinase 2"
+  ]
+ ],
+ "PPARA": [
+  [
+   "CHEMBL239",
+   "Peroxisome proliferator-activated receptor alpha"
+  ]
+ ],
+ "PPARD": [
+  [
+   "CHEMBL3979",
+   "Peroxisome proliferator-activated receptor delta"
+  ]
+ ],
+ "FBP1": [
+  [
+   "CHEMBL3975",
+   "Fructose-1,6-bisphosphatase 1"
+  ]
+ ],
+ "GPR119": [
+  [
+   "CHEMBL5652",
+   "Glucose-dependent insulinotropic receptor"
+  ]
+ ],
+ "PRKAA2": [
+  [
+   "CHEMBL2116",
+   "5'-AMP-activated protein kinase catalytic subunit alpha-2"
+  ]
+ ],
+ "GLP1R": [
+  [
+   "CHEMBL1784",
+   "Glucagon-like peptide 1 receptor"
+  ]
+ ],
+ "GAA": [
+  [
+   "CHEMBL2608",
+   "Lysosomal alpha-glucosidase"
+  ]
+ ]
+}

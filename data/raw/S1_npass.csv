@@ -1,0 +1,503 @@
+Target no.,Target name,NP No.,NPASS NP name,NPASS ID,PubChem ID,Plant scientific name
+1,GLYCEROL-3-PHOSPHATE DEHYDROGENASE 2,,,,,
+,,C01,Moracin C,NPC167576,155248,Morus alba
+,,C02,Butyl Lucidenate N,NPC307954,46184563,Homalium zeylanicum
+,,C03,(+/-)-Moracin P,NPC45124,14539884,Morus alba
+,,C04,Moracin D,NPC72370,641378,Broussonetia papyrifera
+2,INSULIN RECEPTOR SUBSTRATE 1,,,,,
+,,C05,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",NPC242923,478879,Salvia chinensis
+,,C06,"5-[5-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1-Methyl-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",NPC280638,188306,Salvia chinensis
+,,C07,Staurosporine,NPC98371,44259,Streptocaulon juventas
+3,PEROXISOME PROLIFERATOR-ACTIVATED RECEPTOR-GAMMA,,,,,
+,,C08,Plantagineoside B,NPC106944,71449654,Tacca plantaginea
+,,C09,Yangonin,NPC109637,5281575,Piper methysticum
+,,C10,Bavachinin,NPC110969,44584224,Cullen corylifolium
+,,C11,Plantagineoside A,NPC116229,71453290,Tacca plantaginea
+,,C12,4-Nonylphenol,NPC123273,1752,Schisandra chinensis
+,,C13,Piperitol,NPC123526,70695728,Artemisia argyi
+,,C14,Cladrin,NPC12377,5748605,Spatholobus suberectus
+,,C15,Silibinin,NPC125039,5213,Lycium chinense
+,,C16,"(1'r,2'r)-4-O-Methylguaiacyl Glycerol",NPC135961,11042473,Asarum sieboldii
+,,C17,"2,4-Hexadienal",NPC144407,637564,Cullen corylifolium
+,,C18,"Dodeca-2E,4E,8Z,10Z-Tetraenoic Acid Isobutylamide",NPC145032,11413953,Echinacea purpurea
+,,C19,"(3R,5R)-3,5-Dihydroxy-1,7-Bis(4-Hydroxyphenyl)Heptane 3-O-Beta-D-Glucopyranoside",NPC160854,10896097,Tacca chantrieri
+,,C20,Resveratrol,NPC161571,445154,Belamcanda chinensis
+,,C21,Tirotundin,NPC162071,9975297,Barleria prionitis
+,,C22,Amorfrutin A,NPC163846,17950432,Amorpha fruticosa
+,,C23,"Dodeca-2E,4Z,10Z-Trien-8-Ynoic Acid Isobutylamide",NPC163912,15609888,Echinacea purpurea
+,,C24,Bavachinin A,NPC169591,10337211,Cullen corylifolium
+,,C25,7-Hydroxy-2-(4-Hydroxyphenyl)Chromen-4-One,NPC172262,5282073,Broussonetia papyrifera
+,,C26,2-Naphthalen-1-Ylacetic Acid,NPC172925,6862,Carapichea ipecacuanha
+,,C27,Digoxin,NPC173555,2724385,Digitalis purpurea
+,,C28,Odoratin,NPC181209,13965473,Astragalus membranaceus
+,,C29,Chrysoeriol,NPC183950,5280666,Salvia miltiorrhiza
+,,C30,Saurufuran A,NPC187547,643734,Saururus chinensis
+,,C31,Isoliquiritigenin,NPC19174,638278,Dalbergia odorifera
+,,C32,Pluviatilol,NPC193666,70695727,Garcinia oligantha
+,,C33,"Ethyl (9E,12E,15E)-Octadeca-9,12,15-Trienoate",NPC200845,6371716,Lonicera japonica
+,,C34,Methyl Dodecanoate,NPC201622,8139,Angelica dahurica
+,,C35,Dodecanoate,NPC201844,3893,Akebia trifoliata
+,,C36,"2,4-Dimethylphenol",NPC204210,7771,Trichosanthes kirilowii
+,,C37,Benzofuran,NPC206007,9223,Curcuma zedoaria
+,,C38,Tagitinin A,NPC206614,181254,barleria prionitis
+,,C39,Quercetin,NPC20791,5280343,Prunus cerasus
+,,C40,2-Hydroxy-2-Phenylacetonitrile,NPC211237,10758,Prunus armeniaca
+,,C41,Oxedrine,NPC213,7172,Evodia rutaecarpa
+,,C42,Angolensin,NPC213603,3584988,Pterocarpus indicus
+,,C43,Palmitic Acid,NPC216630,985,Akebia trifoliata
+,,C44,Saurufuran B,NPC21831,11723307,Saururus chinensis
+,,C45,4-(2-Phenylpropan-2-Yl)Phenol,NPC225464,11742,Panax ginseng
+,,C46,Michler's Ketone,NPC226143,7031,Phellodendron chinense
+,,C47,Colchicine,NPC226941,6167,Polanisia dodecandra
+,,C48,Furan-2-Ylmethyl Acetate,NPC229387,12170,Panax ginseng
+,,C49,Acacetin,NPC231772,5280442,Scutellaria baicalensis
+,,C50,Griseofulvin,NPC234053,441140,Blumea obliqua
+,,C51,"2,4-Dihydroxybenzoic Acid",NPC241089,1491,Artocarpus heterophyllus
+,,C52,"3-(3,4-Dihydroxyphenyl)-7-Hydroxychromen-4-One",NPC242893,5284648,Sophora flavescens
+,,C53,Chlorothalonil,NPC245531,15910,Curcuma longa
+,,C54,Pyrene,NPC245896,31423,Atractylodes lancea
+,,C55,Sesamol,NPC247871,68289,Acanthopanax gracilistylus
+,,C56,Cycloheximide,NPC253703,6197,Ceiba pentandra
+,,C57,Emodin,NPC254847,3220,Cassia obtusifolia
+,,C58,Capsaicin,NPC255550,1548943,Capsicum annuum
+,,C59,"(1R,2S,5R,6R)-5'-O-Methylpluviatilol",NPC255566,57404419,Garcinia oligantha
+,,C60,Guggulsterone,NPC2634,6450278,Eupatorium inulifolium
+,,C61,Quinidine,NPC264166,441074,Cinchona calisaya
+,,C62,Sodium Lauryl Sulfate,NPC272426,3423265,Glycyrrhiza glabra
+,,C63,"N-Isobutyl-(2E,4E)-Dodecadienamide",NPC273023,6443006,Aglaia perviridis
+,,C64,Decanoic Acid,NPC279026,2969,Akebia trifoliata
+,,C65,Ethacrynic Acid,NPC282294,3278,Centella asiatica
+,,C66,Syringetin,NPC28274,5281953,Nelumbo nucifera
+,,C67,Iodoform,NPC286641,6374,Platycarphella carlinoides
+,,C68,Rhein,NPC288089,10168,Aloe vera
+,,C69,Colforsin,NPC289702,47936,Siraitia grosvenorii
+,,C70,Dichlorvos,NPC290971,3039,Myristica fragrans
+,,C71,Methyleugenol,NPC292792,7127,Akebia trifoliata
+,,C72,"Hexadeca-2E,9Z,12Z,14E-Tetraenoic Acid Isobutylamide",NPC297020,44140283,Echinacea purpurea
+,,C73,Rotenone,NPC298093,6758,Goniothalamus giganteus
+,,C74,Warfarin,NPC2989,54678486,Arachniodes exilis
+,,C75,"Dodeca-2E,4E,8Z,10E-Tetraenoic Acid Isobutylamide",NPC304223,6440539,Asarum sieboldii
+,,C76,"N-Isobutyl-2E,4E,8Z-Decatrienamide",NPC307435,14427412,Asarum sieboldii
+,,C77,Thiram,NPC309367,5455,Juncus effusus
+,,C78,Questiomycin B,NPC311660,5801,Aconitum carmichaelii
+,,C79,Metolachor,NPC316582,4169,Oryza sativa
+,,C80,Phenothiazine,NPC328877,7108,Mimosa pudica
+,,C81,Amorphastilbol,NPC33728,6440462,Amorpha fruticosa
+,,C82,Pseudobaptogenin,NPC35544,5281805,Carpha glomerata
+,,C83,Diosmetin,NPC52005,5281612,Nerium oleander
+,,C84,"(2E,4E,8Z,10E/Z)-N-Isobutyl-2,4,8,10-Dodecatetraenamide",NPC54542,70693621,Garcinia oligantha
+,,C85,Anisaldehyde,NPC57879,31244,Akebia trifoliata
+,,C86,"3,5,5-Trimethylcyclohex-2-En-1-One",NPC64866,6544,Chrysanthemum x morifolium
+,,C87,Digitoxin,NPC72260,441207,Digitalis purpurea
+,,C88,Isosilybin A,NPC72787,11059920,Silybum marianum
+,,C89,Mycophenolic Acid,NPC75694,446541,Dacrycarpus imbricatus
+,,C90,Chrysin,NPC78540,5281607,Scutellaria baicalensis
+,,C91,"(3R,5R)-3,5-Dihydroxy-1-(3,4-Dihydroxyphenyl)-7-(4-Hydroxyphenyl)-Heptane 3-O-Beta-D-Glucopyranoside",NPC79715,11071056,Tacca chantrieri
+,,C92,"Para-Menth-3-Ene-1,2,8-Triol",NPC82337,57404439,Asarum sieboldii
+,,C93,2-Methylpropyl Nitrite,NPC84750,10958,Leibnitzia anandria
+,,C94,Linoleic Acid,NPC85813,5280450,Akebia trifoliata
+,,C95,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,NPC99557,8398,Fallopia multiflora (Reynoutria multiflora)
+4,Islet amyloid polypeptide,,,,,
+,,C96,Curcumin,NPC109083,5281767,Curcuma zedoaria
+5,HEXOKINASE IV (Glucokinase),,,,,
+,,C97,Rohitukine,NPC129578,13422573,Dysoxylum binectariferum
+6,"SULFONYLUREA RECEPTOR 1 (ATP-BINDING CASSETTE, SUBFAMILY C, MEMBER 8)",,,,,
+,,C98,Berberine Chloride,NPC296482,12456,Hydrastis canadensis
+,,C99,Berberrubine,NPC4669,72704,Berberis vulgaris
+7,MITOGEN-ACTIVATED PROTEIN KINASE 8 (c-Jun N-terminal kinase),,,,,
+,,C100,Apigenin,NPC50898,5280443,Sophora flavescens
+,,C57,Emodin,NPC254847,3220,Cassia obtusifolia
+8,MELATONIN RECEPTOR 1B,,,,,
+,,C101,Dopamine,NPC146422,681,Spinacia oleracea
+,,C102,Serotonin,NPC220765,5202,Actinidia deliciosa
+,,C103,Melatonin,NPC307963,896,Zea mays
+,,C104,5-Meo-Dmt,NPC92111,1832,Evodia rutaecarpa (Tetradium ruticarpum)
+9,"Serine/threonine-protein kinase AKT2 (V-AKT MURINE THYMOMA VIRAL ONCOGENE HOMOLOG 2
+/ PROTEIN KINASE B)",,,,,
+,,C105,Chelerythrine,NPC100079,2703,Broussonetia kazinoki
+,,C106,Harman,NPC179787,5281404,Peganum harmala
+,,C97,Rohitukine,NPC129578,13422573,Dysoxylum binectariferum
+,,C107,A-443654,NPC180504,10172943,Huperzia serrata
+,,C108,Harmine,NPC232727,5280953,Peganum harmala
+,,C109,Alvocidib,NPC264938,5287969,Dysoxylum binectariferum
+,,C110,1-(5-Isoquinolinesulfonyl)-2-Methylpiperazine,NPC469897,449240,Lantana camara
+,,C111,Sp-600125,NPC470090,51402697,Mammea siamensis
+,,C112,Sb-202190,NPC471603,5169,Mammea siamensis
+,,C113,Sunitinib,NPC476118,5329102,Salvia scapiformis
+,,C114,Harmalol,NPC72980,3565,Peganum harmala
+,,C115,Harmaline,NPC84478,3564,Peganum harmala
+,,C116,Staurosporine,NPC98371,44259,Streptocaulon juventas
+10,PROTEIN-TYROSINE PHOSPHATASE/ non-receptor type 1/ Protein-tyrosine phosphatase 1B,,,,,
+,,C117,Salicylic acid,NPC100551,338,Broussonetia kazinoki
+,,C118,Erythrodiol,NPC101475,101761,Kaempferia marginata
+,,C119,Eryvarin K,NPC102044,11187348,Erythrina abyssinica
+,,C120,Kumujian C,NPC102755,5317375,Picrasma quassioides
+,,C121,Curcumanolides A,NPC103987,10014272,Curcuma heyneana
+,,C122,Licoagrochalcone C,NPC105213,5318990,glycyrrhiza glabra
+,,C123,Sigmoidin B,NPC106976,73205,Erythrina sigmoidea
+,,C124,Abyssinones Iii,NPC110303,10408069,glycyrrhiza inflata
+,,C125,Licochalcone B,NPC110419,5318999,Glycyrrhiza glabra
+,,C126,"(3beta,4alpha,5alpha)-4-Methylergost-24(28)-ene-3-ol",NPC111234,71718619,Feretia apodanthera
+,,C127,Sigmoidin E,NPC111786,195173,Erythrina sigmoidea
+,,C128,Gypensapogenin E,NPC112009,71517216,Gynostemma pentaphyllum
+,,C129,Celastrol,NPC112454,122724,salacia kraussii
+,,C130,Rotundic Acid,NPC114159,12315075,Euscaphis japonica
+,,C131,(-)-Pinoresinol,NPC115207,12309637,Daphne genkwa
+,,C132,Erybreadin B,NPC115335,45268827,Erythrina abyssinica
+,,C133,Isozedoarondiol,NPC115719,14632999,Curcuma zedoaria
+,,C134,Coussaric Acid,NPC116457,641672,Diospyros kaki
+,,C135,Erystagallin A,NPC117048,10410005,Erythrina abyssinica
+,,C136,Usimine C,NPC117713,101865653,Helleborus niger
+,,C137,Trrap-IN-1,NPC118114,46880035,Erythrina abyssinica
+,,C138,Sigmoidin C,NPC118256,44424648,Erythrina abyssinica
+,,C139,Glabridin,NPC118683,124052,Sophora flavescens
+,,C140,Acetyl Oleanolic Acid,NPC120840,151202,Evodia rutaecarpa
+,,C141,Addisofuran B,NPC12148,44432364,Erythrina addisoniae
+,,C142,Castanin (Afrormosin),NPC121522,5281704,Amorpha fruticosa
+,,C143,"3Alpha,24,29-Trihydroxyolean-12-En-28-Oic Acid",NPC121798,44568935,Diospyros kaki
+,,C144,Abyssinoflavanone Vi,NPC122365,16737096,Erythrina abyssinica
+,,C145,"6,7-Dihydroxy-2-(4-Hydroxyphenyl)Chromen-4-One",NPC12367,10355753,Cistanche deserticola
+,,C146,Kumujian A,NPC123839,11701473,Celastrus angulatus
+,,C147,Zedoarondiol,NPC124289,24834047,Curcuma zedoaria
+,,C148,Arteminorin D,NPC126206,44178673,Morinda citrifolia
+,,C149,5-Methoxycanthinone,NPC12649,259218,brucea javanica
+,,C150,Gypensapogenin C,NPC126993,57395175,Gynostemma pentaphyllum
+,,C151,Rhododendric Acid A,NPC127689,70684863,Eremophila spp.
+,,C152,Scutellarein,NPC130230,5281697,Scutellaria baicalensis
+,,C153,Epi-Oleanolic Acid,NPC130577,11869658,Salvia miltiorrhiza
+,,C154,Addisofuran A,NPC130581,44432363,Erythrina addisoniae
+,,C155,Kanzonol Y,NPC130899,10001604,Glycyrrhiza glabra
+,,C156,Abyssinone-Vi-4-O-Methyl Ether,NPC131039,11995582,Erythrina mildbraedii
+,,C157,"(20R,23R)-3Beta,20-Dihydroxyldammarane-24-Ene-21-Oic Acid-21,23-Lactone",NPC131665,71717335,Gynostemma pentaphyllum
+,,C158,Diospyric Acid B,NPC132824,13857523,Diospyros kaki
+,,C159,Phaeocaulisin F,NPC133844,71578717,Curcuma phaeocaulis
+,,C160,"(S)-5,7,8'-Trihydroxy-2',2'-Dimethyl-2,6'-Bichroman-4,4'-Dione",NPC134783,44589231,Erythrina abyssinica
+,,C161,Glycybenzofuran,NPC135325,46934435,Glycyrrhiza glabra
+,,C162,"(20S)-Dammarane-24(25)-Ene-3Beta,20,21-Tetrol",NPC13554,60201377,Gynostemma pentaphyllum
+,,C163,Ohioensin F,NPC137232,25033124,Eremophila spp.
+,,C164,"Trans-(7R,8R)-3-Methoxy-1'-Carboxy-4',7-Epoxy-8,3'-Oxyneolignan-4,9-Diol",NPC98809,72947031,Picrasma quassioides
+,,C165,Harman-3-Carboxylic Acid,NPC141454,5406157,Chimarrhis turbinata
+,,C166,Syringaresinol,NPC141765,443023,Ancistrocladus korupensis
+,,C167,Mulberrofuran W,NPC142308,45273151,Morus sp
+,,C168,Oleanolic_Acid,NPC142415,10494,Akebia trifoliata
+,,C169,Zedoarondiol,NPC142759,14632998,Curcuma zedoaria
+,,C170,Abyssinone Iv,NPC143896,7330513,Erythrina addisoniae
+,,C171,"(-)-3,3'-Bisdemethylpinoresinol",NPC146355,24992964,morinda citrifolia
+,,C172,Liquirtigenin,NPC147686,114829,Dalbergia odorifera
+,,C173,11-Keto Boswellic Acid,NPC148523,9847548,boswellia carterii
+,,C174,Licoagrochalcone D,NPC14875,5318991,Glycyrrhiza glabra
+,,C175,Picrasidine E,NPC148889,5320551,Picrasma quassioides
+,,C176,"19Alpha,24-Dihydroxyurs-12-En-3-On-28-Oic Acid",NPC148964,10600994,Diospyros kaki
+,,C177,Atranorin,NPC149618,68066,Ajuga decumbens
+,,C178,Sophorapterocarpan A,NPC150011,14017299,Erythrina abyssinica
+,,C179,Glabrol,NPC150408,11596309,Glycyrrhiza glabra
+,,C180,Isocurcumenol,NPC152017,12310886,zedoariae rhizoma
+,,C181,Picrasidine C,NPC152620,5315685,Picrasma quassioides
+,,C182,Isolaserpitin,NPC152771,15945056,Angelica keiskei
+,,C183,4-Hydroxyloncarpin,NPC156590,5889042,Cullen corylifolium
+,,C184,"(1R,2S,5S,10S,14R,15R,21R)-1,2,8,8,15,20,20-heptamethyl-18-oxo-19-oxapentacyclo[12.9.0.02,11.05,10.015,21]tricos-11-ene-5-carboxylic acid",NPC156981,53326799,Aria intermedia
+,,C185,18Alpha-Glycyrrhetinic Acid,NPC158030,73398,Glycyrrhiza uralensis
+,,C186,Pomolic Acid,NPC158059,382831,Hyptis capitata
+,,C187,"(8S,9S,10R,13R,14S,17R)-10,13-Dimethyl-17-[(2R)-6-Methyl-5-Methylideneheptan-2-Yl]-1,2,6,7,8,9,11,12,14,15,16,17-Dodecahydrocyclopenta[A]Phenanthren-3-One",NPC159577,14753570,Caloncoba glauca
+,,C188,Kaurenoic Acid,NPC161187,73062,Barleria prionitis
+,,C189,Resveratrol,NPC161571,445154,Belamcanda chinensis
+,,C190,"4'-Hydroxy-5,7-Dimethoxyisoflavone",NPC162680,12458245,Erythrina mildbraedii
+,,C191,Phaseollidin,NPC164574,119268,Erythrina burana
+,,C192,Glisoflavone,NPC166036,5487298,Glycyrrhiza glabra
+,,C193,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,NPC168105,6438503,Angelica keiskei
+,,C194,"4,5-Dimethoxycanthin-6-One",NPC168911,638215,Picrasma quassioides
+,,C195,Licoagrochalcone A,NPC169250,11099375,Glycyrrhiza glabra
+,,C196,Auriculasin,NPC170026,5358846,Millettia extensa
+,,C197,Liquiritin,NPC170475,503737,Glycyrrhiza glabra
+,,C198,4-Methylabyssinone V,NPC17170,6548074,Erythrina schliebenii
+,,C199,"6,8-Diprenylorobo",NPC171916,21148065,Glycyrrhiza uralensis
+,,C200,Erysubin F,NPC172250,12051847,Cullen corylifolium
+,,C201,7-Hydroxy-2-(4-Hydroxyphenyl)Chromen-4-One,NPC172262,5282073,broussonetia papyrifera
+,,C202,Licoagrocarpin,NPC17343,15840593,Glycyrrhiza glabra
+,,C203,Diospyric Acid A,NPC174663,25136079,Diospyros kaki
+,,C204,9-Methoxycanthin-6-one,NPC174758,9881423,Simaba multiflora
+,,C205,Sigmoidin D,NPC174953,129362,Erythrina abyssinica
+,,C206,(2S)-2-Hydroxy-2-Phenylacetic Acid,NPC175852,439616,Aloe vera
+,,C207,Harman,NPC179787,5281404,Capsicum annuum
+,,C208,Odoratin,NPC181209,13965473,Chromolaena odorata
+,,C209,Morolic Acid,NPC181225,489944,Hypericum japonicum
+,,C210,Ohioensin C,NPC18380,11740841,Polytrichastrum alpinum
+,,C211,Ohioensin A,NPC184326,442531,Eremophila spp.
+,,C212,Oleanderolide,NPC185529,11113483,Nerium oleander
+,,C213,"4,8-Dimethoxy-1-Vinyl-9H-Pyrido[3,4-B]Indole",NPC185782,5318875,Picrasma quassioides
+,,C214,Cyperusol C,NPC185874,11230158,Curcuma heyneana
+,,C215,"(S)-5,7,8'-Trihydroxy-2',2'-Dimethyl-5'-(3-Methylbut-2-Enyl)-2,6'-Bichroman-4-One",NPC186686,44589106,Erythrina abyssinica
+,,C216,Methyl Orsellinate,NPC189823,76658,Rhododendron ferrugineum
+,,C217,Abyssinone Vi,NPC190043,5281219,Agrimonia pilosa
+,,C218,Gypensapogenin B,NPC190442,57400364,Gynostemma pentaphyllum
+,,C219,Barbinervic Acid,NPC191412,194183,Diospyros kaki
+,,C220,1-Acetyl-Beta-Carboline,NPC191415,638667,Picrasma quassioides
+,,C221,Isoliquiritigenin,NPC19174,638278,Dalbergia odorifera
+,,C222,Albafuran A,NPC193976,5281297,Morus alba
+,,C223,Broussochalcone A,NPC194764,6438825,Broussonetia papyrifera
+,,C224,Folitenol,NPC198154,15840592,Erythrina abyssinica
+,,C225,Crenatine,NPC19872,5317256,Picrasma quassioides
+,,C226,Isolicoflavonol,NPC200694,5318585,Broussonetia papyrifera
+,,C227,Abyssinin Ii,NPC200761,442457,Erythrina abyssinica
+,,C228,Amalorin,NPC200836,337601,Brucea antidysenterica
+,,C229,Gypensapogenin D,NPC201406,57403824,Gynostemma pentaphyllum
+,,C230,Osajin,NPC201731,95168,Flemingia philippinensis
+,,C231,"2Alpha,3Alpha,23-Trihydroxyursa-12,20(30)-Dien-28-Oic Acid",NPC20235,70697438,Actinidia arguta
+,,C232,Bruguiesulfurol,NPC202651,11513780,Xylopia aethiopica
+,,C233,Isoangustone A,NPC203077,21591148,Glycyrrhiza glabra
+,,C234,"5,7-Dihydroxy-3-(4-Hydroxyphenyl)-6,8-Bis(3-Methylbut-2-Enyl)Chromen-4-One",NPC204985,480783,Glycyrrhiza glabra
+,,C235,Uralenol,NPC205046,5315126,Broussonetia papyrifera
+,,C236,Erybraedin C (Erythrabyssin II),NPC206224,10408212,Lespedeza bicolor
+,,C237,Quercetin,NPC20791,5280343,Prunus cerasus
+,,C238,Erysubin E,NPC20829,637080,Erythrina abyssinica
+,,C239,7-Hydroxy-4'-Methoxy-3'-(3-Hydroxy-3-Methyl-Trans-But-1-Enyl)-5'-(3-Methylbut-2-Enyl)Flavanone,NPC209040,11995581,Erythrina mildbraedii
+,,C240,"(3Beta,24R)-Stigmasta-5,28-Diene-3,24-Diol",NPC209944,14161396,Aristolochia indica
+,,C241,(2R)-2-Hydroxy-2-Phenylacetic Acid,NPC210529,11914,Aloe vera
+,,C242,2'-O-Demethylbidwillol B,NPC210826,23655080,Glycyrrhiza uralensis
+,,C243,cis-Khellactone,NPC212124,455821,Angelica furcijuga
+,,C244,Picrasidine Q,NPC212213,54714262,Brucea javanica
+,,C245,3Beta-Hydroxyetio-17Beta-Dammaranic Acid,NPC212733,71716739,Gynostemma pentaphyllum
+,,C246,Burttinone,NPC214166,42607959,Erythrina abyssinica
+,,C247,"(+)-(3S,4R,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-5(10),9(11)-Diene-3,7,19,23,28-Pentaol",NPC2158,60155761,Sinocalamus affinis
+,,C248,Moracin O,NPC220582,14539883,Morus alba
+,,C249,Sarcrassin E,NPC221231,16091635,Palhinhaea cernua
+,,C250,Abyssinone Ii,NPC221432,7330517,Glycyrrhiza glabra
+,,C251,Glycyrdione A,NPC221777,15742118,Glycyrrhiza glabra
+,,C252,Usimine A,NPC221792,101865652,Helleborus niger
+,,C253,Glabrocoumarone A,NPC221868,10542808,Glycyrrhiza glabra
+,,C254,"9H-Pyrido[3,4-B]Indole-1,3,4-Trione",NPC221873,10856837,Picrasma quassioides
+,,C255,Gajutsulactone A,NPC222210,10263441,Curcuma zedoaria
+,,C256,Acanthol,NPC222366,9882419,Acanthopanax koreanum
+,,C257,Acanthokoreoic Acid A,NPC224345,10914619,Eleutherococcus koreanus
+,,C258,24-Hydroxyursolic Acid,NPC225585,44568920,Asparagus africanus
+,,C259,Licocoumarone,NPC226644,503731,Glycyrrhiza glabra
+,,C260,Burttinonedehydrate,NPC227579,12098451,Erythrina abyssinica
+,,C261,Spathodic Acid,NPC229281,21594148,Diospyros kaki
+,,C262,Gypensapogenin A,NPC229976,57403926,Gynostemma pentaphyllum
+,,C263,"2,6-Dihydroxy-3-Methyl-4-Methoxyacetophenone",NPC230818,14602300,Mallotus japonicus
+,,C264,Kanzonol B,NPC235239,10881804,Glycyrrhiza glabra
+,,C265,Carboxynaphthol,NPC236189,6844,Pogostemon cablin
+,,C266,Harmanine,NPC236711,15428294,Doryphora sassafras
+,,C267,Glycyrrhisoflavone,NPC238279,5317764,Glycyrrhiza glabra
+,,C268,"3-Methylcanthin-2,6-dion",NPC238499,606442,Picrasma quassioides
+,,C269,Licoagrochacone A,NPC23870,5318998,Glycyrrhiza glabra
+,,C270,Nigakinone,NPC239954,5320161,Picrasma quassioides
+,,C271,"(3Beta,24S)-Stigmasta-5,28-Diene-3,24-Diol",NPC241290,14161397,Caulerpa racemosa
+,,C272,3-Hydroxyglabrol,NPC243171,480854,Glycyrrhiza glabra
+,,C273,Licochalcone E,NPC24394,46209991,Glycyrrhiza glabra
+,,C274,Phaseol,NPC244750,44257530,Glycyrrhiza sp.
+,,C275,Shikonin,NPC246693,479503,Arnebia euchroma
+,,C276,Methyl Oleanolate,NPC246708,92900,Angelica japonica
+,,C277,Echinatin,NPC247779,6442675,Glycyrrhiza glabra
+,,C278,Licoflavonol,NPC24821,5481964,Sophora flavescens
+,,C279,"3-(Hydroxymethyl)-1,6-diazatetracyclo[7.6.1.05,16.010,15]hexadeca-3,5(16),6,8,10,12,14-heptaen-2-one",NPC24864,86249531,Euphorbia resinifera
+,,C280,Falcarindiol,NPC248884,5281148,Angelica japonica
+,,C281,3-Oxoolean-12-En-27-Oic Acid,NPC251779,21594119,Aceriphyllum rossii
+,,C282,Acanthoic Acid,NPC251970,9861219,Eleutherococcus koreanus
+,,C283,"(20S,23S)-3Beta,20-Dihydroxyldammarane-24-Ene-21-Oic Acid-21,23-Lactone",NPC255387,60201376,Gynostemma pentaphyllum
+,,C284,Flemingsin,NPC256406,15719494,Pongamia pinnata
+,,C285,Episesamin Dicatechol,NPC257682,53321379,Morinda citrifolia
+,,C286,Abyssinone V,NPC258630,442153,Erythrina schliebenii
+,,C287,Isoliquiritin,NPC259767,5318591,Glycyrrhiza glabra
+,,C288,Jatamansin,NPC260265,668081,Angelica keiskei
+,,C289,Kanzonol D,NPC261227,15291875,Glycyrrhiza glabra
+,,C290,"(E)-1-(2,4-Dihydroxyphenyl)-3-(4-Methoxyphenyl)Prop-2-En-1-One",NPC262359,5711223,Embelia ribes
+,,C291,Orsellinic Acid,NPC262671,68072,Fleischmannia hymenophylla
+,,C292,Asiatic Acid,NPC263548,119034,Combretum quadrangulare
+,,C293,Picrasidine M,NPC26543,5320555,Picrasma quassioides
+,,C294,1-Methoxycarbonyl-Beta-Carboline,NPC266249,597266,Picrasma quassioides
+,,C295,Glabrone,NPC266572,5317652,Glycyrrhiza glabra
+,,C296,Xanthoangelol,NPC266689,643007,Amorpha fruticosa
+,,C297,Picrasidine B,NPC26679,5316865,Picrasma quassioides
+,,C298,Methyl oleanonate,NPC267517,10695622,Capparis flavicans
+,,C299,Oleanonic Acid,NPC267691,12313704,Solanum tuberosum
+,,C300,Picrasidine D,NPC267928,5316876,Picrasma quassioides
+,,C301,Erybreadin C,NPC268917,21147013,Erythrina abyssinica
+,,C302,Trans-Phytol,NPC26960,5280435,Andrographis paniculata
+,,C303,Licoflavanone A,NPC270883,5319000,Glycyrrhiza glabra
+,,C304,Erythraddison III,NPC271288,71454955,Erythrina addisoniae
+,,C305,"(+)-(3S,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-5(10),9-(11)-Diene-3,7,19,28-Tetraol",NPC271967,60155758,Sinocalamus affinis  (Bambusa emeiensis)
+,,C306,"(S)-5,7-Dihydroxy-2-(2,2,9,9-Tetramethyl-2,9-Dihydropyrano[3,2-H]Chromen-5-Yl)Chroman-4-One",NPC272502,44589108,Erythrina abyssinica
+,,C307,(20S)-Protopanaxadiol,NPC273410,11213350,Panax ginseng
+,,C308,Xanthoangelol F,NPC274109,6479088,Angelica keiskei
+,,C309,Momordicoside I aglycone,NPC27531,90677200,Momordica charantia
+,,C310,Licochalcone C,NPC27643,9840805,Glycyrrhiza glabra
+,,C311,"3-methoxycanthin-2,6-dione",NPC277157,156537,Simaba multiflora (Simaba orinocensis)
+,,C312,Strongylophorine-8,NPC279463,14564373,Stephania pierrei
+,,C313,Picrasidine L,NPC281094,5324104,Euphorbia resinifera
+,,C314,Ethaneperoxoic Acid,NPC283245,6585,Nelumbo nucifera
+,,C315,1-Methoxymethyl-Beta-Carboline,NPC284678,5382686,Euphorbia resinifera
+,,C316,1-Methoxycanthinone,NPC287208,483522,Ailanthus altissima
+,,C317,Ohioensin G,NPC290160,25033201,Eremophila spp.
+,,C318,Junicedric acid,NPC290445,38347252,Brucea antidysenterica
+,,C319,5-Deoxyabyssinin II,NPC291508,44424649,Erythrina abyssinica
+,,C320,Taiwaniaflavone,NPC291746,44456685,Selaginella tamariscina
+,,C321,Usimine C,NPC292213,101865653,Helleborus niger
+,,C322,"3Beta,7Beta,25-Trihydroxycucurbita-5,23(E)-Dien-19-Al",NPC292793,44577792,Momordica charantia
+,,C323,24-Hydroxy-3-Epi-Ursolic Acid,NPC293048,14136878,Diospyros kaki
+,,C324,Canthin-6-One,NPC293487,97176,Brucea antidysenterica
+,,C325,Caffeic Acid,NPC294902,689043,Digitalis purpurea
+,,C326,"13-Methoxy-6-methyl-1,6-diazatetracyclo[7.6.1.05,16.010,15]hexadeca-4,7,9(16),10(15),11,13-hexaene-2,3-dione",NPC295898,10912909,Euphorbia resinifera
+,,C327,Neorautenol,NPC296915,11500744,Erythrina abyssinica
+,,C328,Mulberrofuran D,NPC297531,5467256,Morus mongolica
+,,C329,Erythraddison IV,NPC29777,52325746,Erythrina addisoniae
+,,C330,Actinidic Acid,NPC299996,70680338,Actinidia arguta
+,,C331,"(19R)-19-Methoxy-5beta,19-epoxycucurbita-6,23-diene-3beta,25-diol",NPC300399,57330104,Momordica charantia
+,,C332,Procurcumenol,NPC300940,189061,Curcuma zedoaria
+,,C333,Lobaric Acid,NPC300984,73157,Helleborus niger
+,,C334,3'-Prenylnaringenin,NPC301217,5315396,Erythrina abyssinica
+,,C335,Aminosalicylic Acid,NPC301702,4649,Senecio scandens
+,,C336,"(20S,24S)-Dammarane-25(26)-Ene-3Beta,12Beta,20,24-Tetrol",NPC301707,71718556,Gynostemma pentaphyllum
+,,C337,Vignafuran,NPC302181,441958,Erythrina addisoniae
+,,C338,Madecassic Acid,NPC305464,73412,Swertia japonica
+,,C339,Topazolin,NPC306488,5481965,Glycyrrhiza glabra
+,,C340,Augustic Acid,NPC306541,15560128,Rosmarinus officinalis
+,,C341,Moracin P,NPC30655,25208124,Morus sp.
+,,C342,Lanceolatin B,NPC306788,10978265,Tephrosia purpurea
+,,C343,Guaidiol,NPC310228,10633702,Cyperus rotundus
+,,C344,Glycycoumarin,NPC310370,5317756,Glycyrrhiza glabra
+,,C345,Laserpitin,NPC312881,51396729,Angelica keiskei
+,,C346,Abyssinoflavone V,NPC312973,16737249,Erythrina abyssinica
+,,C347,Picrasidine G,NPC314954,5318871,Picrasma quassioides
+,,C348,2-Bromo-1-Phenylethanone,NPC324624,6259,Vitis vinifera
+,,C349,Canthin-6-one N-oxide,NPC32534,9991699,Brucea javanica
+,,C350,Echrenone B10,NPC327269,195652,Erythrina addisoniae
+,,C351,Methoxsalen,NPC33320,4114,Cullen corylifolium
+,,C352,"20(S)-Dammarane-25(26)-Ene-3Beta,12Beta,20-Triol",NPC3403,71719758,Gynostemma pentaphyllum
+,,C353,Selaginellin,NPC35341,16664188,Selaginella tamariscina
+,,C354,Selaginellin M,NPC35630,71575995,Selaginella tamariscina
+,,C355,"Olean-12-En-4-Hydroxy-3,28-Dioic Acid",NPC37038,53322486,Aria intermedia
+,,C356,Glabrocoumarone B,NPC37208,15233562,Glycyrrhiza glabra
+,,C357,Gancaonin I,NPC37226,480777,Glycyrrhiza glabra
+,,C358,3-Oxo-Erythrodiol,NPC3915,15127783,Chondropetalum paniculatum (Elegia tectorum)
+,,C359,"2-[3,4-Dihydroxy-5-(3-Methylbut-2-Enyl)Phenyl]-3,5,7-Trihydroxy-8-(2-Methylbut-3-En-2-Yl)Chromen-4-One",NPC3980,10048747,Broussonetia papyrifera
+,,C360,18Beta-Glycyrrhetic Acid,NPC4036,9897771,Glycyrrhiza glabra
+,,C361,Uvaol,NPC40394,92802,Nerium oleander
+,,C362,Karanjin,NPC41719,100633,Pongamia pinnata
+,,C363,Sigmoidin F,NPC43319,164215,Erythrina abyssinica
+,,C364,Xanthoangelol D,NPC470087,11302670,Angelica keiskei
+,,C365,Xanthoangelol E,NPC470089,10022050,Angelica keiskei
+,,C366,"(+)-(3S,5S,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-1(10),9(11)-Diene-3,7,19,28-Tetraol",NPC470542,70682276,Sinocalamus affinis (Bambusa emeiensis)
+,,C367,Methyl3Beta-Hydroxyolean-12-En-27-Oate,NPC470588,44411982,Astilbe koreana
+,,C368,"3Alpha,24-Dihydroxyolean-12-En-27-Oic Acid",NPC470589,44411959,Astilbe koreana
+,,C369,3Beta-Acetoxyolean-12-En-27-Oic Acid,NPC470590,44411975,Astilbe koreana
+,,C370,3Beta-Hydroxyolean-12-En-27-Oic Acid,NPC470629,44411858,Astilbe koreana
+,,C371,Erythraddison I,NPC470681,71460437,Erythrina addisoniae
+,,C372,Abyssinoflavanone VII,NPC470890,16737250,Erythrina addisoniae
+,,C373,12-Hydroxycurcumenol,NPC470944,71578718,Curcuma heyneana
+,,C374,Heyneanone A,NPC470945,71578079,Curcuma heyneana
+,,C375,Heyneanone B,NPC470946,71578637,Curcuma heyneana
+,,C376,Heyneanones C,NPC470947,71578080,Curcuma heyneana
+,,C377,"(19R,23E)-5,19-Epoxy-19-methoxy-5beta-cucurbita-6,23,25-triene-3beta-ol",NPC471450,11363365,Momordica charantia
+,,C378,"(E)-3-[(2R,3S)-2-(3,4-dihydroxyphenyl)-3-(hydroxymethyl)-2,3-dihydro-1,4-benzodioxin-6-yl]prop-2-enoic acid",NPC471664,76328065,Morinda citrifolia
+,,C379,Rel-Americanoic Acid A,NPC471665,76309919,Morinda citrifolia
+,,C380,Charantadiol A,NPC471889,90677199,Momordica charantia
+,,C381,"3Beta,6Beta-Dihydroxyolean-12-En-27-Oic Acid",NPC473240,44411962,Astilbe koreana
+,,C382,3Beta-Hydroxyurs-12-En-27-Oic Acid,NPC473242,44411983,Astilbe koreana
+,,C383,Abyssinin I,NPC473272,44424650,Erythrina abyssinica
+,,C384,"5-(7-Hydroxy-chroman-2-yl)-3-(3-methyl-but-2-enyl)-benzene-1,2-diol",NPC473413,44342137,Broussonetia papyrifera
+,,C385,Sigmoidin G,NPC473966,44589234,Erythrina abyssinica
+,,C386,"(2S)-5,7-dihydroxy-2-(3-hydroxy-8-methoxy-2,2-dimethyl-3,4-dihydrochromen-6-yl)-2,3-dihydrochromen-4-one",NPC473990,25147601,Erythrina abyssinica
+,,C387,"(2S)-3'',5,7-trihydroxy-2'',2''-dimethyl-8''-(3-methylbut-2-enyl)-2,6''-bichroman-4-one",NPC474021,44589132,Erythrina abyssinica
+,,C388,"(2S)-2-[3,4-dihydroxy-2,2-dimethyl-8-(3-methylbut-2-enyl)-3,4-dihydrochromen-6-yl]-5,7-dihydroxy-2,3-dihydrochromen-4-one",NPC474023,44589218,Erythrina abyssinica
+,,C389,"(2S)-3',7,8'-Trihydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One",NPC474033,44589232,Erythrina abyssinica
+,,C390,"(2S)-3',4',7,8'-Tetrahydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One",NPC474034,44589233,Erythrina abyssinica
+,,C391,"(2S)-5,7,8'-Trihydroxy-2'-(Hydroxymethyl)-2'-Methyl-2,6'-Bichroman-4-One",NPC474038,44589107,Erythrina abyssinica
+,,C392,"(2S)-5,7-Dihydroxy-2'-(Hydroxymethyl)-8'-Methoxy-2'-Methyl-2,6'-Bichroman-4-One",NPC475784,25147600,Erythrina abyssinica
+,,C393,"(2S)-3',4',5,7-Tetrahydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One",NPC475790,44589217,Erythrina abyssinica
+,,C394,(R)-4-Hydroxy-5-(hydroxymethyl)-3-(1-oxohexadecyl)-2(5H)-furanone,NPC47653,54678922,Diospyros kaki
+,,C395,Nigelladine A,NPC477581,86302612,Nigella glandulifera
+,,C396,Nigelladine B,NPC477582,86302611,Nigella glandulifera
+,,C397,"(8aR)-2,2,4-trimethyl-6,8a-di(propan-2-yl)-8,9-dihydrocyclopenta[g]quinolin-7-one",NPC477583,90670767,Nigella glandulifera
+,,C398,"(3aS)-2,2,3a,6,6,8,9-heptamethyl-4H-pyrrolo[2,3-g]quinolin-3-one",NPC477584,86302286,Nigella glandulifera
+,,C399,"[(3S,3'R,3'aS,6'S,6aS,6bS,7'aR,9R,11aS,11bR)-3',6',10,11b-tetramethyl-11-oxospiro[1,2,3,4,6,6a,6b,7,8,11a-decahydrobenzo[a]fluorene-9,2'-3a,4,5,6,7,7a-hexahydro-3H-furo[3,2-b]pyridine]-3-yl] formate",NPC478136,122178946,Veratrum nigrum
+,,C400,"[(1R,2S,6S,9S,10S,11R,12S,14S,15S,20S,23R,24S)-10,12-dihydroxy-6,10,23-trimethyl-4-azahexacyclo[12.11.0.02,11.04,9.015,24.018,23]pentacos-17-en-20-yl] formate",NPC478137,122178947,Veratrum nigrum
+,,C401,"(3S,3'R,3'aS,6'S,6aS,6bS,7'aR,9R,10R,11aR,11bR)-3',6',10,11b-tetramethylspiro[1,2,3,4,6,6a,6b,7,8,11a-decahydrobenzo[a]fluorene-9,2'-3a,4,5,6,7,7a-hexahydro-3H-furo[3,2-b]pyridine]-3,10-diol",NPC478138,122178948,Veratrum nigrum
+,,C402,"Acetic acid 23beta-hydroxy-14,15,16,17-tetradehydroveratraman-3beta-yl ester",NPC478140,122178950,Veratrum nigrum
+,,C403,"9H-Pyrido[3,4-B]indole-1-methanol",NPC48938,5318284,Picrasma quassioides
+,,C404,Ursolic Acid,NPC51700,64945,Geum japonicum
+,,C405,Epi-Maslinic acid,NPC52021,25564831,Prunella vulgaris
+,,C406,Epiguaidiol A,NPC52431,71719409,Cyperus rotundus
+,,C407,Erythraddison II,NPC52789,38361391,Erythrina addisoniae
+,,C408,Curcumanolides B,NPC53581,14191394,Curcuma heyneana
+,,C409,Yangambin,NPC54321,443028,Magnolia fargesii
+,,C410,Angustone A,NPC55832,15664151,Glycyrrhiza glabra
+,,C411,Scutellaric Acid,NPC59263,12302571,Diospyros kaki
+,,C412,Xambioona,NPC59522,73352581,Glycyrrhiza glabra
+,,C413,Curcumanolide C,NPC59994,71578719,Curcuma heyneana
+,,C414,"15,16-Dinor-8(17),11-labdadien-13-one",NPC60772,13994560,Curcuma heyneana
+,,C415,Alpha-Tocoquinone,NPC61473,2734086,Cucurbita moschata
+,,C416,23-Hydroxyursolic Acid,NPC61543,14136881,Asparagus africanus
+,,C417,Kuguacin E,NPC61688,24814301,Momordica charantia
+,,C418,Pamoic Acid,NPC62272,8546,Fructus psoraleae corylifoliae (Cullen corylifolium)
+,,C419,Beta-Carboline-1-Propionic Acid,NPC62749,5375436,Euphorbia resinifera
+,,C420,Caulolactone B,NPC63445,71720006,Curcuma heyneana
+,,C421,Heyneanone D,NPC64985,71578716,Curcuma heyneana
+,,C422,Picrasidine O,NPC65080,5320558,Picrasma quassioides
+,,C423,18a-Glycyrrhetinic acid,NPC65120,12193680,Glycyrrhiza glabra
+,,C424,Euchrestaflavanone A,NPC66515,484588,Glycyrrhiza uralensis
+,,C425,Aerugidiol,NPC66677,11776892,Curcuma zedoaria
+,,C426,Abyssinone-Iv-4'-O-Methyl Ether,NPC68104,11995580,Erythrina mildbraedii
+,,C427,Rotungenic Acid,NPC6818,12315077,Euscaphis japonica
+,,C428,4'-Methoxyglabridin,NPC68205,9927807,Zingiber officinale
+,,C429,Moronic acid,NPC69101,489941,Brucea javanica
+,,C430,Isobavachalcone,NPC72158,5281255,Morus bombycis
+,,C431,Erythribyssin B,NPC73320,46879997,Erythrina abyssinica
+,,C432,Bergapten,NPC74539,2355,Angelica furcijuga
+,,C433,Zerumin A,NPC75485,11723433,Cichorium endivia
+,,C434,Cryptotanshinone,NPC77000,160254,Salvia miltiorrhiza
+,,C435,Curcumanolide D,NPC78677,71578720,Curcuma heyneana
+,,C436,Strongylophorin-3,NPC79372,14564364,Stephania pierrei
+,,C437,Picrasidine J,NPC8022,5320553,Picrasma quassioides
+,,C438,Isolupabigenin,NPC80962,26238934,Erythrina sacleuxii
+,,C439,Maslinic Acid,NPC84319,73659,Geum japonicum
+,,C440,Sigmoidin A,NPC85121,73204,Erythrina sigmoidea
+,,C441,Erythribyssin C,NPC85264,45375877,Erythrina abyssinica
+,,C442,"Rel-(7Alpha,8Beta)-3-Methoxy-4',7-Epoxy-8,3'-Oxyneolignan-4,9,9'-Triol",NPC86030,76317135,Morinda citrifolia
+,,C443,Boswellic Acid,NPC86372,168928,Boswellia carterii
+,,C444,Oxycurcumenol Epoxide,NPC90446,10264129,Curcuma phaeocaulis
+,,C445,Imbricatolic Acid,NPC91369,70688370,Actinidia deliciosa
+,,C446,Licoricidin,NPC93962,480865,Glycyrrhiza glabra
+,,C447,Alpinumisoflavone,NPC97716,5490139,Sophora flavescens
+11,INSULIN RECEPTOR,,,,,
+,,C105,Chelerythrine,NPC100079,2703,Broussonetia kazinoki
+,,C448,6-O-Methylalaternin,NPC107109,177458,Salvia sahendica
+,,C449,Macrosporin,NPC126767,159926,Salvia sahendica
+,,C97,Rohitukine,NPC129578,13422573,Dysoxylum binectariferum
+,,C450,Altersolanol A,NPC155686,89644,Salvia sahendica
+,,C451,Myricetin,NPC169749,5281672,Corchorus olitorius
+,,C452,Ellagic Acid,NPC178134,5281855,Phyllanthus niruri
+,,C107,A-443654,NPC180504,10172943,Huperzia serrata
+,,C453,D-Luciferin,NPC188104,92934,Derris scandens
+,,C109,Alvocidib,NPC264938,5287969,Dysoxylum binectariferum
+,,C454,Alternariol monomethyl ether,NPC267509,5360741,Inula helenium
+,,C455,Alternariol,NPC32470,5359485,Sonneratia alba
+,,C111,Sp-600125,NPC470090,51402697,Mammea siamensis
+,,C112,Sb-202190,NPC471603,5169,Mammea siamensis
+,,C113,Sunitinib,NPC476118,5329102,Salvia scapiformis
+,,C100,Apigenin,NPC50898,5280443,Sophora flavescens
+,,C456,Gefitinib,NPC56271,123631,Asarum sieboldii
+,,C457,Altertoxin I,NPC85310,104860,Sonneratia alba
+,,C07,Staurosporine,NPC98371,44259,Streptocaulon juventas
+12,"AMP-ACTIVATED PROTEIN KINASE, SUBUNIT GAMMA 3",,,,,
+,,C105,Chelerythrine,NPC100079,2703,Broussonetia kazinoki
+,,C117,Salicylic acid,NPC100551,338,Broussonetia kazinoki
+,,C97,Rohitukine,NPC129578,13422573,Dysoxylum binectariferum
+,,C453,D-Luciferin,NPC188104,92934,Derris scandens
+,,C111,Sp-600125,NPC470090,51402697,Mammea siamensis
+,,C112,Sb-202190,NPC471603,5169,Mammea siamensis
+,,C07,Staurosporine,NPC98371,44259,Streptocaulon juventas
+13,ALPHA-GLUCOSIDASE AB,,,,,
+,,C458,Duvoglustat,NPC306462,29435,Scutellaria baicalensis
+,,C459,Acarbose,NPC314306,444254,Hintonia latiflora
+,,C460,Fagomine,NPC76726,72259,Castanospermum australe
+14,"SOLUTE CARRIER FAMILY 2, FACILITATED GLUCOSE TRANSPORTER MEMBER 4",,,,,
+,,C168,Oleanolic_Acid,NPC142415,10494,Akebia trifoliata
+,,C193,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,NPC168105,6438503,Angelica keiskei
+,,C292,Asiatic Acid,NPC263548,119034,Combretum quadrangulare
+,,C461,Euscaphic Acid,NPC158371,471426,Geum japonicum
+,,C462,Betulinic Acid,NPC264317,64971,Salvia miltiorrhiza
+,,C296,Xanthoangelol,NPC266689,643007,Amorpha fruticosa
+,,C338,Madecassic Acid,NPC305464,73412,Swertia japonica
+,,C404,Ursolic Acid,NPC51700,64945,Geum japonicum
+,,C463,Corosolic Acid,NPC71074,6918774,Salvia miltiorrhiza

@@ -1,0 +1,488 @@
+target,compound_id,local_id,source,name_s6,affinity,pocket,dock_status,reference_pockets,same_pocket_as_ref
+GPD2,C04,C04,NPASS,Moracin D,-9.8,A,ok,"A,C",True
+GPD2,C03,C03,NPASS,Moracin P,-9.7,A,ok,"A,C",True
+GPD2,C01,C01,NPASS,Moracin C,-8.6,A,ok,"A,C",True
+GPD2,C02,C02,NPASS,butyl lucidenate N,-7.8,B,ok,"A,C",False
+IRS1,C06,C06,NPASS,"5-[5-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1-Methyl-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",-7.2,A,ok,B,False
+IRS1,C05,C05,NPASS,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",-7.1,B,ok,B,True
+PPARG,C95,C95,NPASS,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,-7.4,A,ok,"A,B",True
+PPARG,C94,C94,NPASS,Linoleic Acid,-5.8,B,ok,"A,B",True
+PPARG,C93,C93,NPASS,2-Methylpropyl Nitrite,-4.5,B,ok,"A,B",True
+PPARG,C92,C92,NPASS,"Para-Menth-3-Ene-1,2,8-Triol",-6.0,A,ok,"A,B",True
+PPARG,C91,C91,NPASS,"(3R,5R)-3,5-Dihydroxy-1-(3,4-Dihydroxyphenyl)-7-(4-Hydroxyphenyl)-Heptane 3-O-Beta-D-Glucopyranoside",-7.5,B,ok,"A,B",True
+PPARG,C90,C90,NPASS,Chrysin,-8.7,B,ok,"A,B",True
+PPARG,C89,C89,NPASS,Mycophenolic Acid,-7.0,B,ok,"A,B",True
+PPARG,C88,C88,NPASS,Isosilybin A,-9.1,B,ok,"A,B",True
+PPARG,C87,C87,NPASS,Digitoxin,-8.3,E,ok,"A,B",False
+PPARG,C86,C86,NPASS,"3,5,5-Trimethylcyclohex-2-En-1-One",-5.5,B,ok,"A,B",True
+PPARG,C85,C85,NPASS,Anisaldehyde,-5.0,A,ok,"A,B",True
+PPARG,C84,C84,NPASS,"(2E,4E,8Z,10E/Z)-N-Isobutyl-2,4,8,10-Dodecatetraenamide",-6.9,B,ok,"A,B",True
+PPARG,C83,C83,NPASS,Diosmetin,-7.7,B,ok,"A,B",True
+PPARG,C82,C82,NPASS,Pseudobaptogenin,-7.7,B,ok,"A,B",True
+PPARG,C81,C81,NPASS,Amorphastilbol,-8.9,B,ok,"A,B",True
+PPARG,C08,C08,NPASS,Plantagineoside B,-8.7,B,ok,"A,B",True
+PPARG,C09,C09,NPASS,Yangonin,-7.5,B,ok,"A,B",True
+PPARG,C10,C10,NPASS,Bavachinin,-8.5,B,ok,"A,B",True
+PPARG,C11,C11,NPASS,Plantagineoside A,-9.3,B,ok,"A,B",True
+PPARG,C12,C12,NPASS,4-Nonylphenol,-6.2,A,ok,"A,B",True
+PPARG,C13,C13,NPASS,Piperitol,-8.7,B,ok,"A,B",True
+PPARG,C14,C14,NPASS,Cladrin,-7.4,B,ok,"A,B",True
+PPARG,C15,C15,NPASS,Silibinin,-8.6,B,ok,"A,B",True
+PPARG,C16,C16,NPASS,"(1'r,2'r)-4-O-Methylguaiacyl Glycerol",-6.1,A,ok,"A,B",True
+PPARG,C17,C17,NPASS,"2,4-Hexadienal",-4.4,B,ok,"A,B",True
+PPARG,C18,C18,NPASS,"Dodeca-2E,4E,8Z,10Z-Tetraenoic Acid Isobutylamide",-5.8,B,ok,"A,B",True
+PPARG,C19,C19,NPASS,"(3R,5R)-3,5-Dihydroxy-1,7-Bis(4-Hydroxyphenyl)Heptane 3-O-Beta-D-Glucopyranoside",-7.4,B,ok,"A,B",True
+PPARG,C20,C20,NPASS,Resveratrol,-7.0,B,ok,"A,B",True
+PPARG,C21,C21,NPASS,Tirotundin,-6.6,C,ok,"A,B",False
+PPARG,C22,C22,NPASS,Amorfrutin A,-7.7,B,ok,"A,B",True
+PPARG,C23,C23,NPASS,"Dodeca-2E,4Z,10Z-Trien-8-Ynoic Acid Isobutylamide",-6.5,B,ok,"A,B",True
+PPARG,C24,C24,NPASS,Bavachinin A,-8.6,B,ok,"A,B",True
+PPARG,C25,C25,NPASS,7-Hydroxy-2-(4-Hydroxyphenyl)Chromen-4-One,-8.1,B,ok,"A,B",True
+PPARG,C26,C26,NPASS,2-Naphthalen-1-Ylacetic Acid,-7.2,A,ok,"A,B",True
+PPARG,C27,C27,NPASS,Digoxin,-8.1,D,ok,"A,B",False
+PPARG,C28,C28,NPASS,Odoratin,-7.3,B,ok,"A,B",True
+PPARG,C29,C29,NPASS,Chrysoeriol,-7.6,B,ok,"A,B",True
+PPARG,C30,C30,NPASS,Saurufuran A,-8.1,B,ok,"A,B",True
+PPARG,C31,C31,NPASS,Isoliquiritigenin,-7.5,A,ok,"A,B",True
+PPARG,C32,C32,NPASS,Pluviatilol,-8.2,B,ok,"A,B",True
+PPARG,C33,C33,NPASS,"Ethyl (9E,12E,15E)-Octadeca-9,12,15-Trienoate",-5.2,A,ok,"A,B",True
+PPARG,C34,C34,NPASS,Methyl Dodecanoate,-5.9,B,ok,"A,B",True
+PPARG,C35,C35,NPASS,Dodecanoate,-6.0,B,ok,"A,B",True
+PPARG,C36,C36,NPASS,"2,4-Dimethylphenol",-5.4,B,ok,"A,B",True
+PPARG,C37,C37,NPASS,Benzofuran,-5.5,B,ok,"A,B",True
+PPARG,C38,C38,NPASS,Tagitinin A,-6.8,C,ok,"A,B",False
+PPARG,C39,C39,NPASS,Quercetin,-7.6,A,ok,"A,B",True
+PPARG,C40,C40,NPASS,2-Hydroxy-2-Phenylacetonitrile,-5.6,B,ok,"A,B",True
+PPARG,C41,C41,NPASS,Oxedrine,-5.3,A,ok,"A,B",True
+PPARG,C42,C42,NPASS,Angolensin,-7.5,A,ok,"A,B",True
+PPARG,C43,C43,NPASS,Palmitic Acid,-4.9,A,ok,"A,B",True
+PPARG,C44,C44,NPASS,Saurufuran B,-8.1,B,ok,"A,B",True
+PPARG,C45,C45,NPASS,4-(2-Phenylpropan-2-Yl)Phenol,-7.7,A,ok,"A,B",True
+PPARG,C46,C46,NPASS,Michler's Ketone,-6.8,B,ok,"A,B",True
+PPARG,C47,C47,NPASS,Colchicine,-6.5,D,ok,"A,B",False
+PPARG,C48,C48,NPASS,Furan-2-Ylmethyl Acetate,-5.3,B,ok,"A,B",True
+PPARG,C49,C49,NPASS,Acacetin,-7.6,B,ok,"A,B",True
+PPARG,C50,C50,NPASS,Griseofulvin,-6.6,B,ok,"A,B",True
+PPARG,C51,C51,NPASS,"2,4-Dihydroxybenzoic Acid",-5.3,D,ok,"A,B",False
+PPARG,C52,C52,NPASS,"3-(3,4-Dihydroxyphenyl)-7-Hydroxychromen-4-One",-7.5,B,ok,"A,B",True
+PPARG,C53,C53,NPASS,Chlorothalonil,-5.9,A,ok,"A,B",True
+PPARG,C54,C54,NPASS,Pyrene,-8.6,A,ok,"A,B",True
+PPARG,C55,C55,NPASS,Sesamol,-5.8,B,ok,"A,B",True
+PPARG,C56,C56,NPASS,Cycloheximide,-7.8,B,ok,"A,B",True
+PPARG,C57,C57,NPASS,Emodin,-8.1,A,ok,"A,B",True
+PPARG,C58,C58,NPASS,Capsaicin,-6.9,A,ok,"A,B",True
+PPARG,C59,C59,NPASS,"(1R,2S,5R,6R)-5'-O-Methylpluviatilol",-8.6,B,ok,"A,B",True
+PPARG,C60,C60,NPASS,Guggulsterone,-8.4,A,ok,"A,B",True
+PPARG,C61,C61,NPASS,Quinidine,-7.8,B,ok,"A,B",True
+PPARG,C62,C62,NPASS,Sodium Lauryl Sulfate,-5.4,B,ok,"A,B",True
+PPARG,C63,C63,NPASS,"N-Isobutyl-(2E,4E)-Dodecadienamide",-5.4,A,ok,"A,B",True
+PPARG,C64,C64,NPASS,Decanoic Acid,-5.7,B,ok,"A,B",True
+PPARG,C65,C65,NPASS,Ethacrynic Acid,-6.8,A,ok,"A,B",True
+PPARG,C66,C66,NPASS,Syringetin,-7.3,B,ok,"A,B",True
+PPARG,C67,C67,NPASS,Iodoform,-2.6,A,ok,"A,B",True
+PPARG,C68,C68,NPASS,Rhein,-8.1,B,ok,"A,B",True
+PPARG,C69,C69,NPASS,Colforsin,-6.5,A,ok,"A,B",True
+PPARG,C70,C70,NPASS,Dichlorvos,-5.2,B,ok,"A,B",True
+PPARG,C71,C71,NPASS,Methyleugenol,-6.0,B,ok,"A,B",True
+PPARG,C72,C72,NPASS,"Hexadeca-2E,9Z,12Z,14E-Tetraenoic Acid Isobutylamide",-5.4,A,ok,"A,B",True
+PPARG,C73,C73,NPASS,Rotenone,-8.4,B,ok,"A,B",True
+PPARG,C74,C74,NPASS,Warfarin,-7.4,B,ok,"A,B",True
+PPARG,C75,C75,NPASS,"Dodeca-2E,4E,8Z,10E-Tetraenoic Acid Isobutylamide",-6.6,B,ok,"A,B",True
+PPARG,C76,C76,NPASS,"N-Isobutyl-2E,4E,8Z-Decatrienamide",-6.6,B,ok,"A,B",True
+PPARG,C77,C77,NPASS,Thiram,-3.6,B,ok,"A,B",True
+PPARG,C78,C78,NPASS,Questiomycin B,-5.2,B,ok,"A,B",True
+PPARG,C79,C79,NPASS,Metolachor,-5.1,C,ok,"A,B",False
+PPARG,C80,C80,NPASS,Phenothiazine,-7.2,B,ok,"A,B",True
+GCK,C97,C97,NPASS,Rohitukine,-7.8,A,ok,A,True
+ABCC8,C99,C99,NPASS,Berberrubine,-8.5,A,ok,A,True
+ABCC8,C98,C98,NPASS,Berberine Chloride,-8.2,A,ok,A,True
+MAPK8,C100,C100,NPASS,Apigenin,-7.1,A,ok,A,True
+MAPK8,C57,C57,NPASS,Emodin,-7.0,A,ok,A,True
+MTNR1B,Z02,Z01,ZINC12,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide,-7.7,A,ok,"A,B,C",True
+MTNR1B,Z04,Z03,ZINC12,Propionamide,-7.6,A,ok,"A,B,C",True
+MTNR1B,Z03,Z02,ZINC12,No name,-7.4,A,ok,"A,B,C",True
+MTNR1B,C103,C103,NPASS,Melatonin,-7.3,A,ok,"A,B,C",True
+MTNR1B,C104,C104,NPASS,5-Meo-Dmt,-6.6,A,ok,"A,B,C",True
+MTNR1B,C102,C102,NPASS,Serotonin,-6.2,A,ok,"A,B,C",True
+MTNR1B,C101,C101,NPASS,Dopamine,-5.6,A,ok,"A,B,C",True
+MTNR1B,Z05,Z04,ZINC12,Dopamine hydrochloride,-5.6,A,ok,"A,B,C",True
+AKT2,C105,C105,NPASS,Chelerythrine,-10.4,A,ok,A,True
+AKT2,C109,C109,NPASS,Alvocidib,-10.2,A,ok,A,True
+AKT2,C107,C107,NPASS,A-443654,-9.3,A,ok,A,True
+AKT2,C111,C111,NPASS,Sp-600125,-8.6,A,ok,A,True
+AKT2,C110,C110,NPASS,1-(5-Isoquinolinesulfonyl)-2-Methylpiperazine,-8.3,A,ok,A,True
+AKT2,C97,C97,NPASS,Rohitukine,-8.2,A,ok,A,True
+AKT2,C113,C113,NPASS,Sunitinib,-8.1,A,ok,A,True
+AKT2,C114,C114,NPASS,Harmalol,-7.7,A,ok,A,True
+AKT2,C108,C108,NPASS,Harmine,-7.5,A,ok,A,True
+AKT2,C106,C106,NPASS,Harman,-7.4,A,ok,A,True
+AKT2,C115,C115,NPASS,Harmaline,-7.3,A,ok,A,True
+PTPN1,C117,C117,NPASS,Salicylic acid,-5.2,I,ok,A,False
+PTPN1,C118,C118,NPASS,Erythrodiol,-8.4,C,ok,A,False
+PTPN1,C119,C119,NPASS,Eryvarin K,-7.3,A,ok,A,True
+PTPN1,C120,C120,NPASS,Kumujian C,-6.1,D,ok,A,False
+PTPN1,C121,C121,NPASS,Curcumanolides A,-6.5,A,ok,A,True
+PTPN1,C122,C122,NPASS,Licoagrochalcone C,-7.4,A,ok,A,True
+PTPN1,C123,C123,NPASS,Sigmoidin B,-7.9,A,ok,A,True
+PTPN1,C124,C124,NPASS,Abyssinones Iii,-7.6,A,ok,A,True
+PTPN1,C125,C125,NPASS,Licochalcone B,-7.2,A,ok,A,True
+PTPN1,C126,C126,NPASS,"(3beta,4alpha,5alpha)-4-Methylergost-24(28)-ene-3-ol",-7.0,D,ok,A,False
+PTPN1,C127,C127,NPASS,Sigmoidin E,-7.8,B,ok,A,False
+PTPN1,C128,C128,NPASS,Gypensapogenin E,-8.2,A,ok,A,True
+PTPN1,C129,C129,NPASS,Celastrol,-7.5,E,ok,A,False
+PTPN1,C130,C130,NPASS,Rotundic Acid,-7.3,F,ok,A,False
+PTPN1,C131,C131,NPASS,(-)-Pinoresinol,-6.9,A,ok,A,True
+PTPN1,C132,C132,NPASS,Erybreadin B,-7.5,G,ok,A,False
+PTPN1,C133,C133,NPASS,Isozedoarondiol,-6.7,E,ok,A,False
+PTPN1,C134,C134,NPASS,Coussaric Acid,-7.6,D,ok,A,False
+PTPN1,C135,C135,NPASS,Erystagallin A,-7.7,A,ok,A,True
+PTPN1,C137,C137,NPASS,Trrap-IN-1,-7.2,E,ok,A,False
+PTPN1,C138,C138,NPASS,Sigmoidin C,-7.8,A,ok,A,True
+PTPN1,C139,C139,NPASS,Glabridin,-7.9,A,ok,A,True
+PTPN1,C140,C140,NPASS,Acetyl Oleanolic Acid,-8.1,A,ok,A,True
+PTPN1,C141,C141,NPASS,Addisofuran B,-6.9,A,ok,A,True
+PTPN1,C142,C142,NPASS,Castanin (Afrormosin),-6.9,A,ok,A,True
+PTPN1,C143,C143,NPASS,"3Alpha,24,29-Trihydroxyolean-12-En-28-Oic Acid",-7.9,C,ok,A,False
+PTPN1,C144,C144,NPASS,Abyssinoflavanone Vi,-8.1,F,ok,A,False
+PTPN1,C145,C145,NPASS,"6,7-Dihydroxy-2-(4-Hydroxyphenyl)Chromen-4-One",-7.0,A,ok,A,True
+PTPN1,C146,C146,NPASS,Kumujian A,-6.5,A,ok,A,True
+PTPN1,C147,C147,NPASS,Zedoarondiol,-7.1,A,ok,A,True
+PTPN1,C148,C148,NPASS,Arteminorin D,-7.1,A,ok,A,True
+PTPN1,C149,C149,NPASS,5-Methoxycanthinone,-6.7,A,ok,A,True
+PTPN1,C150,C150,NPASS,Gypensapogenin C,-8.2,A,ok,A,True
+PTPN1,C151,C151,NPASS,Rhododendric Acid A,-7.1,G,ok,A,False
+PTPN1,C152,C152,NPASS,Scutellarein,-7.5,A,ok,A,True
+PTPN1,C153,C153,NPASS,Epi-Oleanolic Acid,-7.8,C,ok,A,False
+PTPN1,C154,C154,NPASS,Addisofuran A,-7.4,A,ok,A,True
+PTPN1,C155,C155,NPASS,Kanzonol Y,-7.3,A,ok,A,True
+PTPN1,C156,C156,NPASS,Abyssinone-Vi-4-O-Methyl Ether,-7.4,C,ok,A,False
+PTPN1,C157,C157,NPASS,"(20R,23R)-3Beta,20-Dihydroxyldammarane-24-Ene-21-Oic Acid-21,23-Lactone",-8.2,A,ok,A,True
+PTPN1,C158,C158,NPASS,Diospyric Acid B,-7.3,D,ok,A,False
+PTPN1,C159,C159,NPASS,Phaeocaulisin F,-6.5,G,ok,A,False
+PTPN1,C160,C160,NPASS,"(S)-5,7,8'-Trihydroxy-2',2'-Dimethyl-2,6'-Bichroman-4,4'-Dione",-8.1,A,ok,A,True
+PTPN1,C161,C161,NPASS,Glycybenzofuran,-7.1,A,ok,A,True
+PTPN1,C162,C162,NPASS,"(20S)-Dammarane-24(25)-Ene-3Beta,20,21-Tetrol",-6.7,A,ok,A,True
+PTPN1,C163,C163,NPASS,Ohioensin F,-8.3,A,ok,A,True
+PTPN1,C164,C164,NPASS,"Trans-(7R,8R)-3-Methoxy-1'-Carboxy-4',7-Epoxy-8,3'-Oxyneolignan-4,9-Diol",-7.2,A,ok,A,True
+PTPN1,C165,C165,NPASS,Harman-3-Carboxylic Acid,-6.5,A,ok,A,True
+PTPN1,C166,C166,NPASS,Syringaresinol,-6.6,A,ok,A,True
+PTPN1,C167,C167,NPASS,Mulberrofuran W,-6.6,A,ok,A,True
+PTPN1,C168,C168,NPASS,Oleanolic_Acid,-8.4,C,ok,A,False
+PTPN1,C169,C169,NPASS,Zedoarondiol,-6.8,A,ok,A,True
+PTPN1,C170,C170,NPASS,Abyssinone Iv,-7.5,E,ok,A,False
+PTPN1,C171,C171,NPASS,"(-)-3,3'-Bisdemethylpinoresinol",-7.1,A,ok,A,True
+PTPN1,C172,C172,NPASS,Liquirtigenin,-6.8,A,ok,A,True
+PTPN1,C173,C173,NPASS,11-Keto Boswellic Acid,-8.0,A,ok,A,True
+PTPN1,C174,C174,NPASS,Licoagrochalcone D,-7.0,A,ok,A,True
+PTPN1,C175,C175,NPASS,Picrasidine E,-6.7,E,ok,A,False
+PTPN1,C176,C176,NPASS,"19Alpha,24-Dihydroxyurs-12-En-3-On-28-Oic Acid",-7.3,D,ok,A,False
+PTPN1,C177,C177,NPASS,Atranorin,-7.2,A,ok,A,True
+PTPN1,C178,C178,NPASS,Sophorapterocarpan A,-7.7,E,ok,A,False
+PTPN1,C179,C179,NPASS,Glabrol,-7.6,A,ok,A,True
+PTPN1,C180,C180,NPASS,Isocurcumenol,-6.3,A,ok,A,True
+PTPN1,C181,C181,NPASS,Picrasidine C,-6.4,A,ok,A,True
+PTPN1,C182,C182,NPASS,Isolaserpitin,-7.1,C,ok,A,False
+PTPN1,C183,C183,NPASS,4-Hydroxyloncarpin,-7.3,A,ok,A,True
+PTPN1,C184,C184,NPASS,"(1R,2S,5S,10S,14R,15R,21R)-1,2,8,8,15,20,20-heptamethyl-18-oxo-19-oxapentacyclo[12.9.0.02,11.05,10.015,21]tricos-11-ene-5-carboxylic acid",-8.2,C,ok,A,False
+PTPN1,C185,C185,NPASS,18Alpha-Glycyrrhetinic Acid,-8.8,A,ok,A,True
+PTPN1,C186,C186,NPASS,Pomolic Acid,-7.7,D,ok,A,False
+PTPN1,C187,C187,NPASS,"(8S,9S,10R,13R,14S,17R)-10,13-Dimethyl-17-[(2R)-6-Methyl-5-Methylideneheptan-2-Yl]-1,2,6,7,8,9,11,12,14,15,16,17-Dodecahydrocyclopenta[A]Phenanthren-3-One",-6.9,E,ok,A,False
+PTPN1,C188,C188,NPASS,Kaurenoic Acid,-7.0,A,ok,A,True
+PTPN1,C189,C189,NPASS,Resveratrol,-6.7,A,ok,A,True
+PTPN1,C190,C190,NPASS,"4'-Hydroxy-5,7-Dimethoxyisoflavone",-6.5,D,ok,A,False
+PTPN1,C191,C191,NPASS,Phaseollidin,-7.1,G,ok,A,False
+PTPN1,C192,C192,NPASS,Glisoflavone,-7.9,A,ok,A,True
+PTPN1,C193,C193,NPASS,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,-7.2,F,ok,A,False
+PTPN1,C194,C194,NPASS,"4,5-Dimethoxycanthin-6-One",-6.9,A,ok,A,True
+PTPN1,C195,C195,NPASS,Licoagrochalcone A,-7.5,F,ok,A,False
+PTPN1,C196,C196,NPASS,Auriculasin,-8.0,A,ok,A,True
+PTPN1,C197,C197,NPASS,Liquiritin,-7.5,A,ok,A,True
+PTPN1,C198,C198,NPASS,4-Methylabyssinone V,-7.5,J,ok,A,False
+PTPN1,C199,C199,NPASS,"6,8-Diprenylorobo",-7.1,E,ok,A,False
+PTPN1,C200,C200,NPASS,Erysubin F,-8.0,E,ok,A,False
+PTPN1,C201,C201,NPASS,7-Hydroxy-2-(4-Hydroxyphenyl)Chromen-4-One,-7.2,A,ok,A,True
+PTPN1,C202,C202,NPASS,Licoagrocarpin,-7.1,E,ok,A,False
+PTPN1,C203,C203,NPASS,Diospyric Acid A,-7.8,A,ok,A,True
+PTPN1,C204,C204,NPASS,9-Methoxycanthin-6-one,-7.1,A,ok,A,True
+PTPN1,C205,C205,NPASS,Sigmoidin D,-7.8,A,ok,A,True
+PTPN1,C206,C206,NPASS,(2S)-2-Hydroxy-2-Phenylacetic Acid,-5.3,A,ok,A,True
+PTPN1,C207,C207,NPASS,Harman,-6.0,C,ok,A,False
+PTPN1,C208,C208,NPASS,Odoratin,-7.2,A,ok,A,True
+PTPN1,C209,C209,NPASS,Morolic Acid,-8.5,C,ok,A,False
+PTPN1,C210,C210,NPASS,Ohioensin C,-8.1,A,ok,A,True
+PTPN1,C211,C211,NPASS,Ohioensin A,-8.1,G,ok,A,False
+PTPN1,C212,C212,NPASS,Oleanderolide,-8.7,A,ok,A,True
+PTPN1,C213,C213,NPASS,"4,8-Dimethoxy-1-Vinyl-9H-Pyrido[3,4-B]Indole",-6.1,C,ok,A,False
+PTPN1,C214,C214,NPASS,Cyperusol C,-6.0,F,ok,A,False
+PTPN1,C215,C215,NPASS,"(S)-5,7,8'-Trihydroxy-2',2'-Dimethyl-5'-(3-Methylbut-2-Enyl)-2,6'-Bichroman-4-One",-7.9,A,ok,A,True
+PTPN1,C216,C216,NPASS,Methyl Orsellinate,-5.4,A,ok,A,True
+PTPN1,C217,C217,NPASS,Abyssinone Vi,-7.5,I,ok,A,False
+PTPN1,C218,C218,NPASS,Gypensapogenin B,-8.1,F,ok,A,False
+PTPN1,C219,C219,NPASS,Barbinervic Acid,-7.4,C,ok,A,False
+PTPN1,C220,C220,NPASS,1-Acetyl-Beta-Carboline,-6.4,D,ok,A,False
+PTPN1,C221,C221,NPASS,Isoliquiritigenin,-6.6,A,ok,A,True
+PTPN1,C222,C222,NPASS,Albafuran A,-7.4,F,ok,A,False
+PTPN1,C223,C223,NPASS,Broussochalcone A,-7.4,F,ok,A,False
+PTPN1,C224,C224,NPASS,Folitenol,-8.0,F,ok,A,False
+PTPN1,C225,C225,NPASS,Crenatine,-6.2,C,ok,A,False
+PTPN1,C226,C226,NPASS,Isolicoflavonol,-8.2,A,ok,A,True
+PTPN1,C227,C227,NPASS,Abyssinin Ii,-8.0,A,ok,A,True
+PTPN1,C228,C228,NPASS,Amalorin,-7.2,E,ok,A,False
+PTPN1,C229,C229,NPASS,Gypensapogenin D,-8.2,A,ok,A,True
+PTPN1,C230,C230,NPASS,Osajin,-7.2,F,ok,A,False
+PTPN1,C231,C231,NPASS,"2Alpha,3Alpha,23-Trihydroxyursa-12,20(30)-Dien-28-Oic Acid",-7.4,D,ok,A,False
+PTPN1,C232,C232,NPASS,Bruguiesulfurol,-4.4,A,ok,A,True
+PTPN1,C233,C233,NPASS,Isoangustone A,-7.7,B,ok,A,False
+PTPN1,C234,C234,NPASS,"5,7-Dihydroxy-3-(4-Hydroxyphenyl)-6,8-Bis(3-Methylbut-2-Enyl)Chromen-4-One",-7.2,E,ok,A,False
+PTPN1,C235,C235,NPASS,Uralenol,-8.3,A,ok,A,True
+PTPN1,C236,C236,NPASS,Erybraedin C (Erythrabyssin II),-7.1,A,ok,A,True
+PTPN1,C237,C237,NPASS,Quercetin,-7.4,B,ok,A,False
+PTPN1,C238,C238,NPASS,Erysubin E,-8.4,A,ok,A,True
+PTPN1,C239,C239,NPASS,7-Hydroxy-4'-Methoxy-3'-(3-Hydroxy-3-Methyl-Trans-But-1-Enyl)-5'-(3-Methylbut-2-Enyl)Flavanone,-7.5,B,ok,A,False
+PTPN1,C240,C240,NPASS,"(3Beta,24R)-Stigmasta-5,28-Diene-3,24-Diol",-6.9,B,ok,A,False
+PTPN1,C241,C241,NPASS,(2R)-2-Hydroxy-2-Phenylacetic Acid,-5.5,C,ok,A,False
+PTPN1,C242,C242,NPASS,2'-O-Demethylbidwillol B,-7.2,A,ok,A,True
+PTPN1,C244,C244,NPASS,Picrasidine Q,-6.9,A,ok,A,True
+PTPN1,C245,C245,NPASS,3Beta-Hydroxyetio-17Beta-Dammaranic Acid,-7.2,B,ok,A,False
+PTPN1,C246,C246,NPASS,Burttinone,-7.5,J,ok,A,False
+PTPN1,C247,C247,NPASS,"(+)-(3S,4R,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-5(10),9(11)-Diene-3,7,19,23,28-Pentaol",-6.9,C,ok,A,False
+PTPN1,C248,C248,NPASS,Moracin O,-7.2,A,ok,A,True
+PTPN1,C249,C249,NPASS,Sarcrassin E,-7.0,A,ok,A,True
+PTPN1,C250,C250,NPASS,Abyssinone Ii,-7.9,A,ok,A,True
+PTPN1,C251,C251,NPASS,Glycyrdione A,-7.5,A,ok,A,True
+PTPN1,C252,C252,NPASS,Usimine A,-6.9,A,ok,A,True
+PTPN1,C253,C253,NPASS,Glabrocoumarone A,-7.4,A,ok,A,True
+PTPN1,C254,C254,NPASS,"9H-Pyrido[3,4-B]Indole-1,3,4-Trione",-6.9,A,ok,A,True
+PTPN1,C255,C255,NPASS,Gajutsulactone A,-6.3,A,ok,A,True
+PTPN1,C256,C256,NPASS,Acanthol,-6.3,F,ok,A,False
+PTPN1,C257,C257,NPASS,Acanthokoreoic Acid A,-6.7,A,ok,A,True
+PTPN1,C258,C258,NPASS,24-Hydroxyursolic Acid,-7.3,A,ok,A,True
+PTPN1,C259,C259,NPASS,Licocoumarone,-7.2,A,ok,A,True
+PTPN1,C260,C260,NPASS,Burttinonedehydrate,-7.3,H,ok,A,False
+PTPN1,C261,C261,NPASS,Spathodic Acid,-7.5,C,ok,A,False
+PTPN1,C262,C262,NPASS,Gypensapogenin A,-8.3,B,ok,A,False
+PTPN1,C263,C263,NPASS,"2,6-Dihydroxy-3-Methyl-4-Methoxyacetophenone",-5.6,A,ok,A,True
+PTPN1,C264,C264,NPASS,Kanzonol B,-7.8,A,ok,A,True
+PTPN1,C265,C265,NPASS,Carboxynaphthol,-6.2,A,ok,A,True
+PTPN1,C266,C266,NPASS,Harmanine,-6.1,G,ok,A,False
+PTPN1,C267,C267,NPASS,Glycyrrhisoflavone,-7.8,A,ok,A,True
+PTPN1,C268,C268,NPASS,"3-Methylcanthin-2,6-dion",-6.8,K,ok,A,False
+PTPN1,C269,C269,NPASS,Licoagrochacone A,-7.1,A,ok,A,True
+PTPN1,C270,C270,NPASS,Nigakinone,-6.8,A,ok,A,True
+PTPN1,C271,C271,NPASS,"(3Beta,24S)-Stigmasta-5,28-Diene-3,24-Diol",-6.9,B,ok,A,False
+PTPN1,C272,C272,NPASS,3-Hydroxyglabrol,-7.8,A,ok,A,True
+PTPN1,C273,C273,NPASS,Licochalcone E,-6.9,F,ok,A,False
+PTPN1,C274,C274,NPASS,Phaseol,-8.1,A,ok,A,True
+PTPN1,C275,C275,NPASS,Shikonin,-7.5,A,ok,A,True
+PTPN1,C276,C276,NPASS,Methyl Oleanolate,-8.0,D,ok,A,False
+PTPN1,C277,C277,NPASS,Echinatin,-6.6,A,ok,A,True
+PTPN1,C278,C278,NPASS,Licoflavonol,-6.9,B,ok,A,False
+PTPN1,C279,C279,NPASS,"3-(Hydroxymethyl)-1,6-diazatetracyclo[7.6.1.05,16.010,15]hexadeca-3,5(16),6,8,10,12,14-heptaen-2-one",-6.6,G,ok,A,False
+PTPN1,C280,C280,NPASS,Falcarindiol,-5.0,G,ok,A,False
+PTPN1,C281,C281,NPASS,3-Oxoolean-12-En-27-Oic Acid,-7.9,C,ok,A,False
+PTPN1,C282,C282,NPASS,Acanthoic Acid,-6.8,A,ok,A,True
+PTPN1,C283,C283,NPASS,"(20S,23S)-3Beta,20-Dihydroxyldammarane-24-Ene-21-Oic Acid-21,23-Lactone",-8.5,A,ok,A,True
+PTPN1,C284,C284,NPASS,Flemingsin,-7.2,E,ok,A,False
+PTPN1,C285,C285,NPASS,Episesamin Dicatechol,-7.1,A,ok,A,True
+PTPN1,C286,C286,NPASS,Abyssinone V,-7.4,D,ok,A,False
+PTPN1,C287,C287,NPASS,Isoliquiritin,-7.5,A,ok,A,True
+PTPN1,C288,C288,NPASS,Jatamansin,-7.5,A,ok,A,True
+PTPN1,C289,C289,NPASS,Kanzonol D,-7.7,A,ok,A,True
+PTPN1,C290,C290,NPASS,"(E)-1-(2,4-Dihydroxyphenyl)-3-(4-Methoxyphenyl)Prop-2-En-1-One",-6.8,A,ok,A,True
+PTPN1,C291,C291,NPASS,Orsellinic Acid,-5.4,I,ok,A,False
+PTPN1,C292,C292,NPASS,Asiatic Acid,-7.3,A,ok,A,True
+PTPN1,C293,C293,NPASS,Picrasidine M,-8.7,E,ok,A,False
+PTPN1,C294,C294,NPASS,1-Methoxycarbonyl-Beta-Carboline,-6.4,D,ok,A,False
+PTPN1,C295,C295,NPASS,Glabrone,-8.4,E,ok,A,False
+PTPN1,C296,C296,NPASS,Xanthoangelol,-7.0,A,ok,A,True
+PTPN1,C297,C297,NPASS,Picrasidine B,-5.9,D,ok,A,False
+PTPN1,C298,C298,NPASS,Methyl oleanonate,-7.6,A,ok,A,True
+PTPN1,C299,C299,NPASS,Oleanonic Acid,-7.5,A,ok,A,True
+PTPN1,C300,C300,NPASS,Picrasidine D,-6.1,E,ok,A,False
+PTPN1,C301,C301,NPASS,Erybreadin C,-7.7,E,ok,A,False
+PTPN1,C302,C302,NPASS,Trans-Phytol,-5.4,E,ok,A,False
+PTPN1,C303,C303,NPASS,Licoflavanone A,-7.1,A,ok,A,True
+PTPN1,C304,C304,NPASS,Erythraddison III,-7.2,E,ok,A,False
+PTPN1,C305,C305,NPASS,"(+)-(3S,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-5(10),9-(11)-Diene-3,7,19,28-Tetraol",-7.1,C,ok,A,False
+PTPN1,C306,C306,NPASS,"(S)-5,7-Dihydroxy-2-(2,2,9,9-Tetramethyl-2,9-Dihydropyrano[3,2-H]Chromen-5-Yl)Chroman-4-One",-8.6,J,ok,A,False
+PTPN1,C307,C307,NPASS,(20S)-Protopanaxadiol,-6.7,A,ok,A,True
+PTPN1,C308,C308,NPASS,Xanthoangelol F,-7.4,B,ok,A,False
+PTPN1,C309,C309,NPASS,Momordicoside I aglycone,-7.4,A,ok,A,True
+PTPN1,C310,C310,NPASS,Licochalcone C,-7.1,A,ok,A,True
+PTPN1,C311,C311,NPASS,"3-methoxycanthin-2,6-dione",-7.0,A,ok,A,True
+PTPN1,C312,C312,NPASS,Strongylophorine-8,-8.5,A,ok,A,True
+PTPN1,C313,C313,NPASS,Picrasidine L,-6.8,G,ok,A,False
+PTPN1,C314,C314,NPASS,Ethaneperoxoic Acid,-3.8,A,ok,A,True
+PTPN1,C315,C315,NPASS,1-Methoxymethyl-Beta-Carboline,-5.8,C,ok,A,False
+PTPN1,C316,C316,NPASS,1-Methoxycanthinone,-6.7,E,ok,A,False
+PTPN1,C317,C317,NPASS,Ohioensin G,-8.4,A,ok,A,True
+PTPN1,C318,C318,NPASS,Junicedric acid,-6.5,A,ok,A,True
+PTPN1,C319,C319,NPASS,5-Deoxyabyssinin II,-7.8,A,ok,A,True
+PTPN1,C320,C320,NPASS,Taiwaniaflavone,-8.8,A,ok,A,True
+PTPN1,C321,C321,NPASS,Usimine C,-7.6,A,ok,A,True
+PTPN1,C322,C322,NPASS,"3Beta,7Beta,25-Trihydroxycucurbita-5,23(E)-Dien-19-Al",-7.2,A,ok,A,True
+PTPN1,C323,C323,NPASS,24-Hydroxy-3-Epi-Ursolic Acid,-7.8,A,ok,A,True
+PTPN1,C324,C324,NPASS,Canthin-6-One,-6.8,J,ok,A,False
+PTPN1,C325,C325,NPASS,Caffeic Acid,-5.6,A,ok,A,True
+PTPN1,C326,C326,NPASS,"13-Methoxy-6-methyl-1,6-diazatetracyclo[7.6.1.05,16.010,15]hexadeca-4,7,9(16),10(15),11,13-hexaene-2,3-dione",-7.0,A,ok,A,True
+PTPN1,C327,C327,NPASS,Neorautenol,-7.6,E,ok,A,False
+PTPN1,C328,C328,NPASS,Mulberrofuran D,-6.3,A,ok,A,True
+PTPN1,C329,C329,NPASS,Erythraddison IV,-7.7,E,ok,A,False
+PTPN1,C330,C330,NPASS,Actinidic Acid,-7.4,C,ok,A,False
+PTPN1,C331,C331,NPASS,"(19R)-19-Methoxy-5beta,19-epoxycucurbita-6,23-diene-3beta,25-diol",-6.7,A,ok,A,True
+PTPN1,C332,C332,NPASS,Procurcumenol,-6.5,E,ok,A,False
+PTPN1,C333,C333,NPASS,Lobaric Acid,-7.0,A,ok,A,True
+PTPN1,C334,C334,NPASS,3'-Prenylnaringenin,-7.6,A,ok,A,True
+PTPN1,C335,C335,NPASS,Aminosalicylic Acid,-5.3,A,ok,A,True
+PTPN1,C336,C336,NPASS,"(20S,24S)-Dammarane-25(26)-Ene-3Beta,12Beta,20,24-Tetrol",-7.2,A,ok,A,True
+PTPN1,C337,C337,NPASS,Vignafuran,-6.8,A,ok,A,True
+PTPN1,C338,C338,NPASS,Madecassic Acid,-7.0,?,ok,A,False
+PTPN1,C339,C339,NPASS,Topazolin,-6.9,A,ok,A,True
+PTPN1,C340,C340,NPASS,Augustic Acid,-7.4,A,ok,A,True
+PTPN1,C341,C341,NPASS,Moracin P,-7.0,A,ok,A,True
+PTPN1,C342,C342,NPASS,Lanceolatin B,-7.7,A,ok,A,True
+PTPN1,C343,C343,NPASS,Guaidiol,-6.2,E,ok,A,False
+PTPN1,C344,C344,NPASS,Glycycoumarin,-7.7,A,ok,A,True
+PTPN1,C345,C345,NPASS,Laserpitin,-7.0,A,ok,A,True
+PTPN1,C346,C346,NPASS,Abyssinoflavone V,-8.0,A,ok,A,True
+PTPN1,C347,C347,NPASS,Picrasidine G,-8.0,E,ok,A,False
+PTPN1,C348,C348,NPASS,2-Bromo-1-Phenylethanone,-4.8,F,ok,A,False
+PTPN1,C349,C349,NPASS,Canthin-6-one N-oxide,-6.9,J,ok,A,False
+PTPN1,C350,C350,NPASS,Echrenone B10,-7.6,A,ok,A,True
+PTPN1,C351,C351,NPASS,Methoxsalen,-6.6,A,ok,A,True
+PTPN1,C352,C352,NPASS,"20(S)-Dammarane-25(26)-Ene-3Beta,12Beta,20-Triol",-6.5,A,ok,A,True
+PTPN1,C353,C353,NPASS,Selaginellin,-7.3,A,ok,A,True
+PTPN1,C354,C354,NPASS,Selaginellin M,-7.2,A,ok,A,True
+PTPN1,C355,C355,NPASS,"Olean-12-En-4-Hydroxy-3,28-Dioic Acid",-7.2,C,ok,A,False
+PTPN1,C356,C356,NPASS,Glabrocoumarone B,-7.4,A,ok,A,True
+PTPN1,C357,C357,NPASS,Gancaonin I,-7.4,A,ok,A,True
+PTPN1,C358,C358,NPASS,3-Oxo-Erythrodiol,-7.8,C,ok,A,False
+PTPN1,C359,C359,NPASS,"2-[3,4-Dihydroxy-5-(3-Methylbut-2-Enyl)Phenyl]-3,5,7-Trihydroxy-8-(2-Methylbut-3-En-2-Yl)Chromen-4-One",-8.5,A,ok,A,True
+PTPN1,C360,C360,NPASS,18Beta-Glycyrrhetic Acid,-8.8,A,ok,A,True
+PTPN1,C361,C361,NPASS,Uvaol,-7.5,A,ok,A,True
+PTPN1,C362,C362,NPASS,Karanjin,-7.3,B,ok,A,False
+PTPN1,C363,C363,NPASS,Sigmoidin F,-7.6,B,ok,A,False
+PTPN1,C364,C364,NPASS,Xanthoangelol D,-6.9,A,ok,A,True
+PTPN1,C365,C365,NPASS,Xanthoangelol E,-6.5,A,ok,A,True
+PTPN1,C366,C366,NPASS,"(+)-(3S,5S,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-1(10),9(11)-Diene-3,7,19,28-Tetraol",-7.1,A,ok,A,True
+PTPN1,C367,C367,NPASS,Methyl3Beta-Hydroxyolean-12-En-27-Oate,-7.5,C,ok,A,False
+PTPN1,C368,C368,NPASS,"3Alpha,24-Dihydroxyolean-12-En-27-Oic Acid",-7.5,C,ok,A,False
+PTPN1,C369,C369,NPASS,3Beta-Acetoxyolean-12-En-27-Oic Acid,-7.3,A,ok,A,True
+PTPN1,C370,C370,NPASS,3Beta-Hydroxyolean-12-En-27-Oic Acid,-7.3,C,ok,A,False
+PTPN1,C371,C371,NPASS,Erythraddison I,-7.8,A,ok,A,True
+PTPN1,C372,C372,NPASS,Abyssinoflavanone VII,-7.3,E,ok,A,False
+PTPN1,C373,C373,NPASS,12-Hydroxycurcumenol,-6.7,J,ok,A,False
+PTPN1,C374,C374,NPASS,Heyneanone A,-6.3,A,ok,A,True
+PTPN1,C375,C375,NPASS,Heyneanone B,-6.4,C,ok,A,False
+PTPN1,C376,C376,NPASS,Heyneanones C,-6.5,A,ok,A,True
+PTPN1,C377,C377,NPASS,"(19R,23E)-5,19-Epoxy-19-methoxy-5beta-cucurbita-6,23,25-triene-3beta-ol",-7.3,A,ok,A,True
+PTPN1,C378,C378,NPASS,"(E)-3-[(2R,3S)-2-(3,4-dihydroxyphenyl)-3-(hydroxymethyl)-2,3-dihydro-1,4-benzodioxin-6-yl]prop-2-enoic acid",-7.2,A,ok,A,True
+PTPN1,C379,C379,NPASS,Rel-Americanoic Acid A,-7.0,D,ok,A,False
+PTPN1,C380,C380,NPASS,Charantadiol A,-7.5,A,ok,A,True
+PTPN1,C381,C381,NPASS,"3Beta,6Beta-Dihydroxyolean-12-En-27-Oic Acid",-7.4,A,ok,A,True
+PTPN1,C382,C382,NPASS,3Beta-Hydroxyurs-12-En-27-Oic Acid,-7.8,A,ok,A,True
+PTPN1,C383,C383,NPASS,Abyssinin I,-7.7,A,ok,A,True
+PTPN1,C384,C384,NPASS,"5-(7-Hydroxy-chroman-2-yl)-3-(3-methyl-but-2-enyl)-benzene-1,2-diol",-7.7,A,ok,A,True
+PTPN1,C385,C385,NPASS,Sigmoidin G,-8.2,A,ok,A,True
+PTPN1,C386,C386,NPASS,"(2S)-5,7-dihydroxy-2-(3-hydroxy-8-methoxy-2,2-dimethyl-3,4-dihydrochromen-6-yl)-2,3-dihydrochromen-4-one",-7.3,D,ok,A,False
+PTPN1,C387,C387,NPASS,"(2S)-3'',5,7-trihydroxy-2'',2''-dimethyl-8''-(3-methylbut-2-enyl)-2,6''-bichroman-4-one",-7.7,B,ok,A,False
+PTPN1,C388,C388,NPASS,"(2S)-2-[3,4-dihydroxy-2,2-dimethyl-8-(3-methylbut-2-enyl)-3,4-dihydrochromen-6-yl]-5,7-dihydroxy-2,3-dihydrochromen-4-one",-7.7,E,ok,A,False
+PTPN1,C389,C389,NPASS,"(2S)-3',7,8'-Trihydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One",-7.8,A,ok,A,True
+PTPN1,C390,C390,NPASS,"(2S)-3',4',7,8'-Tetrahydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One",-7.7,A,ok,A,True
+PTPN1,C391,C391,NPASS,"(2S)-5,7,8'-Trihydroxy-2'-(Hydroxymethyl)-2'-Methyl-2,6'-Bichroman-4-One",-7.7,A,ok,A,True
+PTPN1,C392,C392,NPASS,"(2S)-5,7-Dihydroxy-2'-(Hydroxymethyl)-8'-Methoxy-2'-Methyl-2,6'-Bichroman-4-One",-7.3,D,ok,A,False
+PTPN1,C393,C393,NPASS,"(2S)-3',4',5,7-Tetrahydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One",-7.7,B,ok,A,False
+PTPN1,C394,C394,NPASS,(R)-4-Hydroxy-5-(hydroxymethyl)-3-(1-oxohexadecyl)-2(5H)-furanone,-5.1,A,ok,A,True
+PTPN1,C395,C395,NPASS,Nigelladine A,-6.5,E,ok,A,False
+PTPN1,C396,C396,NPASS,Nigelladine B,-6.9,D,ok,A,False
+PTPN1,C397,C397,NPASS,"(8aR)-2,2,4-trimethyl-6,8a-di(propan-2-yl)-8,9-dihydrocyclopenta[g]quinolin-7-one",-6.5,A,ok,A,True
+PTPN1,C398,C398,NPASS,"(3aS)-2,2,3a,6,6,8,9-heptamethyl-4H-pyrrolo[2,3-g]quinolin-3-one",-6.8,D,ok,A,False
+PTPN1,C399,C399,NPASS,"[(3S,3'R,3'aS,6'S,6aS,6bS,7'aR,9R,11aS,11bR)-3',6',10,11b-tetramethyl-11-oxospiro[1,2,3,4,6,6a,6b,7,8,11a-decahydrobenzo[a]fluorene-9,2'-3a,4,5,6,7,7a-hexahydro-3H-furo[3,2-b]pyridine]-3-yl] formate",-7.9,D,ok,A,False
+PTPN1,C400,C400,NPASS,"[(1R,2S,6S,9S,10S,11R,12S,14S,15S,20S,23R,24S)-10,12-dihydroxy-6,10,23-trimethyl-4-azahexacyclo[12.11.0.02,11.04,9.015,24.018,23]pentacos-17-en-20-yl] formate",-7.7,A,ok,A,True
+PTPN1,C401,C401,NPASS,"(3S,3'R,3'aS,6'S,6aS,6bS,7'aR,9R,10R,11aR,11bR)-3',6',10,11b-tetramethylspiro[1,2,3,4,6,6a,6b,7,8,11a-decahydrobenzo[a]fluorene-9,2'-3a,4,5,6,7,7a-hexahydro-3H-furo[3,2-b]pyridine]-3,10-diol",-8.1,A,ok,A,True
+PTPN1,C402,C402,NPASS,"Acetic acid 23beta-hydroxy-14,15,16,17-tetradehydroveratraman-3beta-yl ester",-7.9,A,ok,A,True
+PTPN1,C403,C403,NPASS,"9H-Pyrido[3,4-B]indole-1-methanol",-6.4,J,ok,A,False
+PTPN1,C404,C404,NPASS,Ursolic Acid,-7.8,A,ok,A,True
+PTPN1,C405,C405,NPASS,Epi-Maslinic acid,-7.8,C,ok,A,False
+PTPN1,C406,C406,NPASS,Epiguaidiol A,-6.1,G,ok,A,False
+PTPN1,C407,C407,NPASS,Erythraddison II,-8.0,A,ok,A,True
+PTPN1,C408,C408,NPASS,Curcumanolides B,-6.7,A,ok,A,True
+PTPN1,C409,C409,NPASS,Yangambin,-6.5,A,ok,A,True
+PTPN1,C410,C410,NPASS,Angustone A,-7.8,A,ok,A,True
+PTPN1,C411,C411,NPASS,Scutellaric Acid,-7.7,A,ok,A,True
+PTPN1,C412,C412,NPASS,Xambioona,-9.0,A,ok,A,True
+PTPN1,C413,C413,NPASS,Curcumanolide C,-6.4,A,ok,A,True
+PTPN1,C414,C414,NPASS,"15,16-Dinor-8(17),11-labdadien-13-one",-6.3,A,ok,A,True
+PTPN1,C415,C415,NPASS,Alpha-Tocoquinone,-4.4,G,ok,A,False
+PTPN1,C416,C416,NPASS,23-Hydroxyursolic Acid,-7.4,A,ok,A,True
+PTPN1,C417,C417,NPASS,Kuguacin E,-8.2,A,ok,A,True
+PTPN1,C418,C418,NPASS,Pamoic Acid,-8.0,J,ok,A,False
+PTPN1,C419,C419,NPASS,Beta-Carboline-1-Propionic Acid,-6.6,A,ok,A,True
+PTPN1,C420,C420,NPASS,Caulolactone B,-6.2,A,ok,A,True
+PTPN1,C421,C421,NPASS,Heyneanone D,-6.4,A,ok,A,True
+PTPN1,C422,C422,NPASS,Picrasidine O,-7.0,A,ok,A,True
+PTPN1,C423,C423,NPASS,18a-Glycyrrhetinic acid,-8.8,A,ok,A,True
+PTPN1,C424,C424,NPASS,Euchrestaflavanone A,-7.7,A,ok,A,True
+PTPN1,C425,C425,NPASS,Aerugidiol,-7.1,A,ok,A,True
+PTPN1,C426,C426,NPASS,Abyssinone-Iv-4'-O-Methyl Ether,-7.2,B,ok,A,False
+PTPN1,C427,C427,NPASS,Rotungenic Acid,-7.2,D,ok,A,False
+PTPN1,C428,C428,NPASS,4'-Methoxyglabridin,-7.6,A,ok,A,True
+PTPN1,C429,C429,NPASS,Moronic acid,-8.5,C,ok,A,False
+PTPN1,C430,C430,NPASS,Isobavachalcone,-7.5,A,ok,A,True
+PTPN1,C431,C431,NPASS,Erythribyssin B,-7.1,E,ok,A,False
+PTPN1,C432,C432,NPASS,Bergapten,-6.3,E,ok,A,False
+PTPN1,C433,C433,NPASS,Zerumin A,-6.0,F,ok,A,False
+PTPN1,C434,C434,NPASS,Cryptotanshinone,-8.1,B,ok,A,False
+PTPN1,C435,C435,NPASS,Curcumanolide D,-6.2,A,ok,A,True
+PTPN1,C436,C436,NPASS,Strongylophorin-3,-8.5,A,ok,A,True
+PTPN1,C437,C437,NPASS,Picrasidine J,-6.2,C,ok,A,False
+PTPN1,C438,C438,NPASS,Isolupabigenin,-7.5,A,ok,A,True
+PTPN1,C439,C439,NPASS,Maslinic Acid,-8.3,D,ok,A,False
+PTPN1,C440,C440,NPASS,Sigmoidin A,-7.3,H,ok,A,False
+PTPN1,C441,C441,NPASS,Erythribyssin C,-6.9,A,ok,A,True
+PTPN1,C442,C442,NPASS,"Rel-(7Alpha,8Beta)-3-Methoxy-4',7-Epoxy-8,3'-Oxyneolignan-4,9,9'-Triol",-7.0,A,ok,A,True
+PTPN1,C443,C443,NPASS,Boswellic Acid,-7.7,A,ok,A,True
+PTPN1,C444,C444,NPASS,Oxycurcumenol Epoxide,-6.5,C,ok,A,False
+PTPN1,C445,C445,NPASS,Imbricatolic Acid,-6.1,G,ok,A,False
+PTPN1,C446,C446,NPASS,Licoricidin,-7.3,A,ok,A,True
+PTPN1,C447,C447,NPASS,Alpinumisoflavone,-8.1,A,ok,A,True
+PTPN1,Z06,Z01,ZINC12,NEORAUTENOL,-7.8,A,ok,A,True
+PTPN1,Z07,Z02,ZINC12,Caffeic acid,-5.8,A,ok,A,True
+PTPN1,Z08,Z03,ZINC12,DNC008197,-8.3,G,ok,A,False
+PTPN1,Z09,Z04,ZINC12,Cantharidin,-6.2,A,ok,A,True
+INSR,C457,C457,NPASS,Altertoxin I,-9.3,A,ok,A,True
+INSR,C109,C109,NPASS,Alvocidib,-9.2,A,ok,A,True
+INSR,C107,C107,NPASS,A-443654,-9.1,A,ok,A,True
+INSR,C105,C105,NPASS,Chelerythrine,-8.6,A,ok,A,True
+INSR,C456,C456,NPASS,Gefitinib,-8.6,A,ok,A,True
+INSR,C452,C452,NPASS,Ellagic Acid,-8.5,A,ok,A,True
+INSR,C449,C449,NPASS,Macrosporin,-8.4,A,ok,A,True
+INSR,C454,C454,NPASS,Alternariol monomethyl ether,-8.4,A,ok,A,True
+INSR,C455,C455,NPASS,Alternariol,-8.4,A,ok,A,True
+INSR,C112,C112,NPASS,Sb-202190,-8.4,A,ok,A,True
+INSR,C448,C448,NPASS,6-O-Methylalaternin,-8.3,A,ok,A,True
+INSR,C111,C111,NPASS,Sp-600125,-8.3,A,ok,A,True
+INSR,C97,C97,NPASS,Rohitukine,-8.1,A,ok,A,True
+INSR,C450,C450,NPASS,Altersolanol A,-8.0,A,ok,A,True
+INSR,C100,C100,NPASS,Apigenin,-7.8,A,ok,A,True
+INSR,C113,C113,NPASS,Sunitinib,-7.7,A,ok,A,True
+INSR,C451,C451,NPASS,Myricetin,-7.9,B,ok,A,False
+INSR,C453,C453,NPASS,D-Luciferin,-6.9,B,ok,A,False
+AMPK,C105,C105,NPASS,Chelerythrine,-10.2,B,ok,"B,C",True
+AMPK,C111,C111,NPASS,Sp-600125,-8.8,B,ok,"B,C",True
+AMPK,C97,C97,NPASS,Rohitukine,-8.4,B,ok,"B,C",True
+AMPK,C112,C112,NPASS,Sb-202190,-8.0,B,ok,"B,C",True
+AMPK,C117,C117,NPASS,Salicylic acid,-5.7,C,ok,"B,C",True
+AMPK,C453,C453,NPASS,D-Luciferin,-6.7,A,ok,"B,C",False
+GAA,C458,C458,NPASS,Duvoglustat,-4.6,D,ok,A,False
+GAA,C459,C459,NPASS,Acarbose,-7.8,C,ok,A,False
+GAA,C460,C460,NPASS,Fagomine,-5.1,B,ok,A,False
+SLC2A4,C404,C404,NPASS,Ursolic Acid,-10.4,A,ok,"A,B",True
+SLC2A4,C168,C168,NPASS,Oleanolic_Acid,-10.3,A,ok,"A,B",True
+SLC2A4,C461,C461,NPASS,Euscaphic Acid,-9.9,A,ok,"A,B",True
+SLC2A4,C462,C462,NPASS,Betulinic Acid,-9.9,A,ok,"A,B",True
+SLC2A4,C463,C463,NPASS,Corosolic Acid,-9.7,A,ok,"A,B",True
+SLC2A4,C296,C296,NPASS,Xanthoangelol,-9.2,A,ok,"A,B",True
+SLC2A4,C292,C292,NPASS,Asiatic Acid,-9.0,A,ok,"A,B",True
+SLC2A4,C338,C338,NPASS,Madecassic Acid,-8.9,A,ok,"A,B",True
+SLC2A4,C193,C193,NPASS,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,-8.7,A,ok,"A,B",True

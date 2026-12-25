@@ -1,0 +1,18 @@
+compound_id,name,group,measured_logS,predicted_logS_left_out,residual
+C27,Digoxin,"Docked, not docking-positive",-4.08,-2.83,1.25
+C34,Methyl Dodecanoate,"Docked, not docking-positive",-4.69,-4.67,0.02
+C36,"2,4-Dimethylphenol","Docked, not docking-positive",-1.19,-1.22,-0.03
+C50,Griseofulvin,"Docked, not docking-positive",-3.25,-4.09,-0.84
+C53,Chlorothalonil,"Docked, not docking-positive",-5.64,-5.0,0.64
+C54,Pyrene,Shortlist: synthetic / non-plant,-6.18,-6.74,-0.56
+C56,Cycloheximide,Shortlist: synthetic / non-plant,-1.13,-2.68,-1.55
+C73,Rotenone,Shortlist: plant-derived,-4.42,-5.02,-0.6
+C74,Warfarin,Shortlist: synthetic / non-plant,-3.89,-4.1,-0.2
+C77,Thiram,"Docked, not docking-positive",-3.9,-2.92,0.98
+C78,Questiomycin B,"Docked, not docking-positive",-0.72,-0.65,0.07
+C79,Metolachor,"Docked, not docking-positive",-2.73,-3.24,-0.51
+C85,Anisaldehyde,"Docked, not docking-positive",-1.49,-1.45,0.04
+C86,"3,5,5-Trimethylcyclohex-2-En-1-One","Docked, not docking-positive",-1.06,-2.11,-1.05
+C87,Digitoxin,"Docked, not docking-positive",-5.29,-3.25,2.05
+C351,Methoxsalen,"Docked, docking-positive, not shortlisted",-3.66,-3.32,0.34
+GCK:D01,Beta-D-Glucose,DrugBank reference ligands,0.74,0.39,-0.35

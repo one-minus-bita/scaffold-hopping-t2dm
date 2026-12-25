@@ -1,0 +1,57 @@
+523 compounds
+2D done in 6s | ErG dim 315 | Gobbi signature size 39972
+  0/523  0s  last=N_Metformin 0s
+  10/523  48s  last=N_Pioglitazone 1s
+  20/523  55s  last=N_Miglitol 0s
+  30/523  70s  last=C11 5s
+  40/523  75s  last=C21 1s
+  50/523  93s  last=C31 0s
+  60/523  95s  last=C41 0s
+  70/523  98s  last=C51 0s
+  80/523  102s  last=C61 1s
+  90/523  104s  last=C71 0s
+  100/523  108s  last=C81 1s
+  110/523  125s  last=C91 2s
+  120/523  127s  last=C101 0s
+  130/523  130s  last=C111 0s
+  140/523  135s  last=C122 1s
+  150/523  151s  last=C132 1s
+  160/523  163s  last=C143 3s
+  170/523  175s  last=C153 3s
+  180/523  190s  last=C163 0s
+  190/523  200s  last=C173 4s
+  200/523  208s  last=C183 0s
+  210/523  221s  last=C193 0s
+  220/523  232s  last=C203 5s
+  230/523  237s  last=C213 0s
+  240/523  247s  last=C223 0s
+  250/523  256s  last=C233 1s
+  260/523  263s  last=C244 0s
+  270/523  275s  last=C254 0s
+  280/523  288s  last=C264 0s
+  290/523  294s  last=C274 0s
+  300/523  305s  last=C284 1s
+  310/523  312s  last=C294 0s
+  320/523  322s  last=C304 0s
+  330/523  335s  last=C314 0s
+  340/523  344s  last=C324 0s
+  350/523  355s  last=C334 0s
+  360/523  365s  last=C344 0s
+  370/523  373s  last=C354 1s
+  380/523  388s  last=C364 1s
+  390/523  407s  last=C374 1s
+  400/523  423s  last=C384 1s
+  410/523  430s  last=C394 1s
+  420/523  441s  last=C404 2s
+  430/523  451s  last=C414 1s
+  440/523  465s  last=C424 1s
+  450/523  474s  last=C434 0s
+  460/523  485s  last=C444 0s
+  470/523  488s  last=C454 0s
+  480/523  504s  last=Z01 1s
+  490/523  507s  last=GPD2:D02 0s
+  500/523  513s  last=GCK:D03 1s
+  510/523  519s  last=AKT2:D01 1s
+  520/523  536s  last=SLC2A4:D01 0s
+3D done in 536s | failed: ['N_Ertugliflozin', 'IAPP:D01'] | conformers median 14
+PubChem-conformer check on 485 compounds: median best-of-ensemble USRCAT similarity 0.77, lowest-energy conformer 0.61

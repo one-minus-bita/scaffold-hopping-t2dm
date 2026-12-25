@@ -1,0 +1,7 @@
+# for run_chemberta.py and run_chemberta_exp.py (computer with internet access; the model is downloaded once from huggingface.co)
+# versions used for the Experiment 6 embeddings: PyTorch 2.15 and Transformers 5.24.1
+torch>=2.15,<2.16
+transformers==5.24.1
+numpy
+pandas
+# model: DeepChem/ChemBERTa-77M-MTR

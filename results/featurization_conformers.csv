@@ -1,0 +1,524 @@
+compound_id,name,group,n_conformers,status,seconds
+N_Metformin,Metformin,Approved antidiabetics (notebook),6,ok,0.05
+N_Sitagliptin,Sitagliptin,Approved antidiabetics (notebook),24,ok,0.42
+N_Vildagliptin,Vildagliptin,Approved antidiabetics (notebook),20,ok,0.58
+N_Saxagliptin,Saxagliptin,Approved antidiabetics (notebook),13,ok,0.63
+N_Linagliptin,Linagliptin,Approved antidiabetics (notebook),23,ok,1.45
+N_Alogliptin,Alogliptin,Approved antidiabetics (notebook),21,ok,0.58
+N_Empagliflozin,Empagliflozin,Approved antidiabetics (notebook),24,ok,1.33
+N_Dapagliflozin,Dapagliflozin,Approved antidiabetics (notebook),23,ok,0.89
+N_Canagliflozin,Canagliflozin,Approved antidiabetics (notebook),23,ok,1.03
+N_Ertugliflozin,Ertugliflozin,Approved antidiabetics (notebook),24,ok (stereo removed),40.02
+N_Pioglitazone,Pioglitazone,Approved antidiabetics (notebook),25,ok,0.6
+N_Rosiglitazone,Rosiglitazone,Approved antidiabetics (notebook),25,ok,0.45
+N_Glimepiride,Glimepiride,Approved antidiabetics (notebook),24,ok,1.49
+N_Glipizide,Glipizide,Approved antidiabetics (notebook),20,ok,0.92
+N_Glibenclamide,Glibenclamide,Approved antidiabetics (notebook),22,ok,1.12
+N_Gliclazide,Gliclazide,Approved antidiabetics (notebook),19,ok,0.43
+N_Tolbutamide,Tolbutamide,Approved antidiabetics (notebook),19,ok,0.25
+N_Chlorpropamide,Chlorpropamide,Approved antidiabetics (notebook),13,ok,0.12
+N_Repaglinide,Repaglinide,Approved antidiabetics (notebook),24,ok,1.87
+N_Nateglinide,Nateglinide,Approved antidiabetics (notebook),14,ok,0.52
+N_Miglitol,Miglitol,Approved antidiabetics (notebook),21,ok,0.17
+C01,Moracin C,"Docked, not docking-positive",7,ok,0.23
+C02,Butyl Lucidenate N,"Docked, not docking-positive",25,ok,3.47
+C03,(+/-)-Moracin P,Shortlist: plant-derived,3,ok,0.21
+C04,Moracin D,Shortlist: plant-derived,2,ok,0.13
+C05,"5-[1-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione",Shortlist: plant-derived,17,ok,0.57
+C06,"5-[5-(4-Hydroxy-Benzyl)-4-(4-Methoxy-Benzyl)-1-Methyl-1H-Imidazol-2-Ylamino]-3-Methyl-Imidazole-2,4-Dione","Docked, not docking-positive",24,ok,0.87
+C08,Plantagineoside B,Shortlist: plant-derived,25,ok,4.09
+C09,Yangonin,Shortlist: plant-derived,5,ok,0.14
+C10,Bavachinin,Shortlist: plant-derived,6,ok,0.27
+C11,Plantagineoside A,Shortlist: plant-derived,25,ok,4.71
+C12,4-Nonylphenol,"Docked, not docking-positive",25,ok,0.29
+C13,Piperitol,Shortlist: plant-derived,24,ok,0.61
+C14,Cladrin,Shortlist: plant-derived,4,ok,0.15
+C15,Silibinin,Shortlist: plant-derived,25,ok,1.14
+C16,"(1'r,2'r)-4-O-Methylguaiacyl Glycerol","Docked, not docking-positive",13,ok,0.2
+C17,"2,4-Hexadienal","Docked, not docking-positive",8,ok,0.02
+C18,"Dodeca-2E,4E,8Z,10Z-Tetraenoic Acid Isobutylamide","Docked, not docking-positive",23,ok,0.54
+C19,"(3R,5R)-3,5-Dihydroxy-1,7-Bis(4-Hydroxyphenyl)Heptane 3-O-Beta-D-Glucopyranoside","Docked, docking-positive, not shortlisted",25,ok,1.66
+C20,Resveratrol,"Docked, docking-positive, not shortlisted",2,ok,0.08
+C21,Tirotundin,"Docked, not docking-positive",11,ok,0.64
+C22,Amorfrutin A,"Docked, docking-positive, not shortlisted",19,ok,0.52
+C23,"Dodeca-2E,4Z,10Z-Trien-8-Ynoic Acid Isobutylamide","Docked, not docking-positive",23,ok,0.53
+C24,Bavachinin A,Shortlist: plant-derived,18,ok,0.54
+C25,7-Hydroxy-2-(4-Hydroxyphenyl)Chromen-4-One,"Docked, docking-positive, not shortlisted",1,ok,0.07
+C26,2-Naphthalen-1-Ylacetic Acid,Shortlist: plant-derived,7,ok,0.05
+C27,Digoxin,"Docked, not docking-positive",25,ok,14.88
+C28,Odoratin,Shortlist: plant-derived,4,ok,0.15
+C29,Chrysoeriol,"Docked, docking-positive, not shortlisted",2,ok,0.13
+C30,Saurufuran A,"Docked, docking-positive, not shortlisted",25,ok,0.73
+C31,Isoliquiritigenin,Shortlist: plant-derived,4,ok,0.09
+C32,Pluviatilol,"Docked, docking-positive, not shortlisted",21,ok,0.55
+C33,"Ethyl (9E,12E,15E)-Octadeca-9,12,15-Trienoate","Docked, not docking-positive",25,ok,0.79
+C34,Methyl Dodecanoate,"Docked, not docking-positive",25,ok,0.33
+C35,Dodecanoate,"Docked, not docking-positive",25,ok,0.24
+C36,"2,4-Dimethylphenol","Docked, not docking-positive",1,ok,0.02
+C37,Benzofuran,"Docked, not docking-positive",1,ok,0.01
+C38,Tagitinin A,"Docked, not docking-positive",9,ok,0.62
+C39,Quercetin,Shortlist: plant-derived,2,ok,0.1
+C40,2-Hydroxy-2-Phenylacetonitrile,"Docked, not docking-positive",2,ok,0.02
+C41,Oxedrine,"Docked, not docking-positive",8,ok,0.06
+C42,Angolensin,Shortlist: plant-derived,11,ok,0.18
+C43,Palmitic Acid,"Docked, not docking-positive",25,ok,0.5
+C44,Saurufuran B,Shortlist: plant-derived,25,ok,0.8
+C45,4-(2-Phenylpropan-2-Yl)Phenol,Shortlist: plant-derived,6,ok,0.1
+C46,Michler's Ketone,"Docked, not docking-positive",3,ok,0.18
+C47,Colchicine,"Docked, not docking-positive",6,ok,0.56
+C48,Furan-2-Ylmethyl Acetate,"Docked, not docking-positive",6,ok,0.03
+C49,Acacetin,"Docked, docking-positive, not shortlisted",1,ok,0.09
+C50,Griseofulvin,"Docked, not docking-positive",11,ok,0.32
+C51,"2,4-Dihydroxybenzoic Acid","Docked, not docking-positive",1,ok,0.02
+C52,"3-(3,4-Dihydroxyphenyl)-7-Hydroxychromen-4-One","Docked, docking-positive, not shortlisted",4,ok,0.07
+C53,Chlorothalonil,"Docked, not docking-positive",1,ok,0.01
+C54,Pyrene,Shortlist: synthetic / non-plant,1,ok,0.05
+C55,Sesamol,"Docked, not docking-positive",1,ok,0.02
+C56,Cycloheximide,Shortlist: synthetic / non-plant,23,ok,0.43
+C57,Emodin,Shortlist: plant-derived,1,ok,0.05
+C58,Capsaicin,Shortlist: plant-derived,24,ok,0.61
+C59,"(1R,2S,5R,6R)-5'-O-Methylpluviatilol","Docked, docking-positive, not shortlisted",19,ok,0.72
+C60,Guggulsterone,Shortlist: plant-derived,10,ok,0.63
+C61,Quinidine,Shortlist: plant-derived,9,ok,0.96
+C62,Sodium Lauryl Sulfate,"Docked, not docking-positive",25,ok,0.38
+C63,"N-Isobutyl-(2E,4E)-Dodecadienamide","Docked, not docking-positive",24,ok,0.59
+C64,Decanoic Acid,"Docked, not docking-positive",25,ok,0.2
+C65,Ethacrynic Acid,Shortlist: synthetic / non-plant,15,ok,0.17
+C66,Syringetin,Shortlist: plant-derived,1,ok,0.18
+C67,Iodoform,"Docked, not docking-positive",1,ok,0.0
+C68,Rhein,Shortlist: plant-derived,1,ok,0.07
+C69,Colforsin,Shortlist: plant-derived,10,ok,1.03
+C70,Dichlorvos,"Docked, not docking-positive",16,ok,0.04
+C71,Methyleugenol,"Docked, not docking-positive",3,ok,0.07
+C72,"Hexadeca-2E,9Z,12Z,14E-Tetraenoic Acid Isobutylamide","Docked, not docking-positive",25,ok,0.89
+C73,Rotenone,Shortlist: plant-derived,14,ok,0.59
+C74,Warfarin,Shortlist: synthetic / non-plant,11,ok,0.27
+C75,"Dodeca-2E,4E,8Z,10E-Tetraenoic Acid Isobutylamide","Docked, not docking-positive",24,ok,0.52
+C76,"N-Isobutyl-2E,4E,8Z-Decatrienamide","Docked, not docking-positive",24,ok,0.44
+C77,Thiram,"Docked, not docking-positive",5,ok,0.05
+C78,Questiomycin B,"Docked, not docking-positive",1,ok,0.01
+C79,Metolachor,"Docked, not docking-positive",22,ok,0.35
+C80,Phenothiazine,Shortlist: plant-derived,1,ok,0.04
+C81,Amorphastilbol,"Docked, docking-positive, not shortlisted",16,ok,0.63
+C82,Pseudobaptogenin,Shortlist: plant-derived,4,ok,0.09
+C83,Diosmetin,"Docked, docking-positive, not shortlisted",2,ok,0.11
+C84,"(2E,4E,8Z,10E/Z)-N-Isobutyl-2,4,8,10-Dodecatetraenamide","Docked, docking-positive, not shortlisted",25,ok,0.65
+C85,Anisaldehyde,"Docked, not docking-positive",2,ok,0.02
+C86,"3,5,5-Trimethylcyclohex-2-En-1-One","Docked, not docking-positive",2,ok,0.04
+C87,Digitoxin,"Docked, not docking-positive",25,ok,12.22
+C88,Isosilybin A,Shortlist: plant-derived,25,ok,1.16
+C89,Mycophenolic Acid,"Docked, docking-positive, not shortlisted",24,ok,0.44
+C90,Chrysin,Shortlist: plant-derived,1,ok,0.07
+C91,"(3R,5R)-3,5-Dihydroxy-1-(3,4-Dihydroxyphenyl)-7-(4-Hydroxyphenyl)-Heptane 3-O-Beta-D-Glucopyranoside","Docked, docking-positive, not shortlisted",25,ok,1.6
+C92,"Para-Menth-3-Ene-1,2,8-Triol","Docked, not docking-positive",8,ok,0.1
+C93,2-Methylpropyl Nitrite,"Docked, not docking-positive",4,ok,0.01
+C94,Linoleic Acid,"Docked, not docking-positive",25,ok,0.75
+C95,2-Tert-Butyl-6-[(3-Tert-Butyl-2-Hydroxy-5-Methylphenyl)Methyl]-4-Methylphenol,Shortlist: plant-derived,6,ok,0.44
+C96,Curcumin,Shortlist: plant-derived,22,ok,0.62
+C97,Rohitukine,Shortlist: plant-derived,9,ok,0.32
+C98,Berberine Chloride,Shortlist: plant-derived,1,ok,0.21
+C99,Berberrubine,Shortlist: plant-derived,1,ok,0.16
+C100,Apigenin,Shortlist: plant-derived,1,ok,0.07
+C101,Dopamine,"Docked, not docking-positive",6,ok,0.04
+C102,Serotonin,"Docked, not docking-positive",8,ok,0.06
+C103,Melatonin,Shortlist: plant-derived,15,ok,0.18
+C104,5-Meo-Dmt,"Docked, not docking-positive",13,ok,0.16
+C105,Chelerythrine,Shortlist: plant-derived,1,ok,0.23
+C106,Harman,"Docked, not docking-positive",1,ok,0.04
+C107,A-443654,Shortlist: synthetic / non-plant,23,ok,0.89
+C108,Harmine,"Docked, not docking-positive",1,ok,0.05
+C109,Alvocidib,Shortlist: synthetic / non-plant,12,ok,0.65
+C110,1-(5-Isoquinolinesulfonyl)-2-Methylpiperazine,"Docked, not docking-positive",13,ok,0.26
+C111,Sp-600125,Shortlist: synthetic / non-plant,1,ok,0.04
+C112,Sb-202190,Shortlist: synthetic / non-plant,2,ok,0.14
+C113,Sunitinib,"Docked, not docking-positive",20,ok,0.78
+C114,Harmalol,"Docked, not docking-positive",1,ok,0.05
+C115,Harmaline,"Docked, not docking-positive",2,ok,0.06
+C117,Salicylic acid,"Docked, not docking-positive",1,ok,0.02
+C118,Erythrodiol,"Docked, not docking-positive",17,ok,2.41
+C119,Eryvarin K,"Docked, docking-positive, not shortlisted",13,ok,0.62
+C120,Kumujian C,"Docked, not docking-positive",1,ok,0.04
+C121,Curcumanolides A,"Docked, docking-positive, not shortlisted",14,ok,0.32
+C122,Licoagrochalcone C,"Docked, docking-positive, not shortlisted",20,ok,0.51
+C123,Sigmoidin B,"Docked, docking-positive, not shortlisted",17,ok,0.54
+C124,Abyssinones Iii,"Docked, docking-positive, not shortlisted",19,ok,0.77
+C125,Licochalcone B,"Docked, docking-positive, not shortlisted",4,ok,0.15
+C126,"(3beta,4alpha,5alpha)-4-Methylergost-24(28)-ene-3-ol","Docked, not docking-positive",25,ok,3.76
+C127,Sigmoidin E,"Docked, not docking-positive",16,ok,0.88
+C128,Gypensapogenin E,"Docked, docking-positive, not shortlisted",23,ok,3.39
+C129,Celastrol,"Docked, not docking-positive",7,ok,1.75
+C130,Rotundic Acid,"Docked, not docking-positive",21,ok,3.35
+C131,(-)-Pinoresinol,"Docked, docking-positive, not shortlisted",14,ok,0.66
+C132,Erybreadin B,"Docked, not docking-positive",10,ok,0.67
+C133,Isozedoarondiol,"Docked, not docking-positive",10,ok,0.39
+C134,Coussaric Acid,"Docked, not docking-positive",22,ok,3.1
+C135,Erystagallin A,"Docked, docking-positive, not shortlisted",20,ok,1.19
+C137,Trrap-IN-1,"Docked, not docking-positive",8,ok,0.36
+C138,Sigmoidin C,"Docked, docking-positive, not shortlisted",10,ok,0.37
+C139,Glabridin,"Docked, docking-positive, not shortlisted",4,ok,0.37
+C140,Acetyl Oleanolic Acid,"Docked, docking-positive, not shortlisted",19,ok,3.58
+C141,Addisofuran B,"Docked, docking-positive, not shortlisted",10,ok,0.31
+C142,Castanin (Afrormosin),"Docked, docking-positive, not shortlisted",3,ok,0.12
+C143,"3Alpha,24,29-Trihydroxyolean-12-En-28-Oic Acid","Docked, not docking-positive",23,ok,2.83
+C144,Abyssinoflavanone Vi,"Docked, not docking-positive",18,ok,0.55
+C145,"6,7-Dihydroxy-2-(4-Hydroxyphenyl)Chromen-4-One","Docked, docking-positive, not shortlisted",1,ok,0.07
+C146,Kumujian A,"Docked, docking-positive, not shortlisted",4,ok,0.08
+C147,Zedoarondiol,"Docked, docking-positive, not shortlisted",8,ok,0.26
+C148,Arteminorin D,"Docked, docking-positive, not shortlisted",17,ok,0.41
+C149,5-Methoxycanthinone,"Docked, docking-positive, not shortlisted",1,ok,0.1
+C150,Gypensapogenin C,"Docked, docking-positive, not shortlisted",19,ok,2.75
+C151,Rhododendric Acid A,"Docked, not docking-positive",20,ok,4.17
+C152,Scutellarein,"Docked, docking-positive, not shortlisted",1,ok,0.07
+C153,Epi-Oleanolic Acid,"Docked, not docking-positive",16,ok,2.7
+C154,Addisofuran A,"Docked, docking-positive, not shortlisted",7,ok,0.35
+C155,Kanzonol Y,"Docked, docking-positive, not shortlisted",25,ok,1.35
+C156,Abyssinone-Vi-4-O-Methyl Ether,"Docked, not docking-positive",23,ok,1.05
+C157,"(20R,23R)-3Beta,20-Dihydroxyldammarane-24-Ene-21-Oic Acid-21,23-Lactone","Docked, docking-positive, not shortlisted",21,ok,3.28
+C158,Diospyric Acid B,"Docked, not docking-positive",20,ok,3.77
+C159,Phaeocaulisin F,"Docked, not docking-positive",9,ok,0.29
+C160,"(S)-5,7,8'-Trihydroxy-2',2'-Dimethyl-2,6'-Bichroman-4,4'-Dione","Docked, docking-positive, not shortlisted",12,ok,0.33
+C161,Glycybenzofuran,"Docked, docking-positive, not shortlisted",16,ok,0.44
+C162,"(20S)-Dammarane-24(25)-Ene-3Beta,20,21-Tetrol","Docked, docking-positive, not shortlisted",25,ok,3.9
+C163,Ohioensin F,"Docked, docking-positive, not shortlisted",2,ok,0.25
+C164,"Trans-(7R,8R)-3-Methoxy-1'-Carboxy-4',7-Epoxy-8,3'-Oxyneolignan-4,9-Diol","Docked, docking-positive, not shortlisted",13,ok,0.32
+C165,Harman-3-Carboxylic Acid,"Docked, docking-positive, not shortlisted",1,ok,0.05
+C166,Syringaresinol,"Docked, docking-positive, not shortlisted",10,ok,0.65
+C167,Mulberrofuran W,"Docked, docking-positive, not shortlisted",24,ok,1.53
+C168,Oleanolic_Acid,Shortlist: plant-derived,17,ok,2.67
+C169,Zedoarondiol,"Docked, docking-positive, not shortlisted",7,ok,0.3
+C170,Abyssinone Iv,"Docked, not docking-positive",21,ok,0.98
+C171,"(-)-3,3'-Bisdemethylpinoresinol","Docked, docking-positive, not shortlisted",21,ok,0.46
+C172,Liquirtigenin,"Docked, docking-positive, not shortlisted",7,ok,0.12
+C173,11-Keto Boswellic Acid,"Docked, docking-positive, not shortlisted",20,ok,3.51
+C174,Licoagrochalcone D,"Docked, docking-positive, not shortlisted",12,ok,0.57
+C175,Picrasidine E,"Docked, not docking-positive",5,ok,0.22
+C176,"19Alpha,24-Dihydroxyurs-12-En-3-On-28-Oic Acid","Docked, not docking-positive",19,ok,2.9
+C177,Atranorin,"Docked, docking-positive, not shortlisted",15,ok,0.33
+C178,Sophorapterocarpan A,"Docked, not docking-positive",10,ok,0.37
+C179,Glabrol,"Docked, docking-positive, not shortlisted",24,ok,1.08
+C180,Isocurcumenol,"Docked, docking-positive, not shortlisted",3,ok,0.17
+C181,Picrasidine C,"Docked, docking-positive, not shortlisted",24,ok,1.27
+C182,Isolaserpitin,"Docked, not docking-positive",12,ok,0.42
+C183,4-Hydroxyloncarpin,"Docked, docking-positive, not shortlisted",4,ok,0.22
+C184,"(1R,2S,5S,10S,14R,15R,21R)-1,2,8,8,15,20,20-heptamethyl-18-oxo-19-oxapentacyclo[12.9.0.02,11.05,10.015,21]tricos-11-ene-5-carboxylic acid","Docked, not docking-positive",23,ok,3.71
+C185,18Alpha-Glycyrrhetinic Acid,Shortlist: plant-derived,25,ok,3.45
+C186,Pomolic Acid,"Docked, not docking-positive",15,ok,2.34
+C187,"(8S,9S,10R,13R,14S,17R)-10,13-Dimethyl-17-[(2R)-6-Methyl-5-Methylideneheptan-2-Yl]-1,2,6,7,8,9,11,12,14,15,16,17-Dodecahydrocyclopenta[A]Phenanthren-3-One","Docked, not docking-positive",25,ok,1.95
+C188,Kaurenoic Acid,"Docked, docking-positive, not shortlisted",8,ok,0.65
+C189,Resveratrol,"Docked, docking-positive, not shortlisted",2,ok,0.06
+C190,"4'-Hydroxy-5,7-Dimethoxyisoflavone","Docked, not docking-positive",2,ok,0.09
+C191,Phaseollidin,"Docked, not docking-positive",11,ok,0.38
+C192,Glisoflavone,"Docked, docking-positive, not shortlisted",9,ok,0.35
+C193,(E)-1-[2-Hydroxy-4-Methoxy-3-(3-Methylbut-2-Enyl)Phenyl]-3-(4-Hydroxyphenyl)Prop-2-En-1-One,Shortlist: plant-derived,13,ok,0.49
+C194,"4,5-Dimethoxycanthin-6-One","Docked, docking-positive, not shortlisted",2,ok,0.1
+C195,Licoagrochalcone A,"Docked, not docking-positive",18,ok,0.46
+C196,Auriculasin,"Docked, docking-positive, not shortlisted",14,ok,0.54
+C197,Liquiritin,"Docked, docking-positive, not shortlisted",23,ok,0.87
+C198,4-Methylabyssinone V,"Docked, not docking-positive",20,ok,1.19
+C199,"6,8-Diprenylorobo","Docked, not docking-positive",22,ok,0.78
+C200,Erysubin F,"Docked, not docking-positive",19,ok,0.73
+C201,7-Hydroxy-2-(4-Hydroxyphenyl)Chromen-4-One,"Docked, docking-positive, not shortlisted",1,ok,0.07
+C202,Licoagrocarpin,"Docked, not docking-positive",11,ok,0.45
+C203,Diospyric Acid A,"Docked, docking-positive, not shortlisted",23,ok,5.21
+C204,9-Methoxycanthin-6-one,"Docked, docking-positive, not shortlisted",1,ok,0.08
+C205,Sigmoidin D,"Docked, docking-positive, not shortlisted",14,ok,0.52
+C206,(2S)-2-Hydroxy-2-Phenylacetic Acid,"Docked, not docking-positive",4,ok,0.04
+C207,Harman,"Docked, not docking-positive",1,ok,0.04
+C208,Odoratin,"Docked, docking-positive, not shortlisted",4,ok,0.15
+C209,Morolic Acid,"Docked, not docking-positive",7,ok,1.98
+C210,Ohioensin C,"Docked, docking-positive, not shortlisted",2,ok,0.32
+C211,Ohioensin A,"Docked, not docking-positive",2,ok,0.21
+C212,Oleanderolide,Shortlist: plant-derived,8,ok,1.95
+C213,"4,8-Dimethoxy-1-Vinyl-9H-Pyrido[3,4-B]Indole","Docked, not docking-positive",1,ok,0.09
+C214,Cyperusol C,"Docked, not docking-positive",6,ok,0.24
+C215,"(S)-5,7,8'-Trihydroxy-2',2'-Dimethyl-5'-(3-Methylbut-2-Enyl)-2,6'-Bichroman-4-One","Docked, docking-positive, not shortlisted",14,ok,0.81
+C216,Methyl Orsellinate,"Docked, not docking-positive",4,ok,0.04
+C217,Abyssinone Vi,"Docked, not docking-positive",22,ok,0.87
+C218,Gypensapogenin B,"Docked, not docking-positive",16,ok,2.62
+C219,Barbinervic Acid,"Docked, not docking-positive",19,ok,3.48
+C220,1-Acetyl-Beta-Carboline,"Docked, not docking-positive",2,ok,0.05
+C221,Isoliquiritigenin,"Docked, docking-positive, not shortlisted",4,ok,0.1
+C222,Albafuran A,"Docked, not docking-positive",23,ok,0.88
+C223,Broussochalcone A,"Docked, not docking-positive",17,ok,0.44
+C224,Folitenol,"Docked, not docking-positive",15,ok,0.87
+C225,Crenatine,"Docked, not docking-positive",2,ok,0.07
+C226,Isolicoflavonol,"Docked, docking-positive, not shortlisted",10,ok,0.33
+C227,Abyssinin Ii,"Docked, docking-positive, not shortlisted",21,ok,0.7
+C228,Amalorin,"Docked, not docking-positive",1,ok,0.05
+C229,Gypensapogenin D,"Docked, docking-positive, not shortlisted",18,ok,3.1
+C230,Osajin,"Docked, not docking-positive",8,ok,0.42
+C231,"2Alpha,3Alpha,23-Trihydroxyursa-12,20(30)-Dien-28-Oic Acid","Docked, not docking-positive",22,ok,2.97
+C232,Bruguiesulfurol,"Docked, not docking-positive",3,ok,0.01
+C233,Isoangustone A,"Docked, not docking-positive",22,ok,0.87
+C234,"5,7-Dihydroxy-3-(4-Hydroxyphenyl)-6,8-Bis(3-Methylbut-2-Enyl)Chromen-4-One","Docked, not docking-positive",17,ok,0.67
+C235,Uralenol,"Docked, docking-positive, not shortlisted",7,ok,0.34
+C236,Erybraedin C (Erythrabyssin II),"Docked, docking-positive, not shortlisted",19,ok,1.04
+C237,Quercetin,"Docked, not docking-positive",2,ok,0.1
+C238,Erysubin E,"Docked, docking-positive, not shortlisted",11,ok,0.82
+C239,7-Hydroxy-4'-Methoxy-3'-(3-Hydroxy-3-Methyl-Trans-But-1-Enyl)-5'-(3-Methylbut-2-Enyl)Flavanone,"Docked, not docking-positive",25,ok,1.27
+C240,"(3Beta,24R)-Stigmasta-5,28-Diene-3,24-Diol","Docked, not docking-positive",24,ok,2.65
+C241,(2R)-2-Hydroxy-2-Phenylacetic Acid,"Docked, not docking-positive",4,ok,0.03
+C242,2'-O-Demethylbidwillol B,"Docked, docking-positive, not shortlisted",8,ok,0.29
+C244,Picrasidine Q,"Docked, docking-positive, not shortlisted",1,ok,0.09
+C245,3Beta-Hydroxyetio-17Beta-Dammaranic Acid,"Docked, not docking-positive",7,ok,2.3
+C246,Burttinone,"Docked, not docking-positive",24,ok,1.07
+C247,"(+)-(3S,4R,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-5(10),9(11)-Diene-3,7,19,23,28-Pentaol","Docked, not docking-positive",22,ok,4.46
+C248,Moracin O,"Docked, docking-positive, not shortlisted",6,ok,0.24
+C249,Sarcrassin E,"Docked, docking-positive, not shortlisted",23,ok,0.88
+C250,Abyssinone Ii,"Docked, docking-positive, not shortlisted",15,ok,0.49
+C251,Glycyrdione A,"Docked, docking-positive, not shortlisted",24,ok,1.03
+C252,Usimine A,"Docked, docking-positive, not shortlisted",24,ok,1.58
+C253,Glabrocoumarone A,"Docked, docking-positive, not shortlisted",2,ok,0.15
+C254,"9H-Pyrido[3,4-B]Indole-1,3,4-Trione","Docked, docking-positive, not shortlisted",1,ok,0.03
+C255,Gajutsulactone A,"Docked, docking-positive, not shortlisted",5,ok,0.22
+C256,Acanthol,"Docked, not docking-positive",17,ok,0.87
+C257,Acanthokoreoic Acid A,"Docked, docking-positive, not shortlisted",17,ok,0.8
+C258,24-Hydroxyursolic Acid,"Docked, docking-positive, not shortlisted",21,ok,2.63
+C259,Licocoumarone,"Docked, docking-positive, not shortlisted",9,ok,0.33
+C260,Burttinonedehydrate,"Docked, not docking-positive",20,ok,0.97
+C261,Spathodic Acid,"Docked, not docking-positive",20,ok,3.81
+C262,Gypensapogenin A,"Docked, not docking-positive",22,ok,2.54
+C263,"2,6-Dihydroxy-3-Methyl-4-Methoxyacetophenone","Docked, not docking-positive",4,ok,0.05
+C264,Kanzonol B,"Docked, docking-positive, not shortlisted",7,ok,0.23
+C265,Carboxynaphthol,"Docked, docking-positive, not shortlisted",1,ok,0.04
+C266,Harmanine,"Docked, not docking-positive",1,ok,0.04
+C267,Glycyrrhisoflavone,"Docked, docking-positive, not shortlisted",13,ok,0.38
+C268,"3-Methylcanthin-2,6-dion","Docked, not docking-positive",1,ok,0.08
+C269,Licoagrochacone A,"Docked, docking-positive, not shortlisted",13,ok,0.51
+C270,Nigakinone,"Docked, docking-positive, not shortlisted",2,ok,0.09
+C271,"(3Beta,24S)-Stigmasta-5,28-Diene-3,24-Diol","Docked, not docking-positive",25,ok,2.78
+C272,3-Hydroxyglabrol,"Docked, docking-positive, not shortlisted",24,ok,0.97
+C273,Licochalcone E,"Docked, not docking-positive",17,ok,0.53
+C274,Phaseol,"Docked, docking-positive, not shortlisted",4,ok,0.2
+C275,Shikonin,"Docked, docking-positive, not shortlisted",9,ok,0.2
+C276,Methyl Oleanolate,"Docked, not docking-positive",20,ok,3.21
+C277,Echinatin,"Docked, docking-positive, not shortlisted",4,ok,0.13
+C278,Licoflavonol,"Docked, not docking-positive",4,ok,0.27
+C279,"3-(Hydroxymethyl)-1,6-diazatetracyclo[7.6.1.05,16.010,15]hexadeca-3,5(16),6,8,10,12,14-heptaen-2-one","Docked, not docking-positive",2,ok,0.07
+C280,Falcarindiol,"Docked, not docking-positive",25,ok,0.74
+C281,3-Oxoolean-12-En-27-Oic Acid,"Docked, not docking-positive",14,ok,2.07
+C282,Acanthoic Acid,"Docked, docking-positive, not shortlisted",17,ok,0.93
+C283,"(20S,23S)-3Beta,20-Dihydroxyldammarane-24-Ene-21-Oic Acid-21,23-Lactone","Docked, docking-positive, not shortlisted",19,ok,3.18
+C284,Flemingsin,"Docked, not docking-positive",19,ok,0.91
+C285,Episesamin Dicatechol,"Docked, docking-positive, not shortlisted",19,ok,0.43
+C286,Abyssinone V,"Docked, not docking-positive",22,ok,0.93
+C287,Isoliquiritin,"Docked, docking-positive, not shortlisted",21,ok,0.92
+C288,Jatamansin,"Docked, docking-positive, not shortlisted",8,ok,0.33
+C289,Kanzonol D,"Docked, docking-positive, not shortlisted",8,ok,0.27
+C290,"(E)-1-(2,4-Dihydroxyphenyl)-3-(4-Methoxyphenyl)Prop-2-En-1-One","Docked, docking-positive, not shortlisted",4,ok,0.15
+C291,Orsellinic Acid,"Docked, not docking-positive",2,ok,0.04
+C292,Asiatic Acid,Shortlist: plant-derived,23,ok,3.02
+C293,Picrasidine M,"Docked, not docking-positive",11,ok,0.73
+C294,1-Methoxycarbonyl-Beta-Carboline,"Docked, not docking-positive",2,ok,0.05
+C295,Glabrone,"Docked, not docking-positive",2,ok,0.16
+C296,Xanthoangelol,Shortlist: plant-derived,24,ok,1.1
+C297,Picrasidine B,"Docked, not docking-positive",7,ok,0.2
+C298,Methyl oleanonate,"Docked, docking-positive, not shortlisted",18,ok,2.64
+C299,Oleanonic Acid,"Docked, docking-positive, not shortlisted",19,ok,2.77
+C300,Picrasidine D,"Docked, not docking-positive",2,ok,0.1
+C301,Erybreadin C,"Docked, not docking-positive",21,ok,1.04
+C302,Trans-Phytol,"Docked, not docking-positive",25,ok,1.04
+C303,Licoflavanone A,"Docked, docking-positive, not shortlisted",5,ok,0.22
+C304,Erythraddison III,"Docked, not docking-positive",19,ok,0.46
+C305,"(+)-(3S,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-5(10),9-(11)-Diene-3,7,19,28-Tetraol","Docked, not docking-positive",16,ok,2.17
+C306,"(S)-5,7-Dihydroxy-2-(2,2,9,9-Tetramethyl-2,9-Dihydropyrano[3,2-H]Chromen-5-Yl)Chroman-4-One","Docked, not docking-positive",4,ok,0.48
+C307,(20S)-Protopanaxadiol,"Docked, docking-positive, not shortlisted",23,ok,3.77
+C308,Xanthoangelol F,"Docked, not docking-positive",24,ok,1.17
+C309,Momordicoside I aglycone,"Docked, docking-positive, not shortlisted",23,ok,3.34
+C310,Licochalcone C,"Docked, docking-positive, not shortlisted",17,ok,0.45
+C311,"3-methoxycanthin-2,6-dione","Docked, docking-positive, not shortlisted",1,ok,0.08
+C312,Strongylophorine-8,"Docked, docking-positive, not shortlisted",21,ok,1.59
+C313,Picrasidine L,"Docked, not docking-positive",1,ok,0.07
+C314,Ethaneperoxoic Acid,"Docked, not docking-positive",1,ok,0.01
+C315,1-Methoxymethyl-Beta-Carboline,"Docked, not docking-positive",4,ok,0.07
+C316,1-Methoxycanthinone,"Docked, not docking-positive",1,ok,0.1
+C317,Ohioensin G,"Docked, docking-positive, not shortlisted",6,ok,0.37
+C318,Junicedric acid,"Docked, docking-positive, not shortlisted",22,ok,0.91
+C319,5-Deoxyabyssinin II,"Docked, docking-positive, not shortlisted",20,ok,0.74
+C320,Taiwaniaflavone,Shortlist: plant-derived,8,ok,0.6
+C321,Usimine C,"Docked, docking-positive, not shortlisted",25,ok,1.03
+C322,"3Beta,7Beta,25-Trihydroxycucurbita-5,23(E)-Dien-19-Al","Docked, docking-positive, not shortlisted",25,ok,3.25
+C323,24-Hydroxy-3-Epi-Ursolic Acid,"Docked, docking-positive, not shortlisted",15,ok,2.43
+C324,Canthin-6-One,"Docked, not docking-positive",1,ok,0.05
+C325,Caffeic Acid,"Docked, not docking-positive",4,ok,0.04
+C326,"13-Methoxy-6-methyl-1,6-diazatetracyclo[7.6.1.05,16.010,15]hexadeca-4,7,9(16),10(15),11,13-hexaene-2,3-dione","Docked, docking-positive, not shortlisted",1,ok,0.11
+C327,Neorautenol,"Docked, not docking-positive",4,ok,0.25
+C328,Mulberrofuran D,"Docked, docking-positive, not shortlisted",24,ok,1.69
+C329,Erythraddison IV,"Docked, not docking-positive",9,ok,0.33
+C330,Actinidic Acid,"Docked, not docking-positive",19,ok,3.02
+C331,"(19R)-19-Methoxy-5beta,19-epoxycucurbita-6,23-diene-3beta,25-diol","Docked, docking-positive, not shortlisted",23,ok,3.68
+C332,Procurcumenol,"Docked, not docking-positive",4,ok,0.17
+C333,Lobaric Acid,"Docked, docking-positive, not shortlisted",22,ok,0.84
+C334,3'-Prenylnaringenin,"Docked, docking-positive, not shortlisted",10,ok,0.32
+C335,Aminosalicylic Acid,"Docked, not docking-positive",1,ok,0.03
+C336,"(20S,24S)-Dammarane-25(26)-Ene-3Beta,12Beta,20,24-Tetrol","Docked, docking-positive, not shortlisted",24,ok,3.83
+C337,Vignafuran,"Docked, docking-positive, not shortlisted",2,ok,0.09
+C338,Madecassic Acid,Shortlist: plant-derived,19,ok,2.8
+C339,Topazolin,"Docked, docking-positive, not shortlisted",7,ok,0.33
+C340,Augustic Acid,"Docked, docking-positive, not shortlisted",18,ok,2.44
+C341,Moracin P,"Docked, docking-positive, not shortlisted",3,ok,0.22
+C342,Lanceolatin B,"Docked, docking-positive, not shortlisted",1,ok,0.07
+C343,Guaidiol,"Docked, not docking-positive",16,ok,0.31
+C344,Glycycoumarin,"Docked, docking-positive, not shortlisted",8,ok,0.26
+C345,Laserpitin,"Docked, docking-positive, not shortlisted",7,ok,0.39
+C346,Abyssinoflavone V,"Docked, docking-positive, not shortlisted",9,ok,0.28
+C347,Picrasidine G,"Docked, not docking-positive",10,ok,0.72
+C348,2-Bromo-1-Phenylethanone,"Docked, not docking-positive",2,ok,0.02
+C349,Canthin-6-one N-oxide,"Docked, not docking-positive",1,ok,0.05
+C350,Echrenone B10,"Docked, docking-positive, not shortlisted",20,ok,0.79
+C351,Methoxsalen,"Docked, docking-positive, not shortlisted",1,ok,0.04
+C352,"20(S)-Dammarane-25(26)-Ene-3Beta,12Beta,20-Triol","Docked, docking-positive, not shortlisted",24,ok,3.02
+C353,Selaginellin,"Docked, docking-positive, not shortlisted",12,ok,0.9
+C354,Selaginellin M,"Docked, docking-positive, not shortlisted",15,ok,1.14
+C355,"Olean-12-En-4-Hydroxy-3,28-Dioic Acid","Docked, not docking-positive",24,ok,3.28
+C356,Glabrocoumarone B,"Docked, docking-positive, not shortlisted",2,ok,0.13
+C357,Gancaonin I,"Docked, docking-positive, not shortlisted",11,ok,0.39
+C358,3-Oxo-Erythrodiol,"Docked, not docking-positive",14,ok,3.0
+C359,"2-[3,4-Dihydroxy-5-(3-Methylbut-2-Enyl)Phenyl]-3,5,7-Trihydroxy-8-(2-Methylbut-3-En-2-Yl)Chromen-4-One","Docked, docking-positive, not shortlisted",16,ok,0.77
+C360,18Beta-Glycyrrhetic Acid,Shortlist: plant-derived,25,ok,3.56
+C361,Uvaol,"Docked, docking-positive, not shortlisted",16,ok,2.49
+C362,Karanjin,"Docked, not docking-positive",2,ok,0.12
+C363,Sigmoidin F,"Docked, not docking-positive",13,ok,0.79
+C364,Xanthoangelol D,"Docked, docking-positive, not shortlisted",21,ok,0.72
+C365,Xanthoangelol E,"Docked, docking-positive, not shortlisted",20,ok,0.7
+C366,"(+)-(3S,5S,7S,8S,13R,14S,17R,18R,19R,21S)-25-Norfern-1(10),9(11)-Diene-3,7,19,28-Tetraol","Docked, docking-positive, not shortlisted",18,ok,3.03
+C367,Methyl3Beta-Hydroxyolean-12-En-27-Oate,"Docked, not docking-positive",24,ok,4.01
+C368,"3Alpha,24-Dihydroxyolean-12-En-27-Oic Acid","Docked, not docking-positive",16,ok,2.65
+C369,3Beta-Acetoxyolean-12-En-27-Oic Acid,"Docked, docking-positive, not shortlisted",22,ok,3.02
+C370,3Beta-Hydroxyolean-12-En-27-Oic Acid,"Docked, not docking-positive",21,ok,3.19
+C371,Erythraddison I,"Docked, docking-positive, not shortlisted",19,ok,1.02
+C372,Abyssinoflavanone VII,"Docked, not docking-positive",23,ok,1.06
+C373,12-Hydroxycurcumenol,"Docked, not docking-positive",5,ok,0.21
+C374,Heyneanone A,"Docked, docking-positive, not shortlisted",15,ok,0.56
+C375,Heyneanone B,"Docked, not docking-positive",15,ok,0.54
+C376,Heyneanones C,"Docked, docking-positive, not shortlisted",18,ok,0.56
+C377,"(19R,23E)-5,19-Epoxy-19-methoxy-5beta-cucurbita-6,23,25-triene-3beta-ol","Docked, docking-positive, not shortlisted",24,ok,3.95
+C378,"(E)-3-[(2R,3S)-2-(3,4-dihydroxyphenyl)-3-(hydroxymethyl)-2,3-dihydro-1,4-benzodioxin-6-yl]prop-2-enoic acid","Docked, docking-positive, not shortlisted",13,ok,0.32
+C379,Rel-Americanoic Acid A,"Docked, not docking-positive",18,ok,0.37
+C380,Charantadiol A,"Docked, docking-positive, not shortlisted",21,ok,3.34
+C381,"3Beta,6Beta-Dihydroxyolean-12-En-27-Oic Acid","Docked, docking-positive, not shortlisted",16,ok,3.01
+C382,3Beta-Hydroxyurs-12-En-27-Oic Acid,"Docked, docking-positive, not shortlisted",20,ok,2.58
+C383,Abyssinin I,"Docked, docking-positive, not shortlisted",10,ok,0.42
+C384,"5-(7-Hydroxy-chroman-2-yl)-3-(3-methyl-but-2-enyl)-benzene-1,2-diol","Docked, docking-positive, not shortlisted",19,ok,0.52
+C385,Sigmoidin G,"Docked, docking-positive, not shortlisted",25,ok,0.75
+C386,"(2S)-5,7-dihydroxy-2-(3-hydroxy-8-methoxy-2,2-dimethyl-3,4-dihydrochromen-6-yl)-2,3-dihydrochromen-4-one","Docked, not docking-positive",17,ok,0.5
+C387,"(2S)-3'',5,7-trihydroxy-2'',2''-dimethyl-8''-(3-methylbut-2-enyl)-2,6''-bichroman-4-one","Docked, not docking-positive",22,ok,0.98
+C388,"(2S)-2-[3,4-dihydroxy-2,2-dimethyl-8-(3-methylbut-2-enyl)-3,4-dihydrochromen-6-yl]-5,7-dihydroxy-2,3-dihydrochromen-4-one","Docked, not docking-positive",23,ok,1.24
+C389,"(2S)-3',7,8'-Trihydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One","Docked, docking-positive, not shortlisted",14,ok,0.46
+C390,"(2S)-3',4',7,8'-Tetrahydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One","Docked, docking-positive, not shortlisted",13,ok,0.4
+C391,"(2S)-5,7,8'-Trihydroxy-2'-(Hydroxymethyl)-2'-Methyl-2,6'-Bichroman-4-One","Docked, docking-positive, not shortlisted",15,ok,0.41
+C392,"(2S)-5,7-Dihydroxy-2'-(Hydroxymethyl)-8'-Methoxy-2'-Methyl-2,6'-Bichroman-4-One","Docked, not docking-positive",12,ok,0.57
+C393,"(2S)-3',4',5,7-Tetrahydroxy-2',2'-Dimethyl-2,6'-Bichroman-4-One","Docked, not docking-positive",14,ok,0.5
+C394,(R)-4-Hydroxy-5-(hydroxymethyl)-3-(1-oxohexadecyl)-2(5H)-furanone,"Docked, not docking-positive",25,ok,1.11
+C395,Nigelladine A,"Docked, not docking-positive",3,ok,0.27
+C396,Nigelladine B,"Docked, not docking-positive",2,ok,0.23
+C397,"(8aR)-2,2,4-trimethyl-6,8a-di(propan-2-yl)-8,9-dihydrocyclopenta[g]quinolin-7-one","Docked, docking-positive, not shortlisted",4,ok,0.37
+C398,"(3aS)-2,2,3a,6,6,8,9-heptamethyl-4H-pyrrolo[2,3-g]quinolin-3-one","Docked, not docking-positive",1,ok,0.31
+C399,"[(3S,3'R,3'aS,6'S,6aS,6bS,7'aR,9R,11aS,11bR)-3',6',10,11b-tetramethyl-11-oxospiro[1,2,3,4,6,6a,6b,7,8,11a-decahydrobenzo[a]fluorene-9,2'-3a,4,5,6,7,7a-hexahydro-3H-furo[3,2-b]pyridine]-3-yl] formate","Docked, not docking-positive",22,ok,1.99
+C400,"[(1R,2S,6S,9S,10S,11R,12S,14S,15S,20S,23R,24S)-10,12-dihydroxy-6,10,23-trimethyl-4-azahexacyclo[12.11.0.02,11.04,9.015,24.018,23]pentacos-17-en-20-yl] formate","Docked, docking-positive, not shortlisted",23,ok,2.28
+C401,"(3S,3'R,3'aS,6'S,6aS,6bS,7'aR,9R,10R,11aR,11bR)-3',6',10,11b-tetramethylspiro[1,2,3,4,6,6a,6b,7,8,11a-decahydrobenzo[a]fluorene-9,2'-3a,4,5,6,7,7a-hexahydro-3H-furo[3,2-b]pyridine]-3,10-diol","Docked, docking-positive, not shortlisted",16,ok,1.69
+C402,"Acetic acid 23beta-hydroxy-14,15,16,17-tetradehydroveratraman-3beta-yl ester","Docked, docking-positive, not shortlisted",22,ok,2.06
+C403,"9H-Pyrido[3,4-B]indole-1-methanol","Docked, not docking-positive",2,ok,0.03
+C404,Ursolic Acid,Shortlist: plant-derived,16,ok,2.3
+C405,Epi-Maslinic acid,"Docked, not docking-positive",19,ok,2.75
+C406,Epiguaidiol A,"Docked, not docking-positive",16,ok,0.31
+C407,Erythraddison II,"Docked, docking-positive, not shortlisted",16,ok,0.65
+C408,Curcumanolides B,"Docked, docking-positive, not shortlisted",10,ok,0.28
+C409,Yangambin,"Docked, docking-positive, not shortlisted",21,ok,1.28
+C410,Angustone A,"Docked, docking-positive, not shortlisted",18,ok,0.8
+C411,Scutellaric Acid,"Docked, docking-positive, not shortlisted",19,ok,2.38
+C412,Xambioona,Shortlist: plant-derived,10,ok,0.66
+C413,Curcumanolide C,"Docked, docking-positive, not shortlisted",14,ok,0.3
+C414,"15,16-Dinor-8(17),11-labdadien-13-one","Docked, docking-positive, not shortlisted",12,ok,0.57
+C415,Alpha-Tocoquinone,"Docked, not docking-positive",25,ok,2.61
+C416,23-Hydroxyursolic Acid,"Docked, docking-positive, not shortlisted",21,ok,2.79
+C417,Kuguacin E,"Docked, docking-positive, not shortlisted",23,ok,2.07
+C418,Pamoic Acid,"Docked, not docking-positive",8,ok,0.26
+C419,Beta-Carboline-1-Propionic Acid,"Docked, docking-positive, not shortlisted",9,ok,0.11
+C420,Caulolactone B,"Docked, docking-positive, not shortlisted",7,ok,0.3
+C421,Heyneanone D,"Docked, docking-positive, not shortlisted",25,ok,0.26
+C422,Picrasidine O,"Docked, docking-positive, not shortlisted",1,ok,0.1
+C423,18a-Glycyrrhetinic acid,"Docked, docking-positive, not shortlisted",25,ok,3.71
+C424,Euchrestaflavanone A,"Docked, docking-positive, not shortlisted",24,ok,1.13
+C425,Aerugidiol,"Docked, docking-positive, not shortlisted",6,ok,0.22
+C426,Abyssinone-Iv-4'-O-Methyl Ether,"Docked, not docking-positive",20,ok,1.05
+C427,Rotungenic Acid,"Docked, not docking-positive",18,ok,3.06
+C428,4'-Methoxyglabridin,"Docked, docking-positive, not shortlisted",10,ok,0.47
+C429,Moronic acid,"Docked, not docking-positive",9,ok,2.33
+C430,Isobavachalcone,"Docked, docking-positive, not shortlisted",14,ok,0.36
+C431,Erythribyssin B,"Docked, not docking-positive",4,ok,0.15
+C432,Bergapten,"Docked, not docking-positive",1,ok,0.04
+C433,Zerumin A,"Docked, not docking-positive",21,ok,0.85
+C434,Cryptotanshinone,"Docked, not docking-positive",2,ok,0.19
+C435,Curcumanolide D,"Docked, docking-positive, not shortlisted",14,ok,0.24
+C436,Strongylophorin-3,"Docked, docking-positive, not shortlisted",6,ok,1.6
+C437,Picrasidine J,"Docked, not docking-positive",2,ok,0.08
+C438,Isolupabigenin,"Docked, docking-positive, not shortlisted",21,ok,0.84
+C439,Maslinic Acid,"Docked, not docking-positive",17,ok,2.98
+C440,Sigmoidin A,"Docked, not docking-positive",19,ok,1.12
+C441,Erythribyssin C,"Docked, docking-positive, not shortlisted",13,ok,0.6
+C442,"Rel-(7Alpha,8Beta)-3-Methoxy-4',7-Epoxy-8,3'-Oxyneolignan-4,9,9'-Triol","Docked, docking-positive, not shortlisted",22,ok,0.6
+C443,Boswellic Acid,"Docked, docking-positive, not shortlisted",16,ok,3.03
+C444,Oxycurcumenol Epoxide,"Docked, not docking-positive",9,ok,0.24
+C445,Imbricatolic Acid,"Docked, not docking-positive",25,ok,1.13
+C446,Licoricidin,"Docked, docking-positive, not shortlisted",21,ok,1.39
+C447,Alpinumisoflavone,"Docked, docking-positive, not shortlisted",2,ok,0.18
+C448,6-O-Methylalaternin,"Docked, docking-positive, not shortlisted",2,ok,0.1
+C449,Macrosporin,"Docked, docking-positive, not shortlisted",1,ok,0.09
+C450,Altersolanol A,"Docked, not docking-positive",8,ok,0.24
+C451,Myricetin,"Docked, not docking-positive",1,ok,0.11
+C452,Ellagic Acid,Shortlist: plant-derived,1,ok,0.06
+C453,D-Luciferin,"Docked, not docking-positive",9,ok,0.09
+C454,Alternariol monomethyl ether,"Docked, docking-positive, not shortlisted",1,ok,0.13
+C455,Alternariol,"Docked, docking-positive, not shortlisted",1,ok,0.1
+C456,Gefitinib,Shortlist: synthetic / non-plant,22,ok,0.85
+C457,Altertoxin I,Shortlist: plant-derived,2,ok,0.27
+C458,Duvoglustat,"Docked, not docking-positive",13,ok,0.08
+C459,Acarbose,"Docked, not docking-positive",25,ok,3.51
+C460,Fagomine,"Docked, not docking-positive",7,ok,0.04
+C461,Euscaphic Acid,Shortlist: plant-derived,20,ok,3.24
+C462,Betulinic Acid,Shortlist: plant-derived,14,ok,3.57
+C463,Corosolic Acid,Shortlist: plant-derived,18,ok,2.59
+Z01,Glyburide,Shortlist: synthetic / non-plant,22,ok,0.98
+Z02,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]cyclopropanecarboxamide,Shortlist: synthetic / non-plant,17,ok,0.24
+Z03,No name,"Docked, not docking-positive",15,ok,0.22
+Z04,Propionamide,Shortlist: synthetic / non-plant,12,ok,0.14
+Z05,Dopamine hydrochloride,"Docked, not docking-positive",6,ok,0.04
+Z06,NEORAUTENOL,"Docked, docking-positive, not shortlisted",4,ok,0.32
+Z07,Caffeic acid,"Docked, docking-positive, not shortlisted",4,ok,0.04
+Z08,DNC008197,"Docked, not docking-positive",2,ok,0.26
+Z09,Cantharidin,"Docked, docking-positive, not shortlisted",2,ok,0.07
+GPD2:D01,NADH,DrugBank reference ligands,25,ok,2.36
+GPD2:D02,Metformin,DrugBank reference ligands,6,ok,0.02
+IRS1:D01,[4-({5-(AMINOCARBONYL)-4-[(3-METHYLPHENYL)AMINO]PYRIMIDIN-2-YL}AMINO)PHENYL]ACETIC ACID,DrugBank reference ligands,21,ok,0.45
+PPARG:D01,Troglitazone,DrugBank reference ligands,23,ok,1.26
+PPARG:D02,Rosiglitazone,DrugBank reference ligands,24,ok,0.48
+PPARG:D03,Pioglitazone,DrugBank reference ligands,25,ok,0.62
+PPARG:D04,Icosapent,DrugBank reference ligands,25,ok,0.94
+PPARG:D05,AMG- 131,DrugBank reference ligands,20,ok,0.43
+IAPP:D01,Copper,DrugBank reference ligands,1,too_small,0.0
+GCK:D01,Beta-D-Glucose,DrugBank reference ligands,12,ok,0.06
+GCK:D02,"2-amino-N-(4-methyl-1,3-thiazol-2-yl)-5-[(4-methyl-4H-1,2,4-triazol-3-yl)sulfanyl]benzamide",DrugBank reference ligands,20,ok,0.37
+GCK:D03,"3-[(4-fluorophenyl)sulfanyl]-N-(4-methyl-1,3-thiazol-2-yl)-6-[(4-methyl-4H-1,2,4-triazol-3-yl)sulfanyl]pyridine-2-carboxamide",DrugBank reference ligands,24,ok,0.74
+ABCC8:D01,Gliclazide,DrugBank reference ligands,15,ok,0.37
+ABCC8:D02,Nateglinide,DrugBank reference ligands,19,ok,0.41
+ABCC8:D03,Tolbutamide,DrugBank reference ligands,19,ok,0.19
+ABCC8:D04,Gliquidone,DrugBank reference ligands,23,ok,1.46
+ABCC8:D05,Glimepiride,DrugBank reference ligands,25,ok,1.77
+MAPK8:D01,Halicin,DrugBank reference ligands,11,ok,0.05
+MTNR1B:D01,Ramelteon,DrugBank reference ligands,16,ok,0.3
+MTNR1B:D02,Agomelatine,DrugBank reference ligands,16,ok,0.19
+MTNR1B:D03,Tasimelteon,DrugBank reference ligands,11,ok,0.23
+AKT2:D01,Capivasertib,DrugBank reference ligands,22,ok,1.06
+AKT2:D02,"N-[(1S)-2-amino-1-phenylethyl]-5-(1H-pyrrolo[2,3-b]pyridin-4-yl)thiophene-2-carboxamide",DrugBank reference ligands,9,ok,0.41
+PTPN1:D01,Trodusquemine,DrugBank reference ligands,25,ok,11.85
+PTPN1:D02,Ertiprotafib,DrugBank reference ligands,9,ok,0.76
+INSR:D01,Fostamatinib,DrugBank reference ligands,23,ok,1.34
+INSR:D02,Linsitinib,DrugBank reference ligands,10,ok,0.79
+AMPK:D01,Aspirin,DrugBank reference ligands,2,ok,0.03
+AMPK:D02,Fostamatinib,DrugBank reference ligands,23,ok,1.39
+AMPK:D03,Adenosine phosphate,DrugBank reference ligands,22,ok,0.37
+GAA:D01,Miglitol,DrugBank reference ligands,21,ok,0.19
+SLC2A4:D01,Fludeoxyglucose (18F),DrugBank reference ligands,9,ok,0.05
+SLC2A4:D02,Ascorbic acid,DrugBank reference ligands,6,ok,0.04
+SLC2A4:D03,Glucosamine,DrugBank reference ligands,11,ok,0.07
